@@ -1,0 +1,722 @@
+{
+  "run": "comparison_20261025_full",
+  "font_path": "C:\\Windows\\Fonts\\times.ttf",
+  "same_samples_across_methods": true,
+  "count_scaling": "none; measured predictions only",
+  "panels": {
+    "a": "303to304",
+    "b": "304to303"
+  },
+  "results": [
+    {
+      "method": "AWA-Ensemble",
+      "direction": "303to304",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.75,
+      "macro_f1": 0.7224918508757617,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          5,
+          0,
+          11
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\AWA_Ensemble\\Output\\comparison_20261025_full\\303to304\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\AWA_Ensemble\\Output\\comparison_20261025_full\\303to304\\predictions.csv",
+      "metrics_sha256": "4259673f986422a7cd806435825ba44a404f2971338a6c8e80e8d9f1970b87b5",
+      "predictions_sha256": "5816f4f4572736eef4e2141db7aa33b33227f3c1fedbb9e7d3d4903559f3d1fd",
+      "fidelity": "framework_adaptation_pending_fulltext"
+    },
+    {
+      "method": "AWA-Ensemble",
+      "direction": "304to303",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.85,
+      "macro_f1": 0.8463675763685751,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          14
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\AWA_Ensemble\\Output\\comparison_20261025_full\\304to303\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\AWA_Ensemble\\Output\\comparison_20261025_full\\304to303\\predictions.csv",
+      "metrics_sha256": "afb97a81acc4c89ea0827a20027a2b2b5caef5355b716b866050c8b7f4549044",
+      "predictions_sha256": "90f4cba06db3c0ec94d7fb6713d273e12266e0fbdfb265a5e75a5b0a8431fbd1",
+      "fidelity": "framework_adaptation_pending_fulltext"
+    },
+    {
+      "method": "HDS-DANN",
+      "direction": "303to304",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.61,
+      "macro_f1": 0.5024604326491119,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          4
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          16
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\HDS_DANN\\Output\\comparison_20261025_full\\303to304\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\HDS_DANN\\Output\\comparison_20261025_full\\303to304\\predictions.csv",
+      "metrics_sha256": "6a7c878e6d4ca2a3948051204fd466a7c59692032fe1d86dd02fccdec4f098f2",
+      "predictions_sha256": "5be4a9a50815979e78a643f035889b954154904b76f577d6c2c07e813673c44c",
+      "fidelity": "framework_adaptation_pending_fulltext"
+    },
+    {
+      "method": "HDS-DANN",
+      "direction": "304to303",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.53,
+      "macro_f1": 0.4612609612609613,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          6,
+          0,
+          0,
+          11,
+          0
+        ],
+        [
+          1,
+          16,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          13
+        ],
+        [
+          0,
+          0,
+          0,
+          16,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          6
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\HDS_DANN\\Output\\comparison_20261025_full\\304to303\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\HDS_DANN\\Output\\comparison_20261025_full\\304to303\\predictions.csv",
+      "metrics_sha256": "c308de8a7524bc2632e52b867c76f3c68e052a24fe144dec961d45b5aeef85e2",
+      "predictions_sha256": "93d6657e7c4b0b30d1d3c9da8a29c3330bb547bb9379b5d698b382c81421da95",
+      "fidelity": "framework_adaptation_pending_fulltext"
+    },
+    {
+      "method": "TCA-SVM-AD",
+      "direction": "303to304",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.59,
+      "macro_f1": 0.4859139408159016,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          13,
+          3
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          16
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\TCA_SVM_AD\\Output\\comparison_20261025_full\\303to304\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\TCA_SVM_AD\\Output\\comparison_20261025_full\\303to304\\predictions.csv",
+      "metrics_sha256": "4c7fb3c389419f278d821353c70a7f35474eb33c163edca3cb79c2bd8615e603",
+      "predictions_sha256": "9a058386b230fef08349549cb002dbb3e5001180fbd61fbbe9dec9926060499d",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    },
+    {
+      "method": "TCA-SVM-AD",
+      "direction": "304to303",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.47,
+      "macro_f1": 0.41179231988055515,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          2,
+          0,
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          9,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          0,
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          13
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\TCA_SVM_AD\\Output\\comparison_20261025_full\\304to303\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\TCA_SVM_AD\\Output\\comparison_20261025_full\\304to303\\predictions.csv",
+      "metrics_sha256": "095349a52d4d934824d38d7d9b595cb60bb339745af062a8a9b6ecba8ad103ac",
+      "predictions_sha256": "c6c1c42e450f729ac85e2554a52b5b3baa235ee52b15d60c9a98bfa372731947",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    },
+    {
+      "method": "Graph-UDA",
+      "direction": "303to304",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.26,
+      "macro_f1": 0.23499121651295563,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          9,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          4,
+          1,
+          6
+        ],
+        [
+          0,
+          3,
+          8,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          13,
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          11,
+          0,
+          0,
+          6
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\Graph_UDA\\Output\\comparison_20261025_full\\303to304\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\Graph_UDA\\Output\\comparison_20261025_full\\303to304\\predictions.csv",
+      "metrics_sha256": "71c34958ddd2e2287b0466eb9151f97f427e57ced0c9fe592ab5638d44f56e05",
+      "predictions_sha256": "5045051540c735b69a02d0fa4bfb8c5566c2db446b1e5697ad229201423a81c0",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    },
+    {
+      "method": "Graph-UDA",
+      "direction": "304to303",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.56,
+      "macro_f1": 0.4944012621830429,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          11,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          13,
+          0,
+          3
+        ],
+        [
+          16,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          14
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\Graph_UDA\\Output\\comparison_20261025_full\\304to303\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\Graph_UDA\\Output\\comparison_20261025_full\\304to303\\predictions.csv",
+      "metrics_sha256": "a968ab367354a0cdfc0814353bedee1a8a0f5ee8224da06b1b7b53631706a2c5",
+      "predictions_sha256": "de6e12cb5fea57e348e2a6b2ec396b0067bc3bac2a17f5c92511b91b1003c038",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    },
+    {
+      "method": "TCDF-CAN",
+      "direction": "303to304",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.28,
+      "macro_f1": 0.1844115004492363,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\TCDF_CAN\\Output\\comparison_20261025_full\\303to304\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\TCDF_CAN\\Output\\comparison_20261025_full\\303to304\\predictions.csv",
+      "metrics_sha256": "e0dde1de189590d7f11000bb88148cc9c893814959ed1917cba7375cae1cd202",
+      "predictions_sha256": "a72b3546c76aa96894461c781dcb8a2c2f0d7fd836c57ebeb1bf86169c54c930",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    },
+    {
+      "method": "TCDF-CAN",
+      "direction": "304to303",
+      "samples": 100,
+      "smoke": false,
+      "accuracy": 0.34,
+      "macro_f1": 0.2145563973445841,
+      "class_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          14
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          1
+        ],
+        [
+          0,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          13,
+          0,
+          3
+        ]
+      ],
+      "metrics_path": "Experiment 2.0\\Comparative experiment\\TCDF_CAN\\Output\\comparison_20261025_full\\304to303\\metrics.json",
+      "predictions_path": "Experiment 2.0\\Comparative experiment\\TCDF_CAN\\Output\\comparison_20261025_full\\304to303\\predictions.csv",
+      "metrics_sha256": "3f56cfd2b8b6035ea63b6b6885f497298df53edb5b3400081374ee8884e78b49",
+      "predictions_sha256": "0a143a08b3330311a92d20e60cb28c2a74333acec0b135a3ab10f1d1c2f87b19",
+      "fidelity": "verified_method_with_documented_GSHP_adaptations"
+    }
+  ]
+}

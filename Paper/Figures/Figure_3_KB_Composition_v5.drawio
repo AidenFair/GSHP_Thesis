@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" version="28.2.0" type="device">
+  <diagram id="kb-rda-v5" name="Knowledge base and RDA">
+    <mxGraphModel dx="1080" dy="1270" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="1270" background="#FFFFFF" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="artboard" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1080" height="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="inputs" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DCE5ED;swimlaneFillColor=#FBFCFD;strokeColor=#758694;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="20" width="840" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-title" value="Current sample" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="inputs">
+          <mxGeometry x="5" y="4" width="190" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-symbol" value="\(\boldsymbol{x}_i\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=24;fontStyle=0;" vertex="1" parent="inputs">
+          <mxGeometry x="20" y="40" width="160" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-header-fill" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;" vertex="1" parent="inputs">
+          <mxGeometry x="201" y="1" width="638" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="input-divider" value="" edge="1" parent="inputs" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.1;endArrow=none;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="0" as="sourcePoint" />
+            <mxPoint x="200" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="knowledge-title" value="Target-unit knowledge base" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=21;" vertex="1" parent="inputs">
+          <mxGeometry x="325" y="4" width="330" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-symbol" value="\(\mathcal K\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=23;fontStyle=0;" vertex="1" parent="inputs">
+          <mxGeometry x="655" y="2" width="35" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-item-0" value="Normal ranges" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="inputs">
+          <mxGeometry x="210" y="39" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-item-1" value="Class patterns" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="inputs">
+          <mxGeometry x="525" y="39" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-item-2" value="Key intervals" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="inputs">
+          <mxGeometry x="210" y="99" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-item-3" value="Threshold rules" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="inputs">
+          <mxGeometry x="525" y="99" width="300" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="rda" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=40;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DEE5E9;swimlaneFillColor=#FFFFFF;strokeColor=#6E7E89;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="215.0" width="1040" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="rda-title" value="Rule-Driven Algorithm (RDA)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=23;fontStyle=1;" vertex="1" parent="rda">
+          <mxGeometry x="15" y="5" width="1010" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="priority" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#EAE1D4;swimlaneFillColor=#FDFBF8;strokeColor=#95846D;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="20" y="60" width="310" height="162" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-title" value="Priority rules" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="priority">
+          <mxGeometry x="5" y="4" width="300" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-note" value="Stop at first match" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=19;" vertex="1" parent="priority">
+          <mxGeometry x="10" y="131" width="290" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="rule-hit" value="Rule hit?" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#F0E8DD;strokeColor=#95846D;strokeWidth=1.1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="rda">
+          <mxGeometry x="30" y="252" width="280" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="matching-group" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DCE7E0;swimlaneFillColor=#FAFCFA;strokeColor=#74877B;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="370" y="60" width="650" height="505" as="geometry" />
+        </mxCell>
+        <mxCell id="matching-group-title" value="Knowledge scores" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="matching-group">
+          <mxGeometry x="5" y="4" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="feature" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7EEE9;swimlaneFillColor=#FFFFFF;strokeColor=#7C8E81;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="matching-group">
+          <mxGeometry x="20" y="47" width="335" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="feature-title" value="Relative-feature match" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=21;" vertex="1" parent="feature">
+          <mxGeometry x="5" y="4" width="325" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="feature-equation" value="\(m_{i,k,j}=\begin{cases}1,&amp;\lambda_{i,j}=\lambda_{\nu,k,j}\\0.5,&amp;\begin{aligned}&amp;\lambda_{i,j}\ne\lambda_{\nu,k,j}\\&amp;\text{and }\lambda_{i,j}\lambda_{\nu,k,j}&gt;0\end{aligned}\\0,&amp;\text{otherwise}\end{cases}\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=18;" vertex="1" parent="feature">
+          <mxGeometry x="10" y="79" width="315" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="interval" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#E7EEE9;swimlaneFillColor=#FFFFFF;strokeColor=#7C8E81;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="matching-group">
+          <mxGeometry x="375" y="47" width="255" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="interval-title" value="Key-interval match" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=21;" vertex="1" parent="interval">
+          <mxGeometry x="5" y="4" width="245" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="interval-equation" value="\(\mathbb{1}[a_{\nu,k,j}\le x_{i,j}\le b_{\nu,k,j}]\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=18;" vertex="1" parent="interval">
+          <mxGeometry x="10" y="91" width="235" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="score" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DCE7E0;swimlaneFillColor=#FFFFFF;strokeColor=#74877B;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="matching-group">
+          <mxGeometry x="20" y="297" width="610" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="score-title" value="Equal-weight aggregation" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=21;" vertex="1" parent="score">
+          <mxGeometry x="5" y="4" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="score-symbol" value="\(\begin{aligned}S_i(k)={}&amp;\frac{1}{2\max(1,|\mathcal F_{i,k}|)}\sum_{j\in\mathcal F_{i,k}}m_{i,k,j}\\&amp;+\frac{1}{2\max(1,|\mathcal E_{i,k}|)}\sum_{j\in\mathcal E_{i,k}}\mathbb{1}[a_{\nu,k,j}\le x_{i,j}\le b_{\nu,k,j}]\end{aligned}\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=21;" vertex="1" parent="score">
+          <mxGeometry x="15" y="50" width="580" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#EAE1D4;swimlaneFillColor=#FDFBF8;strokeColor=#95846D;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="70" y="335" width="280" height="232" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-title" value="Score-based acceptance" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=22;" vertex="1" parent="acceptance">
+          <mxGeometry x="5" y="4" width="270" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-score" value="\(S_i(k_1)\geq 0.6\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=21;fontStyle=0;" vertex="1" parent="acceptance">
+          <mxGeometry x="10" y="65" width="260" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-margin" value="\(S_i(k_1)-S_i(k_2)\geq 0.1\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=21;fontStyle=0;" vertex="1" parent="acceptance">
+          <mxGeometry x="10" y="128" width="260" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-coverage" value="\(\min(\rho_{\mathrm{F}},\rho_{\mathrm{E}})\geq 0.5\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=21;fontStyle=0;" vertex="1" parent="acceptance">
+          <mxGeometry x="10" y="191" width="260" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DFEAE3;swimlaneFillColor=#FBFDFB;strokeColor=#74877B;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="20" y="610" width="270" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned-title" value="Assigned" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="assigned">
+          <mxGeometry x="5" y="4" width="260" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned-symbol" value="\(y_{\mathrm{R}}\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=23;fontStyle=0;" vertex="1" parent="assigned">
+          <mxGeometry x="10" y="37" width="250" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="uncertain" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#EDE4D8;swimlaneFillColor=#FDFBF8;strokeColor=#95846D;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="300" y="610" width="320" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="uncertain-title" value="Uncertain" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="uncertain">
+          <mxGeometry x="5" y="4" width="310" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="uncertain-symbol" value="\(y_{\mathrm{R}}=\mathrm{NULL}\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=0;" vertex="1" parent="uncertain">
+          <mxGeometry x="10" y="37" width="300" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#DEE7EF;swimlaneFillColor=#FBFCFD;strokeColor=#758694;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="rda">
+          <mxGeometry x="20" y="750" width="1000" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-title" value="Candidate ranking" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=1;fontSize=22;" vertex="1" parent="ranking">
+          <mxGeometry x="5" y="4" width="990" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-first" value="Promote \(y_{\mathrm R}\) to first" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=20;" vertex="1" parent="ranking">
+          <mxGeometry x="350" y="41" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-score" value="Descending \(S_i(k)\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=20;" vertex="1" parent="ranking">
+          <mxGeometry x="20" y="41" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-count" value="Take first \(\min(3,|\mathcal O_i|)\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontStyle=0;fontSize=20;" vertex="1" parent="ranking">
+          <mxGeometry x="680" y="41" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="candidates" value="" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=swimlane;horizontal=1;startSize=34;rounded=1;absoluteArcSize=1;arcSize=16;fillColor=#D3DFE8;swimlaneFillColor=#F7FAFC;strokeColor=#6F8393;strokeWidth=1.1;collapsible=0;container=1;recursiveResize=1;fontSize=19;fontStyle=0;swimlaneLine=1;" vertex="1" parent="1">
+          <mxGeometry x="390" y="1145.0" width="300" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="candidates-title" value="RDA candidates" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=20;fontStyle=1;" vertex="1" parent="candidates">
+          <mxGeometry x="5" y="4" width="290" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="candidates-symbol" value="\(\mathcal C_i^{\mathrm{R}}\)" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=26;fontStyle=0;" vertex="1" parent="candidates">
+          <mxGeometry x="20" y="39" width="260" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="rules-to-hit" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.4838709677419355;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="priority" target="rule-hit">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="222" as="sourcePoint" />
+            <mxPoint x="170" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule-hit-yes" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.05357142857142857;exitY=1.0;exitPerimeter=0;entryX=0.09259259259259259;entryY=0.0;entryPerimeter=0;" source="rule-hit" target="assigned">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="45" y="307" as="sourcePoint" />
+            <mxPoint x="45" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rule-hit-no" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.6428571428571429;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="rule-hit" target="acceptance">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="307" as="sourcePoint" />
+            <mxPoint x="210" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="features-to-score" value="" edge="1" parent="matching-group" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.27459016393442626;entryY=0.0;entryPerimeter=0;" source="feature" target="score">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187.5" y="267" as="sourcePoint" />
+            <mxPoint x="187.5" y="297" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="intervals-to-score" value="" edge="1" parent="matching-group" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.7909836065573771;entryY=0.0;entryPerimeter=0;" source="interval" target="score">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="502.5" y="267" as="sourcePoint" />
+            <mxPoint x="502.5" y="297" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="score-to-acceptance" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.0;exitY=0.48947368421052634;exitPerimeter=0;entryX=1.0;entryY=0.4956896551724138;entryPerimeter=0;" source="score" target="acceptance">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="450" as="sourcePoint" />
+            <mxPoint x="350" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="acceptance-pass" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.7037037037037037;entryY=0.0;entryPerimeter=0;" source="acceptance" target="assigned">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="567" as="sourcePoint" />
+            <mxPoint x="210" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="acceptance-fail" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.9285714285714286;exitY=1.0;exitPerimeter=0;entryX=0.09375;entryY=0.0;entryPerimeter=0;" source="acceptance" target="uncertain">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="567" as="sourcePoint" />
+            <mxPoint x="330" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assigned-to-ranking" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.135;entryY=0.0;entryPerimeter=0;" source="assigned" target="ranking">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="155" y="718" as="sourcePoint" />
+            <mxPoint x="155" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uncertain-to-ranking" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.44;entryY=0.0;entryPerimeter=0;" source="uncertain" target="ranking">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="718" as="sourcePoint" />
+            <mxPoint x="460" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="scores-to-ranking" value="" edge="1" parent="rda" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.9672131147540983;exitY=1.0;exitPerimeter=0;entryX=0.96;entryY=0.0;entryPerimeter=0;" source="score" target="ranking">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="547" as="sourcePoint" />
+            <mxPoint x="980" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inputs-to-rda" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="inputs" target="rda">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="180.0" as="sourcePoint" />
+            <mxPoint x="540" y="215.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rda-to-candidates" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;curved=0;html=1;strokeColor=#242222;strokeWidth=1.15;endArrow=classic;endFill=1;endSize=7;startArrow=none;fontFamily=Times New Roman;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" source="rda" target="candidates">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="1115.0" as="sourcePoint" />
+            <mxPoint x="540" y="1145.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yes-label" value="Yes" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=19;fontStyle=0;" vertex="1" parent="rda">
+          <mxGeometry x="5" y="440" width="35" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="no-label" value="No" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=19;fontStyle=0;" vertex="1" parent="rda">
+          <mxGeometry x="225" y="308" width="45" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="pass-label" value="All pass" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=18;fontStyle=0;" vertex="1" parent="rda">
+          <mxGeometry x="115" y="574" width="80" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="fail-label" value="Else" style="fontFamily=Times New Roman;fontColor=#222222;html=1;whiteSpace=wrap;spacing=0;shadow=0;shape=rectangle;fillColor=none;strokeColor=none;align=center;verticalAlign=middle;overflow=visible;fontSize=18;fontStyle=0;" vertex="1" parent="rda">
+          <mxGeometry x="335" y="574" width="48" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-unit" value="Target unit \(\nu\)" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="5" y="86" width="190" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-classes" value="Task classes \(\mathcal Y\)" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="5" y="121" width="190" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-normal-detail" value="\([l_{\nu,j},h_{\nu,j}]\)" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=21;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="210" y="65" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-pattern-detail" value="\(\lambda_{\nu,k,j}\in\{-2,-1,0,1,2\}\)" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="525" y="65" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-key-detail" value="3 variables · median · P10–P90" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="210" y="125" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="knowledge-threshold-detail" value="Unit / class / priority · AND / OR" vertex="1" parent="inputs" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="525" y="125" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-rule-set" value="\(\mathcal P_\nu\)" vertex="1" parent="priority" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=23;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="36" width="290" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-filter" value="Filter by \(\nu\) and \(\mathcal Y\)" vertex="1" parent="priority" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="72" width="290" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="priority-sort" value="Sort by priority" vertex="1" parent="priority" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=19;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="104" width="290" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="feature-levels" value="\(\lambda_{i,j},\lambda_{\nu,k,j}\in\{-2,-1,0,1,2\}\)" vertex="1" parent="feature" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="39" width="315" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="interval-range" value="\([a_{\nu,k,j},b_{\nu,k,j}]\)" vertex="1" parent="interval" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=21;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="39" width="235" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="interval-score-note" value="Inside: 1&lt;br&gt;Outside: 0" vertex="1" parent="interval" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=19;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="153" width="235" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="score-availability" value="Available variables only; empty component = 0" vertex="1" parent="score" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="15" y="160" width="580" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-score-label" value="Score level" vertex="1" parent="acceptance" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="40" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-margin-label" value="Class separation" vertex="1" parent="acceptance" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="103" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="acceptance-coverage-label" value="Evidence coverage" vertex="1" parent="acceptance" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="166" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="assigned-source" value="Rule class or accepted \(k_1\)" vertex="1" parent="assigned" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="5" y="74" width="260" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="uncertain-behavior" value="Rank by knowledge scores" vertex="1" parent="uncertain" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="10" y="74" width="300" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-list" value="Ranked list \(\mathcal O_i\)" vertex="1" parent="ranking" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=20;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="20" y="75" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-condition" value="If \(y_{\mathrm R}\ne\mathrm{NULL}\)" vertex="1" parent="ranking" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=19;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="350" y="75" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-preserve" value="Keep remaining order" vertex="1" parent="ranking" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=17;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="350" y="102" width="290" height="23" as="geometry" />
+        </mxCell>
+        <mxCell id="ranking-result" value="\(\mathcal C_i^{\mathrm R}\)" vertex="1" parent="ranking" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=24;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="680" y="75" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="candidates-detail" value="At most 3 task classes" vertex="1" parent="candidates" style="shape=rectangle;html=1;whiteSpace=wrap;overflow=visible;fillColor=none;strokeColor=none;fontFamily=Times New Roman;fontSize=18;fontStyle=0;fontColor=#222222;align=center;verticalAlign=middle;spacing=0;shadow=0;">
+          <mxGeometry x="15" y="76" width="270" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,53 @@
+{
+  "font": "Times New Roman",
+  "font_path": "C:\\Windows\\Fonts\\times.ttf",
+  "coordinates_recomputed": false,
+  "excluded_from_display": [
+    7
+  ],
+  "visible_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "original_axis_limits_preserved": true,
+  "samples_include": "training and held-out test partitions",
+  "input": "18 current endpoint features",
+  "vtmamba": "128-dimensional fusion features from a 30-step window",
+  "embedding": "independent per representation and unit; seed=42; perplexity=40; max_iter=1500",
+  "units": {
+    "303": {
+      "source": "source_data\\VTMamba_tSNE\\embedding_comparison_303.csv",
+      "source_sha256": "f3c8f0d948be7b1e06f4fd90eb4b3791319fdfa535129bce46125a617eb5c58a",
+      "embedded_samples": 5925,
+      "displayed_samples": 5718,
+      "displayed_class_counts": {
+        "0": 191,
+        "1": 1404,
+        "2": 175,
+        "3": 556,
+        "4": 605,
+        "5": 2787
+      },
+      "figure": "Figure_VTMamba_tSNE_303"
+    },
+    "304": {
+      "source": "source_data\\VTMamba_tSNE\\embedding_comparison_304.csv",
+      "source_sha256": "7611d0af4670218c0d7e5ffc0da5d91bf00ce8a176c09b64694755943755cad0",
+      "embedded_samples": 5863,
+      "displayed_samples": 5863,
+      "displayed_class_counts": {
+        "0": 175,
+        "1": 1515,
+        "2": 157,
+        "3": 2459,
+        "4": 41,
+        "5": 1516
+      },
+      "figure": "Figure_VTMamba_tSNE_304"
+    }
+  }
+}
