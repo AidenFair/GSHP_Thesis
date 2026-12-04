@@ -1,0 +1,13 @@
+# GSHP monitoring figure and equipment tables
+
+Source supplied by the user: `C:/Users/Aiden/Desktop/中英文对照.docx`.
+Imported on 2026-11-15 into active V2.2 Chinese and English Markdown.
+
+- Source Figure 6: `word/media/image150.jpg`, copied without image alterations to `../../Figure_GSHP_Monitoring_Interface.jpg`.
+- Source Tables 1–3: current manuscript Tables 3.1–3.3. Exact source cells are retained in `source_tables.json`.
+- The previous input-feature table is now Table 3.4.
+- Table 1 was transposed for readability. All numeric values and units were retained. The ambiguous source heading “Full Load Power Consumption Rating” is presented as a full-load coefficient of performance: 10196/1807 ≈ 5.64 and 10205/1942 ≈ 5.25; the ratio is stated in the table note. Water pressure was not reinterpreted as pressure drop.
+- Table 2 item 40 originally reads “Refrigerant mass flow rate (m³/h)”. The manuscript uses the neutral “Refrigerant flow rate (m³/h)” / “制冷剂流量（m³/h）”, retaining the unit without asserting a mass-flow measurement. The underlying quantity/unit needs confirmation.
+- On 2026-11-15, after initially asking to retain the ambiguous source names, the user confirmed that the motor terms refer to low-/high-pressure compressor stages and that “Low steam pressure” refers to low evaporating pressure. The current Table 3.3 therefore uses “低压级电机轴承温度过高” / “Excessive low-stage motor bearing temperature”, “高压级电机电流高” / “Excessive high-stage motor current”, and “蒸发压力低” / “Low evaporating pressure”. The bypass and oil-pump English labels also match the established manuscript terms “High bypass differential pressure” and “Low-stage oil pump not running”. Original source cells remain unchanged in source_tables.json.
+- The 54 system parameters are not asserted to contain the modeling variables as an exact subset. The user removed the explicit 24-raw-variable count from the current Chinese manuscript; the English mirror follows that removal. The platform fault inventory is not equated to the experimental class roster.
+- In a subsequent request on 2026-11-15, the user asked to adapt the DOCX Section 3.2 equipment description into manuscript Section 3.1. Beijing/YORK equipment, same structure and rated parameters, R134a, approximately 4059 kg refrigerant per unit, and closed buried-pipe heat exchange were incorporated. These details are corroborated by CWFBAN.pdf pp. 9–10 (manuscript reference [11]). The source DOCX’s January–December 2025 collection period was not adopted: the local Experiment 2.0 Data/303_修正版 and Data/304_修正版 README files, and CWFBAN, support October 2024–March 2025 with an approximately 1 min interval. The approximately 5000 kW claim remains omitted because its relationship to Table 3.1 is unclear.

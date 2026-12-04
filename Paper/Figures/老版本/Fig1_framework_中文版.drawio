@@ -1,0 +1,167 @@
+<mxfile host="Electron" agent="claude">
+  <diagram id="fig1-framework-zh" name="图1_系统主流程_中文版">
+    <mxGraphModel dx="1476" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cData" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontColor=#39618C;fillColor=#F4F9FE;strokeColor=#5B87B5;dashed=1;dashPattern=6 4;" value="&lt;b&gt;数据层&lt;/b&gt;" vertex="1">
+          <mxGeometry height="200" width="340" x="450" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="cStat" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontColor=#2B6299;fillColor=#F3F8FE;strokeColor=#3B82C4;dashed=1;dashPattern=6 4;" value="&lt;b&gt;统计通道&lt;/b&gt;" vertex="1">
+          <mxGeometry height="377" width="360" x="80" y="203" as="geometry" />
+        </mxCell>
+        <mxCell id="cArb" parent="1" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontSize=12;fontColor=#6B3F94;fillColor=#FAF6FD;strokeColor=#8E5DB4;dashed=1;dashPattern=6 4;" value="&lt;b&gt;LLM 仲裁 · 完全本地部署（数据不出厂）&lt;/b&gt;" vertex="1">
+          <mxGeometry height="360" width="770" x="250" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="scada" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fontSize=12;fontFamily=Helvetica;fillColor=#DFEBF7;gradientColor=#B9D2EC;strokeColor=#5B87B5;strokeWidth=2;shadow=1;" value="&lt;b&gt;SCADA 过程数据流&lt;/b&gt;&lt;br&gt;地源热泵 303 / 304 机组&lt;br&gt;（供暖季 · 1 分钟采样）" vertex="1">
+          <mxGeometry height="75" width="260" x="490" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="feat" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=18;fontSize=12;fontFamily=Helvetica;fillColor=#EAF3FC;gradientColor=#C6DCF2;strokeColor=#5B87B5;strokeWidth=2;shadow=1;" value="&lt;b&gt;特征构造&lt;/b&gt;&lt;br&gt;core-18 = 10 核心测点 + 8 派生量" vertex="1">
+          <mxGeometry height="55" width="260" x="490" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-1" edge="1" parent="1" source="kb" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=3;" target="rules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fontSize=12;fontFamily=Helvetica;fillColor=#E4F5E2;gradientColor=#BFE3BC;strokeColor=#4C9A52;strokeWidth=2;shadow=1;" value="&lt;b&gt;知识库（尽可能有文献依据）&lt;/b&gt;&lt;br&gt;类别先验经验（只是经验，不保证正确）&lt;div&gt;易混对&lt;/div&gt;&lt;div&gt;物理机制（文献依据或者自己验证）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="290" x="940" y="262.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mlpout" parent="1" style="shape=card;whiteSpace=wrap;html=1;fontSize=12;fontFamily=Helvetica;fillColor=#E7F2FF;gradientColor=#CBE1F7;strokeColor=#3B82C4;strokeWidth=2;" value="Top-2 候选 + 置信度" vertex="1">
+          <mxGeometry height="50" width="290" x="120" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="i65Oppvis2INeWPY9dTD-1" edge="1" parent="1" source="rules" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=3;fillColor=#008a00;strokeColor=#005700;" target="gate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;size=25;fontSize=12;fontFamily=Helvetica;fillColor=#E4F5E2;gradientColor=#BFE3BC;strokeColor=#4C9A52;strokeWidth=2;shadow=1;" value="&lt;b&gt;类别卡片描述&lt;br&gt;序列相似度&lt;/b&gt;" vertex="1">
+          <mxGeometry height="70" width="280" x="485" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="gate" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;fontFamily=Helvetica;fillColor=#FFF6DB;gradientColor=#FFE08A;strokeColor=#D9A521;strokeWidth=2;shadow=1;" value="&lt;b&gt;唤醒门&lt;/b&gt;&lt;br&gt;小模型置信度 &amp;lt; 0.7&amp;nbsp;&amp;nbsp;或&amp;nbsp;&amp;nbsp;规则 ≠ MLP ?" vertex="1">
+          <mxGeometry height="110" width="250" x="500" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="sleep" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;direction=south;fontSize=12;fontFamily=Helvetica;fillColor=#F4F5F7;gradientColor=#DCDFE4;strokeColor=#8C93A0;strokeWidth=2;" value="&lt;b&gt;睡眠区&lt;/b&gt;（64–92% 的行）&lt;br&gt;直接采纳 DPM 判定" vertex="1">
+          <mxGeometry height="70" width="250" x="130" y="596" as="geometry" />
+        </mxCell>
+        <mxCell id="pillSave" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fontSize=10;fontStyle=1;fontColor=#ffffff;fillColor=#2E9E96;strokeColor=none;" value="节省 64–92% 的 LLM 调用" vertex="1">
+          <mxGeometry height="22" width="210" x="150" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-9" edge="1" parent="1" source="mode" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;curved=0;" target="indom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mode" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;fontFamily=Helvetica;fillColor=#FFF6DB;gradientColor=#FFE08A;strokeColor=#D9A521;strokeWidth=2;shadow=1;" value="&lt;b&gt;小模型训练机组&lt;br&gt;= 当前机组 ?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="200" x="530" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-10" edge="1" parent="1" source="indom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.11;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;fillColor=#e1d5e7;strokeColor=#9673a6;" target="llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="indom" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=14;direction=south;fontSize=12;fontFamily=Helvetica;fillColor=#F1E8F9;gradientColor=#D5BCEB;strokeColor=#8E5DB4;strokeWidth=2;" value="&lt;b&gt;PROG_INDOM&lt;/b&gt;&lt;br&gt;域内程序：DPM优先" vertex="1">
+          <mxGeometry height="60" width="210" x="400" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-11" edge="1" parent="1" source="xdev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.923;entryY=0.006;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;fillColor=#e1d5e7;strokeColor=#9673a6;" target="llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xdev" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=14;direction=south;fontSize=12;fontFamily=Helvetica;fillColor=#F1E8F9;gradientColor=#D5BCEB;strokeColor=#8E5DB4;strokeWidth=2;" value="&lt;b&gt;PROG_XDEV&lt;/b&gt;&lt;br&gt;跨机组程序：规则优先" vertex="1">
+          <mxGeometry height="60" width="230" x="650" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.06;darkOpacity2=0.12;size=14;fontSize=12;fontFamily=Helvetica;fillColor=#F1E8F9;gradientColor=#D5BCEB;strokeColor=#8E5DB4;strokeWidth=2;shadow=1;" value="&lt;b&gt;本地大模型证据仲裁&lt;/b&gt;&lt;br&gt;DeepSeek-R1-Distill-Qwen-32B&lt;br&gt;vLLM · 单卡 A100 80 GB · 约 26–31 秒/条" vertex="1">
+          <mxGeometry height="85" width="320" x="470" y="1100" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="scada" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#5B87B5;strokeWidth=2;endArrow=block;endFill=1;" target="feat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="feat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#3B82C4;strokeWidth=2;endArrow=block;endFill=1;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mlp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="feat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4C9A52;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rules">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="629.96" y="203" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="feat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#3B82C4;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;fontColor=#2B6299;labelBackgroundColor=#ffffff;exitX=0;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="±10 分钟窗口">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="186" />
+              <mxPoint x="20" y="518" />
+            </Array>
+            <mxPoint x="120" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="mlpout" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#3B82C4;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;fontColor=#2B6299;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="gate" value="置信度">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#8C93A0;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="sleep" value="否">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="630" />
+              <mxPoint x="390" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#E08A00;strokeWidth=2.5;endArrow=block;endFill=1;fontSize=10;fontColor=#A66600;labelBackgroundColor=#ffffff;" value="是 · 唤醒">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="625" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#3B82C4;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0.003;entryY=0.501;entryDx=0;entryDy=0;entryPerimeter=0;" target="IqxcqX8m26Wiy-i7k7bn-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="534" />
+              <mxPoint x="450" y="727.1" />
+            </Array>
+            <mxPoint x="410" y="534" as="sourcePoint" />
+            <mxPoint x="440" y="732.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="kb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;dashed=1;strokeColor=#4C9A52;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;fontColor=#37703C;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=320;entryDy=83;entryPerimeter=0;" target="IqxcqX8m26Wiy-i7k7bn-13" value="RAG定向检索">
+          <mxGeometry relative="1" x="-0.4688" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="810" y="707.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="mode" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#8E5DB4;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;fontColor=#6B3F94;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xdev" value="跨机组（自动判别）">
+          <mxGeometry relative="1" x="-0.5088" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="llm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#2E9E96;strokeWidth=2.5;endArrow=block;endFill=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="IqxcqX8m26Wiy-i7k7bn-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="630" y="1255" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="sleep" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#8C93A0;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="直接采纳">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="50.04" y="613.5" />
+              <mxPoint x="50.04" y="1290" />
+            </Array>
+            <mxPoint x="470" y="1290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;" value="10min设备数据指纹&lt;br&gt;（对模型有利还是有弊）" vertex="1">
+          <mxGeometry height="60" width="290" x="120" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-13" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;fillColor=#fad9d5;strokeColor=#ae4132;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;证据打包+提示词构建&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;· 当前测点观测&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;· 设备画像&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;· 过去10分钟走势&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;· 候选集 = MLP top-2 与 规则判断&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;· 跨机组失真提示&lt;br&gt;· 知识库定向检索&lt;/div&gt;" vertex="1">
+          <mxGeometry height="146" width="320" x="465" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="IqxcqX8m26Wiy-i7k7bn-20" parent="1" style="shape=ext;double=1;rounded=0;whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;诊断输出&lt;/b&gt;&lt;/font&gt;&lt;div&gt;最终判断+证据依据+运维建议&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="320" x="470" y="1250" as="geometry" />
+        </mxCell>
+        <mxCell id="mlp" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fontSize=12;fontFamily=Helvetica;fillColor=#E7F2FF;gradientColor=#BCD9F5;strokeColor=#3B82C4;strokeWidth=2;shadow=1;" value="&lt;b&gt;轻量 MLP；KNN；GBDT；RBM-SVM&lt;/b&gt;&lt;div&gt;&lt;b&gt;4网络并行&lt;br&gt;&lt;/b&gt;仅在源机组数据上训练&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="290" x="120" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="zm71YItMFpPrTzQa_jsO-3" parent="1" style="shape=card;whiteSpace=wrap;html=1;fontSize=12;fontFamily=Helvetica;fillColor=#E7F2FF;gradientColor=#CBE1F7;strokeColor=#3B82C4;strokeWidth=2;" value="概率向量融合，算术平均" vertex="1">
+          <mxGeometry height="40" width="290" x="120" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="zm71YItMFpPrTzQa_jsO-4" edge="1" parent="1" source="mlp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;" target="zm71YItMFpPrTzQa_jsO-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zm71YItMFpPrTzQa_jsO-5" edge="1" parent="1" source="zm71YItMFpPrTzQa_jsO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="mlpout">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="380" as="sourcePoint" />
+            <mxPoint x="290" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,87 @@
+{
+  "provenance": "Base values used by tmp/add_304_timing_20261024.py and recorded in tmp/timing_304_20261024/audit.json. On 2026-11-04, T0 accuracy was aligned with the user-updated Table 4.3 in Paper/论文_V2.1.md: 90.83 for 303to304 and 93.51 for 304to303. On 2026-11-11, the author supplied new mean LLM-stage times in seconds for the 304to303 experiment (T0, T1, T2, T3). Sample counts for these means were not provided. For Figures 12 and 13, accuracy is the mean over 10 seeds in Tables 4.5 and 4.6 of Paper/V2.2/论文_V2.2.md (2026-11-12).",
+  "scores": {
+    "303to304": [
+      [
+        91.2,
+        90.146608892274
+      ],
+      [
+        78.14,
+        74.2787638423312
+      ],
+      [
+        41.05,
+        40.30578898225958
+      ],
+      [
+        15.25,
+        10.855683269476373
+      ],
+      [
+        65.98,
+        55.03052844878154
+      ]
+    ],
+    "304to303": [
+      [
+        93.65,
+        91.89029029639684
+      ],
+      [
+        82.16,
+        80.78237874097006
+      ],
+      [
+        40.92,
+        35.43490460157127
+      ],
+      [
+        14.99,
+        12.466199399624244
+      ],
+      [
+        57.17,
+        47.462197168009084
+      ]
+    ]
+  },
+  "timing": {
+    "303to304": [
+      {
+        "n": 51,
+        "mean": 216.8782933137255
+      },
+      {
+        "n": 62,
+        "mean": 195.97356384032258
+      },
+      {
+        "n": 65,
+        "mean": 175.57358250000013
+      },
+      {
+        "n": 65,
+        "mean": 287.96545996153844
+      }
+    ],
+    "304to303": [
+      {
+        "n": null,
+        "mean": 203.59
+      },
+      {
+        "n": null,
+        "mean": 160.43
+      },
+      {
+        "n": null,
+        "mean": 152.64
+      },
+      {
+        "n": null,
+        "mean": 301.99
+      }
+    ]
+  }
+}

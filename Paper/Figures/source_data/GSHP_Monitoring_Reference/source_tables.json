@@ -1,0 +1,248 @@
+{
+  "table_1": [
+    [
+      "Parameter",
+      "Capacity",
+      "Input Power",
+      "Full Load Power Consumption Rating",
+      "Full Load Current",
+      "Evaporator",
+      "Condenser"
+    ],
+    [
+      "",
+      "TR",
+      "kW",
+      "kW",
+      "kW/ kW",
+      "A",
+      "Water Flow Rate (L/s)",
+      "Water Pressure (kPa)",
+      "Water Flow Rate (L/s)",
+      "Water Pressure (kPa)"
+    ],
+    [
+      "Cooling Performance",
+      "2900",
+      "10196",
+      "1807",
+      "5.64",
+      "115",
+      "486",
+      "84",
+      "572",
+      "61"
+    ],
+    [
+      "Heating Performance",
+      "/",
+      "10205",
+      "1942",
+      "5.25",
+      "124",
+      "572",
+      "112",
+      "486",
+      "44"
+    ]
+  ],
+  "table_2": [
+    [
+      "No.",
+      "Parameter name",
+      "No.",
+      "Parameter name",
+      "No.",
+      "Parameter name"
+    ],
+    [
+      "1",
+      "Evaporator pressure (kPa)",
+      "19",
+      "Subcooler liquid level valve (%)",
+      "37",
+      "Compressor suction temperature (°C)"
+    ],
+    [
+      "2",
+      "Condenser pressure (kPa)",
+      "20",
+      "Economizer liquid level valve (%)",
+      "38",
+      "Load-side flow rate (m³/h)"
+    ],
+    [
+      "3",
+      "Intermediate pressure (kPa)",
+      "21",
+      "Economizer bypass valve (%)",
+      "39",
+      "Cooling water flow rate (m³/h)"
+    ],
+    [
+      "4",
+      "High-pressure/low-pressure protection switch",
+      "22",
+      "Low-pressure-stage oil pump differential pressure (kPa)",
+      "40",
+      "Refrigerant mass flow rate (m³/h)"
+    ],
+    [
+      "5",
+      "Compressor suction pressure (kPa)",
+      "23",
+      "High-pressure-stage oil pump differential pressure (kPa)",
+      "41",
+      "Buried-pipe-side flow rate (m³/h)"
+    ],
+    [
+      "6",
+      "Compressor discharge pressure (kPa)",
+      "24",
+      "Cooling water inlet temperature (°C)",
+      "42",
+      "Intermediate flow rate (m³/h)"
+    ],
+    [
+      "7",
+      "Low-pressure-stage oil sump pressure (kPa)",
+      "25",
+      "Cooling water outlet temperature (°C)",
+      "43",
+      "Fan power (kW)"
+    ],
+    [
+      "8",
+      "High-pressure-stage oil sump pressure (kPa)",
+      "26",
+      "Evaporator inlet temperature (°C)",
+      "44",
+      "Compressor power (kW)"
+    ],
+    [
+      "9",
+      "Low-pressure-stage oil pump pressure (kPa)",
+      "27",
+      "Evaporator outlet temperature (°C)",
+      "45",
+      "Pump power (kW)"
+    ],
+    [
+      "10",
+      "High-pressure-stage oil pump pressure (kPa)",
+      "28",
+      "Condenser inlet temperature (°C)",
+      "46",
+      "Total system power (kW)"
+    ],
+    [
+      "11",
+      "Economizer liquid level (%)",
+      "29",
+      "Condenser outlet temperature (°C)",
+      "47",
+      "Current (A)"
+    ],
+    [
+      "12",
+      "Subcooler liquid level (%)",
+      "30",
+      "Buried-pipe supply water temperature (°C)",
+      "48",
+      "Voltage (V)"
+    ],
+    [
+      "13",
+      "Low-pressure-stage thrust displacement (mil)",
+      "31",
+      "Buried-pipe return water temperature (°C)",
+      "49",
+      "Cooling capacity (kW)"
+    ],
+    [
+      "14",
+      "High-pressure-stage thrust displacement (mil)",
+      "32",
+      "Load-side supply water temperature (°C)",
+      "50",
+      "Heating capacity (kW)"
+    ],
+    [
+      "15",
+      "Low-pressure-stage safety valve (%)",
+      "33",
+      "Load-side return water temperature (°C)",
+      "51",
+      "Compressor on/off status (0/1)"
+    ],
+    [
+      "16",
+      "High-pressure-stage safety valve (%)",
+      "34",
+      "Saturated evaporating temperature (°C)",
+      "52",
+      "Operating mode (0/1)"
+    ],
+    [
+      "17",
+      "Power supply voltage (V)",
+      "35",
+      "Saturated condensing temperature (°C)",
+      "53",
+      "Compressor frequency (Hz)"
+    ],
+    [
+      "18",
+      "Hot gas bypass valve (%)",
+      "36",
+      "Compressor discharge temperature (°C)",
+      "54",
+      "Cumulative operating time (h)"
+    ]
+  ],
+  "table_3": [
+    [
+      "Operating status",
+      "Fault Symptoms",
+      "Fault cause",
+      "Whether shutdown occurred"
+    ],
+    [
+      "Guide vane limit switch not closed",
+      "The unit cannot be loaded normally or its startup is restricted, resulting in abnormal load regulation.",
+      "Guide vane actuator sticking, limit switch failure, or abnormal control signal.",
+      "Yes"
+    ],
+    [
+      "High bypass pressure difference",
+      "Abnormal flow in the bypass pipeline, resulting in reduced system efficiency.",
+      "Bypass valve failure, pipeline blockage, or differential pressure sensor inaccuracy.",
+      "No"
+    ],
+    [
+      "Low-voltage motor bearing temperature too high",
+      "Abnormal bearing temperature rise, accompanied by increased vibration or noise.",
+      "Poor lubrication, bearing wear or aging, insufficient cooling conditions, shaft misalignment, or prolonged high-load operation.",
+      "Yes"
+    ],
+    [
+      "High voltage motor current is high",
+      "Abnormally increased load borne by the high-pressure-stage compressor, accompanied by a motor overspeed alarm.",
+      "Excessive compressor load, power supply abnormalities, or winding failure.",
+      "Yes"
+    ],
+    [
+      "Low pressure stage oil pump is not running",
+      "Lubrication system failure, resulting in insufficient oil pressure.",
+      "Oil pump failure, power supply abnormalities, or control circuit problems.",
+      "Yes"
+    ],
+    [
+      "Low steam pressure",
+      "Reduced system heating capacity and unstable operation.",
+      "Insufficient heat transfer in the evaporator, insufficient refrigerant charge, or excessively low load.",
+      "No"
+    ]
+  ],
+  "table_3_note": "Note: “Whether shutdown occurred” is used to characterize fault severity, that is, whether the fault can trigger the unit protection logic and cause a forced system shutdown."
+}

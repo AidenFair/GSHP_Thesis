@@ -1,0 +1,92 @@
+{
+  "font": "Times New Roman",
+  "visible_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "samples_include": "Held-out same-unit test windows; sample at most 500 per true class without replacement (NumPy default_rng(42)).",
+  "input": "18 current endpoint features; feature-wise z-score.",
+  "vtmamba": "Classifier input for the same 30-step window: 128 features from each seed, standardized per dimension separately within each seed.",
+  "distance": "RMS Euclidean distance over ten seeds, computed by concatenating standardized features and dividing by sqrt(10).",
+  "embedding": "Independent t-SNE per unit and representation; random_state=42, perplexity=40, max_iter=1500, init=pca, learning_rate=auto, method=barnes_hut, angle=0.5.",
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "extraction_script": "tmp/vtmamba_tsne_10seeds_20261128/preview.py",
+  "evaluation_directory": "output/vtmamba_in_domain_10seeds_20261127",
+  "units": {
+    "303": {
+      "source": "source_data/VTMamba_tSNE/embedding_comparison_303.csv",
+      "source_sha256": "6428fc1f98a75bb70adde1f8fafc7e18924cde557abdc57a04b89df574cf83ff",
+      "figure": "Figure_VTMamba_tSNE_303",
+      "eligible_windows": 43778,
+      "embedded_samples": 3000,
+      "displayed_samples": 3000,
+      "displayed_class_counts": {
+        "0": 500,
+        "1": 500,
+        "2": 500,
+        "3": 500,
+        "4": 500,
+        "5": 500
+      },
+      "weights_sha256_by_seed": [
+        "5acb9fed0cc252ccf5d544f43cbfa446d3ed970f706cedd87bb88be55a3ef292",
+        "a8d436984e5272f19b2c71de7025874906e097d2b46e5877f2af2764a47f1e99",
+        "66b3e519c5fc39ceaa8cf3ce756cc503227dfa100660d49821cb949f8f17a80b",
+        "b066972b94eb69ec65d088812b0815fe5822958dfa3b74e229e9eb8439b16cdc",
+        "9151138de45af1b14516fcfd8152d319544dcdeebce60a280849ce39d2ce0201",
+        "bcfe3f8c60280dceb94f67cc4570ca3d6ce3dcadcf0bf911ad37c6383c0e8e53",
+        "1c8512f40796edf816933cb23b34cb2b0fd15c5f9535ee8416f04b25e66b5673",
+        "f5fa7c83611fb5a64ab2a3047f61344667a56c5b701c14880f832e7404bd9553",
+        "4f298a29ac14811cf55c2f2fa44068eda317245bdc9f42d592fc9826e2148b93",
+        "d85eaba29cefce3f4cd98d24dbb4461b82a462f479d5c72d663fbeefff1883ad"
+      ],
+      "kl_input": 1.0580263137817383,
+      "kl_fusion": 0.8566860556602478
+    },
+    "304": {
+      "source": "source_data/VTMamba_tSNE/embedding_comparison_304.csv",
+      "source_sha256": "100e9fcb7ae18e4e45dfa2e9e42baf406fdaa3bbacab0966ea05607b115bd9ca",
+      "figure": "Figure_VTMamba_tSNE_304",
+      "eligible_windows": 44900,
+      "embedded_samples": 2827,
+      "displayed_samples": 2827,
+      "displayed_class_counts": {
+        "0": 500,
+        "1": 500,
+        "2": 500,
+        "3": 500,
+        "4": 327,
+        "5": 500
+      },
+      "weights_sha256_by_seed": [
+        "a76e4f9b43313838de67b9d5d889d767715e819d6f881684e7dcb741eaa25427",
+        "91d1fc6dcdfc254dd3aa3852166a6d1352d24b160e489e8fc503381f4fca15e8",
+        "c43ce17cbf7b86e456a5b41423da9857576c8dab427230157dedbafbdd6bd7f5",
+        "ed884da80c14784cc75cafb7a9815c195b387c6cb35355ea474f5b414dbff803",
+        "ff5eecefef0fa8f90d1e6ffba3e677f19376048d39794c18697e8970e47adcc0",
+        "44843790773c8a32c00e3b7051b694335aa6a460f15921007943a6cd9f8fcade",
+        "f7338e284bc4fc9e04c6285ba7dc978388c80ef17295cf8ea162d0ebfc096d6a",
+        "9ff27a501dc09eff6757f1260e651b80af91879633d02e3686a77f9b8789e51a",
+        "eeeaf6eb57f77217975edabb72de56ae4abba637dc7d595de562149d6feacc10",
+        "14ba74d047df38d587aea61527ca3e12fd251b1dcacc92e87e0a4cdf3ebb2960"
+      ],
+      "kl_input": 1.0441412925720215,
+      "kl_fusion": 0.7576373815536499
+    }
+  }
+}
