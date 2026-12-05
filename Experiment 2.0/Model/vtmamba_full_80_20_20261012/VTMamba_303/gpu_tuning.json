@@ -1,0 +1,63 @@
+{
+  "trials": [
+    {
+      "batch_size": 1024,
+      "peak_allocated_gib": 1.0203661918640137,
+      "peak_reserved_gib": 1.107421875,
+      "samples_per_second": 19986.640953690254,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 2048,
+      "peak_allocated_gib": 1.6392502784729004,
+      "peak_reserved_gib": 1.908203125,
+      "samples_per_second": 35854.69599594349,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 4096,
+      "peak_allocated_gib": 2.8770174980163574,
+      "peak_reserved_gib": 3.13671875,
+      "samples_per_second": 60769.95312022152,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 8192,
+      "peak_allocated_gib": 5.330403804779053,
+      "peak_reserved_gib": 5.8984375,
+      "samples_per_second": 69093.30444029992,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 16384,
+      "peak_allocated_gib": 10.268924236297607,
+      "peak_reserved_gib": 11.490234375,
+      "samples_per_second": 72533.81112847217,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 24576,
+      "peak_allocated_gib": 15.208734035491943,
+      "peak_reserved_gib": 16.892578125,
+      "samples_per_second": 73748.2432656497,
+      "within_memory_target": true
+    },
+    {
+      "batch_size": 32768,
+      "peak_allocated_gib": 20.146600246429443,
+      "peak_reserved_gib": 22.380859375,
+      "samples_per_second": 74390.90068353148,
+      "within_memory_target": true
+    }
+  ],
+  "selected": {
+    "batch_size": 32768,
+    "peak_allocated_gib": 20.146600246429443,
+    "peak_reserved_gib": 22.380859375,
+    "samples_per_second": 74390.90068353148,
+    "within_memory_target": true
+  },
+  "device": "NVIDIA A100-SXM4-80GB",
+  "total_gib": 79.251708984375,
+  "memory_target": 0.75
+}

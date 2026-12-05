@@ -1,0 +1,28 @@
+303 1 {'epoch': 1, 'validation_accuracy': 0.9917365312576294, 'seconds': 3.686999999999898}
+303 2 {'epoch': 2, 'validation_accuracy': 0.9888348579406738, 'seconds': 2.9220000000000255}
+303 3 {'epoch': 3, 'validation_accuracy': 0.989970326423645, 'seconds': 2.905999999999949}
+303 4 {'epoch': 4, 'validation_accuracy': 0.9927458167076111, 'seconds': 2.905999999999949}
+303 5 {'epoch': 5, 'validation_accuracy': 0.9933134913444519, 'seconds': 2.9220000000000255}
+303 6 {'epoch': 6, 'validation_accuracy': 0.9937551021575928, 'seconds': 2.907000000000153}
+303 7 {'epoch': 7, 'validation_accuracy': 0.992304265499115, 'seconds': 2.9220000000000255}
+303 8 {'epoch': 8, 'validation_accuracy': 0.9928088784217834, 'seconds': 2.905999999999949}
+303 9 {'epoch': 9, 'validation_accuracy': 0.9936289191246033, 'seconds': 2.905999999999949}
+303 10 {'epoch': 10, 'validation_accuracy': 0.9902226328849792, 'seconds': 2.905999999999949}
+303 11 {'epoch': 11, 'validation_accuracy': 0.9882040619850159, 'seconds': 2.8899999999998727}
+303 304 {'samples': 44900, 'accuracy': 0.46944320712694876, 'macro_precision': 0.30882178926379283, 'macro_recall': 0.6211365599583555, 'macro_f1': 0.3840484848461369, 'normal_far': 1.0, 'missed_fault_rate': 0.008061721835947425, 'confusion': [[0, 1247, 0, 0, 362, 0], [349, 9653, 29, 0, 836, 0], [0, 3, 1051, 0, 22, 9], [0, 0, 0, 0, 0, 19462], [0, 0, 0, 0, 327, 0], [0, 61, 1348, 0, 94, 10047]]}
+304 1 {'epoch': 1, 'validation_accuracy': 0.9671158790588379, 'seconds': 3.157000000000153}
+304 2 {'epoch': 2, 'validation_accuracy': 0.9713199734687805, 'seconds': 3.0470000000000255}
+304 3 {'epoch': 3, 'validation_accuracy': 0.9800736904144287, 'seconds': 3.0779999999999745}
+304 4 {'epoch': 4, 'validation_accuracy': 0.9824925065040588, 'seconds': 3.0470000000000255}
+304 5 {'epoch': 5, 'validation_accuracy': 0.9782884120941162, 'seconds': 3.0470000000000255}
+304 6 {'epoch': 6, 'validation_accuracy': 0.982377290725708, 'seconds': 3.061999999999898}
+304 7 {'epoch': 7, 'validation_accuracy': 0.9719534516334534, 'seconds': 3.0470000000000255}
+304 8 {'epoch': 8, 'validation_accuracy': 0.9797857403755188, 'seconds': 3.094000000000051}
+304 9 {'epoch': 9, 'validation_accuracy': 0.9830684065818787, 'seconds': 3.0470000000000255}
+304 10 {'epoch': 10, 'validation_accuracy': 0.9903247952461243, 'seconds': 3.061999999999898}
+304 11 {'epoch': 11, 'validation_accuracy': 0.9879635572433472, 'seconds': 3.157000000000153}
+304 12 {'epoch': 12, 'validation_accuracy': 0.9838171005249023, 'seconds': 3.4839999999999236}
+304 13 {'epoch': 13, 'validation_accuracy': 0.9872725009918213, 'seconds': 3.4850000000001273}
+304 14 {'epoch': 14, 'validation_accuracy': 0.9854872226715088, 'seconds': 3.469000000000051}
+304 15 {'epoch': 15, 'validation_accuracy': 0.9861782789230347, 'seconds': 3.4839999999999236}
+304 303 {'samples': 43778, 'accuracy': 0.7407601991868061, 'macro_precision': 0.6580470527276577, 'macro_recall': 0.687217405169188, 'macro_f1': 0.6346781996308971, 'normal_far': 1.0, 'missed_fault_rate': 0.005290386010908495, 'confusion': [[0, 476, 0, 0, 583, 0], [120, 10904, 29, 2, 14, 5], [23, 41, 972, 0, 20, 207], [0, 0, 0, 4295, 0, 0], [33, 889, 48, 0, 3391, 5], [50, 6, 25, 8772, 1, 12867]]}

@@ -1,0 +1,30 @@
+Knowledge_Engine.py 使用说明
+
+位置：scripts/Knowledge_Engine.py。仅Python标准库，无模型训练、无API、无时序规则。
+数据源：Knowledge_Base.jsonl的类别数据特征与直观证据；_analysis/相对高低_303.json、相对高低_304.json的正常P10/P90基准。各类JSONL知识是当前使用的分类描述，分析JSON仅提供既有正常数值边界。
+
+运行：
+python scripts/Knowledge_Engine.py --unit 303 --sample sample.json --candidates 0 1 4 7 --output result.json
+sample.json为变量名到当前数值的对象。候选列表可直接使用VTMamba Top-4，未提供时比较目标机组全部类别。304不接受类别7，当前主实验屏蔽7的策略由调用方候选列表决定。
+导入：from Knowledge_Engine import KnowledgeEngine
+结果：KnowledgeEngine().predict(row, unit="303", candidates=[0,1,4,7])
+
+确定性判断：
+1. 低于正常P10为低于正常值；低于P10-0.2*abs(P10)为低于正常值很多。
+2. P10至P90（含边界）为正常范围内；超过P90为高于正常值；超过P90+0.2*abs(P90)为高于正常值很多。
+3. 对类别数据特征：等级完全一致记1，同方向但程度不同记0.5，其余记0；在有观测的知识变量上取均值。
+4. 对类别直观证据：当前值落在该类P10-P90区间内记1，否则记0；缺失不评分。P10/P90来自当前文档中保留小数的数值，区间外只表示不匹配，不等于物理排除该类。
+5. 总分=0.5*相对特征平均分+0.5*直观证据区间平均分。某一块完全缺失时该块为0，不把权重转给另一块。
+6. 默认两块证据的观测覆盖率均至少0.5、总分至少0.6、领先第二名至少0.1才输出label_id；同分必须拒判。其余label_id=null，state=uncertain，保留完整排名和suggested_label供审计。单候选时不使用分差条件，但仍检查覆盖和匹配程度。
+这些权重/拒判阈值为显式工程初值，尚未通过独立验证集标定，不是概率。不得把matched等同于确诊，suggested_label在uncertain时也不应被下游作为确定结论。
+
+输入不需要全23变量，当前CORE18中17个变量有知识描述；is_running没有对应知识，忽略。缺失/NaN/Inf按未观测处理；label、Timestamp等未在知识中定义的字段不参与得分。原始数值不会被修改，未知单位直接报错。
+
+输出保留每个候选的数值、正常区间、实际/期望高低、知识条目ID、各项得分与来源哈希。不能自动证明这些数据模式对应物理故障原因。
+
+验证：300条已保存实验观测的非网络逻辑检查、边界/缺失/同分/错误候选/标签与时间无关性检查通过。未测准确率、未调参、未接入main.py、未恢复已暂停实验。
+
+
+更新：固定阈值经验优先
+默认use_fixed=True：读取固定阈值先验经验.json，按优先级在给定候选范围内首个命中即采用。各条件需要相应有限数值，缺失不命中；未命中继续原知识评分，不默认类别5。返回fixed_match（原始条件及当前数值），state=fixed_rule；rankings及suggested_label仍为独立软匹配诊断信息，不应覆盖label_id。旧confidence仅作为历史元数据，不作为概率。
+use_fixed=False保留原评分引擎。已在本地完成300条样本准确率对照，详情见Code/Output/knowledge_engine_local_20261013。本轮未改阈值、未训练、未调用LLM。

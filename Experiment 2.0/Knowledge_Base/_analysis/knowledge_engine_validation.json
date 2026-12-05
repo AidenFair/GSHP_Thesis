@@ -1,0 +1,18 @@
+{
+  "samples_checked": 300,
+  "states": {
+    "uncertain": 74,
+    "matched": 226
+  },
+  "tests": [
+    "unknown class rejected",
+    "missing values abstain",
+    "normal boundary convention",
+    "170.25 pressure classified low",
+    "labels/timestamps ignored",
+    "ties abstain",
+    "finite bounded scores"
+  ],
+  "accuracy_evaluated": false,
+  "thresholds_tuned": false
+}

@@ -1,0 +1,11 @@
+﻿method,direction,accuracy,macro_f1,samples,fit_and_predict_seconds,smoke,run,metrics_path
+TCDF_CAN,303to304,0.16,0.04597701149425287,100,2.7094520999999077,True,smoke_verified,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\TCDF_CAN\Output\smoke_verified\303to304\metrics.json
+TCDF_CAN,304to303,0.16,0.04938271604938271,100,0.6787659999972675,True,smoke_verified,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\TCDF_CAN\Output\smoke_verified\304to303\metrics.json
+AWA_Ensemble,303to304,0.56,0.4795773596176822,100,1.9364601000015682,True,agent_smoke_20261025,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\AWA_Ensemble\Output\agent_smoke_20261025\303to304\metrics.json
+AWA_Ensemble,304to303,0.52,0.43280986583931885,100,0.038983899998129345,True,agent_smoke_20261025,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\AWA_Ensemble\Output\agent_smoke_20261025\304to303\metrics.json
+Graph_UDA,303to304,0.14,0.04093567251461988,100,2.907841799999005,True,smoke_verified,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Graph_UDA\Output\smoke_verified\303to304\metrics.json
+Graph_UDA,304to303,0.16,0.04597701149425287,100,0.6175608999983524,True,smoke_verified,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Graph_UDA\Output\smoke_verified\304to303\metrics.json
+TCA_SVM_AD,303to304,0.49,0.40155520246521254,100,0.12021870000171475,True,smoke_20261025_final,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\TCA_SVM_AD\Output\smoke_20261025_final\303to304\metrics.json
+TCA_SVM_AD,304to303,0.65,0.645658263305322,100,0.06935630000225501,True,smoke_20261025_final,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\TCA_SVM_AD\Output\smoke_20261025_final\304to303\metrics.json
+HDS_DANN,303to304,0.44,0.316941810092495,100,1.7110995999973966,True,agent_smoke_20261025,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\HDS_DANN\Output\agent_smoke_20261025\303to304\metrics.json
+HDS_DANN,304to303,0.37,0.2608358524278827,100,0.01448040000104811,True,agent_smoke_20261025,D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\HDS_DANN\Output\agent_smoke_20261025\304to303\metrics.json

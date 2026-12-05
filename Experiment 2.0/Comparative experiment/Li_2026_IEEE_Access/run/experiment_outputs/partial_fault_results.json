@@ -1,0 +1,92 @@
+{
+  "Boolean (100%)": {
+    "normal": {
+      "total": 6930,
+      "expert_correct": 6655,
+      "hybrid_correct": 5694,
+      "expert_acc": 0.9603,
+      "hybrid_acc": 0.8216
+    },
+    "fault": {
+      "total": 3570,
+      "expert_correct": 3159,
+      "hybrid_correct": 3386,
+      "expert_acc": 0.8849,
+      "hybrid_acc": 0.9485
+    },
+    "partial_fault": {
+      "total": 1745,
+      "expert_correct": 0,
+      "hybrid_correct": 970,
+      "expert_acc": 0.0,
+      "hybrid_acc": 0.5559
+    },
+    "overall": {
+      "total": 12245,
+      "expert_correct": 9814,
+      "hybrid_correct": 10050,
+      "expert_acc": 0.8015,
+      "hybrid_acc": 0.8207
+    }
+  },
+  "PMS-75%": {
+    "normal": {
+      "total": 6930,
+      "expert_correct": 6655,
+      "hybrid_correct": 5694,
+      "expert_acc": 0.9603,
+      "hybrid_acc": 0.8216
+    },
+    "fault": {
+      "total": 3570,
+      "expert_correct": 3159,
+      "hybrid_correct": 3386,
+      "expert_acc": 0.8849,
+      "hybrid_acc": 0.9485
+    },
+    "partial_fault": {
+      "total": 1745,
+      "expert_correct": 0,
+      "hybrid_correct": 970,
+      "expert_acc": 0.0,
+      "hybrid_acc": 0.5559
+    },
+    "overall": {
+      "total": 12245,
+      "expert_correct": 9814,
+      "hybrid_correct": 10050,
+      "expert_acc": 0.8015,
+      "hybrid_acc": 0.8207
+    }
+  },
+  "PMS-50%": {
+    "normal": {
+      "total": 6930,
+      "expert_correct": 1184,
+      "hybrid_correct": 1031,
+      "expert_acc": 0.1709,
+      "hybrid_acc": 0.1488
+    },
+    "fault": {
+      "total": 3570,
+      "expert_correct": 3257,
+      "hybrid_correct": 3314,
+      "expert_acc": 0.9123,
+      "hybrid_acc": 0.9283
+    },
+    "partial_fault": {
+      "total": 1745,
+      "expert_correct": 638,
+      "hybrid_correct": 758,
+      "expert_acc": 0.3656,
+      "hybrid_acc": 0.4344
+    },
+    "overall": {
+      "total": 12245,
+      "expert_correct": 5079,
+      "hybrid_correct": 5103,
+      "expert_acc": 0.4148,
+      "hybrid_acc": 0.4167
+    }
+  }
+}

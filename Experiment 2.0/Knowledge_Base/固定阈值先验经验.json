@@ -1,0 +1,449 @@
+{
+  "source": "Experiment 1.0/Knowledge_Base/gshp_fault_kb.json",
+  "note": "旧经验规则原样保留；非物理确诊阈值；未匹配不强制判类别5。",
+  "rules_by_unit": {
+    "303": [
+      {
+        "id": "R-IDLE-COLD",
+        "priority": 1,
+        "target_label_id": 3,
+        "confidence": 0.92,
+        "all": [
+          {
+            "field": "平均低级电机负载",
+            "op": "<=",
+            "value": 2
+          },
+          {
+            "field": "平均高级电机负载",
+            "op": "<=",
+            "value": 3
+          },
+          {
+            "field": "冷冻水出水温度",
+            "op": ">=",
+            "value": 17
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": "<=",
+            "value": 28
+          }
+        ],
+        "note": "冷态停机；可选加强 ΔP_ref<=10"
+      },
+      {
+        "id": "R-NORMAL-303",
+        "priority": 2,
+        "target_label_id": 0,
+        "confidence": 0.93,
+        "unit": "303",
+        "all": [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 190
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": ">=",
+            "value": 50
+          }
+        ],
+        "note": "303：高压满压/近满压带载"
+      },
+      {
+        "id": "R-MIDP",
+        "priority": 3,
+        "target_label_id": 7,
+        "confidence": 0.88,
+        "unit": "303",
+        "all": [
+          {
+            "field": "平均低级电机负载",
+            "op": ">=",
+            "value": 65
+          },
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": "between",
+            "value": [
+              110,
+              125
+            ]
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": "<=",
+            "value": 50
+          }
+        ],
+        "note": "303中冷凝高负荷；304可忽略"
+      },
+      {
+        "id": "R-EXH",
+        "priority": 4,
+        "target_label_id": 4,
+        "confidence": 0.85,
+        "all": [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 150
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": "between",
+            "value": [
+              30,
+              84
+            ]
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 52
+          }
+        ],
+        "note": "中负载高压热排气；与导流用负载分界"
+      },
+      {
+        "id": "R-GUIDE",
+        "priority": 5,
+        "target_label_id": 1,
+        "confidence": 0.88,
+        "any_groups": [
+          [
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": ">=",
+              "value": 150
+            },
+            {
+              "field": "平均低级电机负载",
+              "op": ">=",
+              "value": 85
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 55
+            }
+          ],
+          [
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": ">=",
+              "value": 150
+            },
+            {
+              "field": "平均低级电机负载",
+              "op": ">=",
+              "value": 70
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 63
+            }
+          ]
+        ],
+        "note": "主高负荷运行；304第二组与正常用HS分界"
+      },
+      {
+        "id": "R-OIL",
+        "priority": 6,
+        "target_label_id": 2,
+        "confidence": 0.8,
+        "any_groups": [
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 20
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 58
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 140
+            },
+            {
+              "field": "冷冻水出水温度",
+              "op": "<",
+              "value": 18
+            }
+          ],
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "between",
+              "value": [
+                8,
+                55
+              ]
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 110
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 40
+            }
+          ]
+        ],
+        "note": "残余热停机或偏载过渡"
+      },
+      {
+        "id": "R-IDLE-BYPASS",
+        "priority": 7,
+        "target_label_id": 5,
+        "confidence": 0.85,
+        "any_groups": [
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 5
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 110
+            }
+          ],
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 10
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": "<",
+              "value": 55
+            }
+          ]
+        ],
+        "note": "默认近停/旁路模态"
+      }
+    ],
+    "304": [
+      {
+        "id": "R-IDLE-COLD",
+        "priority": 1,
+        "target_label_id": 3,
+        "confidence": 0.92,
+        "all": [
+          {
+            "field": "平均低级电机负载",
+            "op": "<=",
+            "value": 2
+          },
+          {
+            "field": "平均高级电机负载",
+            "op": "<=",
+            "value": 3
+          },
+          {
+            "field": "冷冻水出水温度",
+            "op": ">=",
+            "value": 17
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": "<=",
+            "value": 28
+          }
+        ],
+        "note": "冷态停机；可选加强 ΔP_ref<=10"
+      },
+      {
+        "id": "R-NORMAL-304",
+        "priority": 2,
+        "target_label_id": 0,
+        "confidence": 0.9,
+        "unit": "304",
+        "all": [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 150
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": ">=",
+            "value": 50
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": "<=",
+            "value": 63
+          }
+        ],
+        "note": "304：高压带载但排气偏冷"
+      },
+      {
+        "id": "R-EXH",
+        "priority": 4,
+        "target_label_id": 4,
+        "confidence": 0.85,
+        "all": [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 150
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": "between",
+            "value": [
+              30,
+              84
+            ]
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 52
+          }
+        ],
+        "note": "中负载高压热排气；与导流用负载分界"
+      },
+      {
+        "id": "R-GUIDE",
+        "priority": 5,
+        "target_label_id": 1,
+        "confidence": 0.88,
+        "any_groups": [
+          [
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": ">=",
+              "value": 150
+            },
+            {
+              "field": "平均低级电机负载",
+              "op": ">=",
+              "value": 85
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 55
+            }
+          ],
+          [
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": ">=",
+              "value": 150
+            },
+            {
+              "field": "平均低级电机负载",
+              "op": ">=",
+              "value": 70
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 63
+            }
+          ]
+        ],
+        "note": "主高负荷运行；304第二组与正常用HS分界"
+      },
+      {
+        "id": "R-OIL",
+        "priority": 6,
+        "target_label_id": 2,
+        "confidence": 0.8,
+        "any_groups": [
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 20
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 58
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 140
+            },
+            {
+              "field": "冷冻水出水温度",
+              "op": "<",
+              "value": 18
+            }
+          ],
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "between",
+              "value": [
+                8,
+                55
+              ]
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 110
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": ">=",
+              "value": 40
+            }
+          ]
+        ],
+        "note": "残余热停机或偏载过渡"
+      },
+      {
+        "id": "R-IDLE-BYPASS",
+        "priority": 7,
+        "target_label_id": 5,
+        "confidence": 0.85,
+        "any_groups": [
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 5
+            },
+            {
+              "field": "冷凝器制冷剂压力",
+              "op": "<=",
+              "value": 110
+            }
+          ],
+          [
+            {
+              "field": "平均低级电机负载",
+              "op": "<=",
+              "value": 10
+            },
+            {
+              "field": "HS压缩机制冷剂排放温度",
+              "op": "<",
+              "value": 55
+            }
+          ]
+        ],
+        "note": "默认近停/旁路模态"
+      }
+    ]
+  }
+}

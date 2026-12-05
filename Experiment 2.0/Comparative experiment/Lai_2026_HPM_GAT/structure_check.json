@@ -1,0 +1,74 @@
+{
+  "device": "cpu",
+  "input": "synthetic shapes only",
+  "checks": [
+    {
+      "layout": "Shanghai",
+      "nodes": 5,
+      "dimensions": [
+        10,
+        5
+      ],
+      "device_instances": [
+        1,
+        4
+      ],
+      "heads": 6,
+      "node_classes": 4,
+      "symmetric_top_k": true,
+      "finite_gradients": true
+    },
+    {
+      "layout": "Suzhou",
+      "nodes": 4,
+      "dimensions": [
+        10,
+        5
+      ],
+      "device_instances": [
+        1,
+        3
+      ],
+      "heads": 6,
+      "node_classes": 4,
+      "symmetric_top_k": true,
+      "finite_gradients": true
+    },
+    {
+      "layout": "Dalian",
+      "nodes": 6,
+      "dimensions": [
+        10,
+        5
+      ],
+      "device_instances": [
+        1,
+        5
+      ],
+      "heads": 6,
+      "node_classes": 4,
+      "symmetric_top_k": true,
+      "finite_gradients": true
+    },
+    {
+      "layout": "GSHP",
+      "nodes": 4,
+      "dimensions": [
+        4,
+        4,
+        2,
+        2
+      ],
+      "device_instances": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "heads": 6,
+      "node_classes": 6,
+      "symmetric_top_k": true,
+      "finite_gradients": true
+    }
+  ]
+}

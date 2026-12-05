@@ -1,0 +1,1161 @@
+
+------PAGE 119257------
+Received 13 July 2026, accepted 30 July 2026, date of publication 3 August 2026, date of current version 10 August 2026.
+Digital Object Identifier 10.1 109/ACCESS.2026.3719708
+Enhancing Industrial Fault Diagnosis:
+A Probabilistic Expert System With
+LLM-Augmented Validation
+YUNPING LI 1, XIN TANG 1, YINBO DAI 1, HONGYU GAO 1, LIYU QIAN 1,
+AND ZHAOXIANG ZANG
+ 2
+1Kunming Cigarette Factory, Hongyun Honghe Tobacco (Group) Company Ltd., Kunming 650202, China
+2Faculty of Information Engineering and Automation, Kunming University of Science and Technology, Kunming 650500, China
+Corresponding author: Zhaoxiang Zang (zhaoxiang.zang@kust.edu.cn)
+This work was supported by the Science and Technology Program Project of Hongyun Honghe Tobacco (Group) Company Ltd.,
+under Grant HYHH2023ZN01.
+ABSTRACT Keeping industrial utility equipment reliable is a central problem in industrial predictive
+maintenance, especially for assets whose faults are reflected in coupled pressure, temperature, flow, power,
+and efficiency signals. Pure data-driven models can learn complex patterns but are difficult to audit, while
+conventional rule-based expert systems are interpretable but brittle when symptoms are incomplete. This
+paper proposes a Hybrid Probabilistic Expert System that combines a deterministic rule base, a Pattern
+Matching with Scoring (PMS) inference engine, and a Large Language Model (LLM) fallback for low-
+confidence cases. Diagnostic rules covering seven industrial asset types are organized by physical coupling
+structure, and PMS converts partial rule matches into normalized confidence scores. We also report a
+constrained Monte-Carlo coverage analysis to distinguish rule-space reachability from high-confidence
+diagnosability. On the controlled synthetic benchmark with a mock-LLM fallback, the hybrid system
+achieved a fault-only accuracy of 0.946 and a macro-F1 of 0.855, and repeated runs yielded a mean
+hybrid fault-only accuracy of 0.9464 with a 95% confidence interval of 0.0026. In an API-backed real-
+LLM experiment using DeepSeek v4-pro on a 100-sample synthetic subset, the hybrid system achieved
+0.96 accuracy, compared with 0.95 for the expert system and 0.93 for the Real LLM alone. To improve
+external validity, we further evaluated the method on public LBNL FDD and MetroPT time-series
+benchmarks after converting public time-series scenarios and windows into abnormal-parameter predicates.
+On 104 public benchmark samples, the expert system achieved 0.808 accuracy, the Real LLM achieved
+0.702, and the hybrid system achieved 0.779 with a false-alarm rate of 0.071. These results indicate that
+confidence-based expert-first routing can preserve interpretability while providing a controlled pathway for
+LLM assistance when symbolic evidence is weak or incomplete.
+INDEX TERMS Industrial fault diagnosis, predictive maintenance, probabilistic expert system, large
+language models, neuro-symbolic AI, rule coverage analysis, fallback validation.
+I. INTRODUCTION
+The uninterrupted operation of industrial utility equipment
+is foundational to modern production. Under the Industry
+4.0 paradigm, the cost of unexpected downtime has risen
+The associate editor coordinating the review of this manuscript and
+approving it for publication was Zhenbao Liu
+ .
+sharply, laying bare the weaknesses of traditional mainte-
+nance practices [1]. Reactive repairs carry heavy emergency
+costs, and calendar-based preventive work often wastes
+resources on still-healthy machines. Predictive maintenance
+(PdM) responds to these challenges by tapping into Industrial
+Internet of Things (IIoT) sensor data to spot performance
+drift and incipient hardware faults before they cascade
+VOLUME 14, 2026
+
+ 2026 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License.
+For more information, see https://creativecommons.org/licenses/by/4.0/ 119257
+------PAGE 119258------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+into failure [1], [2]. Catching early signs of efficiency
+loss—unusual energy draw or irregular output—is especially
+critical, since these patterns often herald serious mechanical
+degradation [2], [3].
+Two broad strategies have shaped PdM research. The
+first draws on data-driven deep learning, which provides
+strong automatic feature extraction and nonlinear pattern
+recognition. Convolutional Neural Networks (CNNs) and
+Long Short-Term Memory (LSTM) networks have both been
+applied with success to continuous condition monitoring
+[2], [4]. Y et employing these models in production settings
+carries well-known drawbacks: their decisions are opaque
+and resist physical explanation, they need large volumes of
+accurately labeled fault records that are often unavailable,
+and their accuracy degrades when operating conditions
+shift [3], [5].
+The second direction turns to rule-based expert systems,
+grounded in classical AI work such as MYCIN [6]. These
+systems encode domain knowledge as deterministic IF-
+THEN rules, sometimes augmented with Bayesian networks,
+giving each decision a clear logical trail and respecting
+physical limits [7], [8]. The trade-offs are familiar: extracting
+knowledge from experts is slow and expensive, unseen
+parameter combinations fall outside the rule set, and partial
+matches against strict rule definitions often produce no
+diagnosis [5], [9].
+The arrival of Large Language Models (LLMs) has opened
+another path, thanks to their broad world knowledge, zero-
+shot reasoning capacity, and ability to integrate heteroge-
+neous sources [10], [11]. But putting a standalone generative
+model in charge of safety-critical industrial diagnosis is
+risky. LLMs can produce answers that sound convincing
+yet get the physics wrong—so-called hallucinations—and
+they lack the physical grounding that factory-floor control
+systems depend on [12]. Retrieval-Augmented Generation
+(RAG) can curb hallucinations by anchoring the model to
+technical documentation, but the added latency and compute
+cost remain obstacles for real-time edge use [13].
+We attempt to reconcile these two extremes—symbolic
+determinism and generative flexibility—with a Hybrid
+Probabilistic Expert System that follows an ‘‘expert-first,
+LLM-fallback’’ design. Seven types of industrial assets
+are grouped by their physical coupling behavior: Parame-
+ter Aggregation equipment (boilers, chillers, HV AC units,
+air compressors), where variables interact strongly, and
+Parameter Independent equipment (vacuum machines, power
+distribution, water supply), where parameters drift more
+or less independently [2], [8]. A deterministic, physics-
+based expert system acts as the front-line diagnostic engine,
+using a Pattern Matching with Scoring (PMS) algorithm
+to handle incomplete symptom sets. In the hybrid decision
+layer, the LLM output is used only when the expert system
+returns a low-confidence or weak-evidence result; standalone
+LLM outputs are additionally recorded for baseline analysis
+[14], [15]. Throughout this design, the system is intended
+as a diagnostic decision-support tool—it surfaces evidence
+and ranked candidate diagnoses for review by maintenance
+personnel, rather than issuing autonomous equipment-control
+commands.
+This paper makes four main contributions. (1) It provides
+a structured knowledge-base construction procedure that
+links abnormal sensor parameters to physical fault labels
+under explicit equipment constraints. (2) It introduces a
+PMS inference engine that ranks partial rule matches using
+prior reliability, match fraction, specificity, and rule priority,
+thereby avoiding the all-or-nothing behavior of boolean
+expert systems. (3) It uses Monte-Carlo coverage analysis
+to quantify where the rule base can activate symbolic
+evidence, while reporting diagnostic accuracy separately.
+(4) It implements and evaluates an expert-first LLM fallback
+with both controlled synthetic data and public LBNL
+FDD/MetroPT benchmarks [16], [17], [18]. The evaluation
+includes mock and API-backed LLM settings, supervised
+abnormal-parameter and public-predicate baselines, robust-
+ness and sensitivity analyses, latency measurements, and
+public-data validation.
+II. RELATED WORK
+A. RULE-BASED EXPERT SYSTEMS IN FAUL T DIAGNOSIS
+Rule-based expert systems go back decades, with MYCIN
+in medical diagnosis as the canonical early example [6].
+In industry, deterministic IF-THEN systems found a natural
+home in equipment monitoring and fault isolation because
+their reasoning is transparent and auditable [7]. Over time,
+researchers added Bayesian networks and belief rule bases
+to model sensor uncertainty [8], [19]. What has held these
+systems back is the sheer effort of building the conditional
+probability tables that classical Bayesian inference needs—
+the well-known knowledge acquisition bottleneck. Comple-
+menting this, studies on rule-base completeness have used
+Monte Carlo sampling to show that rigid rule sets routinely
+leave big swaths of the physically feasible parameter space
+uncovered [9], [20]. Our approach continues this line of work
+but sidesteps explicit probability tables; confidence weights
+come directly from rule structure and how well conditions
+match.
+B. DATA-DRIVEN AND DEEP LEARNING APPROACHES
+Parallel to the symbolic thread, data-driven methods have
+gained substantial ground in PdM. The proliferation of IIoT
+sensors has made it feasible to deploy deep architectures:
+CNNs for vibration analysis, LSTMs for multivariate time
+series [2], [4]. These models are good at picking up
+nonlinear degradation signals that a human inspector might
+miss. Transfer learning and domain adaptation have been
+tried as remedies for the chronic shortage of labeled fault
+data across diverse equipment fleets [21]. Still, the core
+problem remains: deep networks are closed boxes. Their
+internal representations do not reveal the causal chain behind
+a diagnosis, which makes maintainers reluctant to trust
+119258 VOLUME 14, 2026
+------PAGE 119259------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+them [22], [23], [24]. Moreover, when operating loads
+change, model accuracy often falls off sharply, so a system
+that works in one plant may not work in another without
+extensive retraining [3], [25], [26].
+C. LARGE LANGUAGE MODELS FOR INDUSTRIAL
+DIAGNOSIS
+Large Language Models (LLMs) have drawn increasing
+attention for technical reasoning tasks. Foundation models
+such as GPT-4 carry broad knowledge that enables zero-shot
+interpretation of complex system anomalies [10], [11]. In the
+diagnostic domain, systems like FaultExplainer show how
+LLMs can turn raw anomaly detector outputs into readable
+reports for human operators [27]. That said, relying on
+a standalone LLM to classify faults is dangerous: these
+models are prone to producing text that reads plausibly
+but violates physical laws—the hallucination problem [12].
+RAG architectures partially address this by grounding the
+model in verified documents such as technical manuals or
+maintenance logs [13]. Benchmarks confirm that RAG lifts
+factual accuracy considerably [28], although it still struggles
+with structured quantitative reasoning and adds latency at
+inference time.
+D. NEURO-SYMBOLIC AND HYBRID APPROACHES
+The push to combine symbolic logic with neural flexibility
+has crystallized into the Neuro-Symbolic AI paradigm [29],
+[30], [31]. A common architecture couples a symbolic
+reasoning component with a neural perception or language
+module. In industrial diagnosis, expert-first designs are
+attractive because they allow validated rules to handle routine
+cases while reserving generative models for ambiguous, low-
+confidence, or weak-evidence patterns [14], [32], [33]. This
+structure is safer than placing an unconstrained LLM in direct
+control of a diagnostic decision, but it still raises practical
+questions: when should the LLM be invoked, how should
+expert and LLM outputs be arbitrated, and how can rule-base
+coverage be measured without assuming completeness?
+The present work addresses these questions through
+four design choices, summarized in Table 1. First, PMS
+scoring produces a graded confidence value rather than a
+binary rule outcome. Second, coverage analysis is used
+as a diagnostic audit of rule activation rather than as a
+claim of complete deployment readiness. Third, the LLM
+is used as a closed-label validator for low-confidence or
+weak-evidence cases. Fourth, the public-data benchmark
+uses evidence-aware arbitration: weak or absent predicate
+evidence preserves the expert decision, while strong evidence
+allows an LLM override only when the LLM gives a concrete
+diagnosis with sufficient confidence.
+III. METHODOLOGY
+Figure 1 presents the overall architecture of the Hybrid
+Probabilistic Expert System. Incoming sensor anomalies
+are first evaluated by a deterministic Pattern Matching
+with Scoring (PMS) engine; depending on the resulting
+confidence level, the system may additionally invoke an
+LLM-augmented fallback pathway for further validation.
+A. KNOWLEDGE REPRESENTATION AND EQUIPMENT
+TAXONOMY
+The rule base was built from the thermodynamic and
+operational characteristics of seven industrial asset types.
+Based on the coupling among their operating parameters, the
+assets are divided into two groups:
+1) Parameter Aggregation Equipment: Boilers, Air
+Compressors, Chillers, and HV AC systems. Their
+operational states arise from interactions among pres-
+sure, temperature, flow, load, and energy-consumption
+variables. Faults generally appear as multi-variate
+deviations rather than isolated parameter changes.
+2) Parameter Independent Equipment: V acuum
+Machines, Power Distribution, and Water Supply
+systems. Their internal parameters are more weakly
+coupled, so a fault is often associated with one
+dominant abnormal variable, such as local pressure loss
+or an electrical surge.
+Each diagnostic rule in the knowledge base is represented
+as an object ri = (Ci, Fi, Pi, Ai, θi):
+• Ci: a set of logical conditions on abnormal parameters,
+such as high fuel demand combined with low heat
+delivery;
+• Fi: the corresponding fault label;
+• Pi: a heuristic priority reflecting operational severity or
+typical fault ordering;
+• Ai: an explanation string for operators;
+• θi: a prior reliability weight used by PMS scoring.
+The rule-engineering process follows a reproducible
+sequence. First, each equipment type is decomposed into
+physically meaningful abnormal parameters, such as fuel
+demand, pressure bias, cooling delivery, refrigerant pres-
+sure, motor current, and reservoir recovery. Second, these
+parameters are mapped to candidate fault mechanisms
+using engineering knowledge and public benchmark doc-
+umentation. Third, each rule is encoded as a small set
+of abnormal-parameter predicates and assigned a prior
+reliability value: direct sensor-bias signatures receive higher
+priors, while broad degradation or control-abnormality rules
+receive lower priors. Fourth, feasibility constraints remove
+physically implausible combinations before coverage anal-
+ysis is performed. Finally, public benchmark rules are kept
+compact and source-specific because LBNL and MetroPT
+expose different sensors and fault taxonomies from the
+seven-equipment synthetic rule base.
+B. PATTERN MATCHING WITH SCORING (PMS) ENGINE
+In a conventional boolean expert system, if one condition in
+a rule fails, the entire rule fails silently. The PMS algorithm
+avoids this brittleness by working with continuous matching
+scores. Given a vector of observed anomaliesO, the algorithm
+walks the condition tree of each rule and computes a base
+VOLUME 14, 2026 119259
+------PAGE 119260------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+TABLE 1. Design issues addressed by the proposed expert-LLM diagnostic framework.
+FIGURE 1. The overall architecture and diagnostic routing workflow of the Hybrid Probabilistic Expert System.
+Matching Score—the fraction of satisfied conditions:
+Smatch(ri) =
+∑
+c∈Ci I(c satisfied by O)
+|Ci| × 100. (1)
+For activated rules, PMS computes a Final Confidence
+score used for normalized diagnostic confidence. This
+score accounts for the prior reliability θi, rule specificity
+(the number of explicit conditions, |Ci|), and the heuristic
+priority:
+Sconf (ri) = θi · Smatch(ri) · (1 + α · |Ci|) ·
+(
+1 + βPi
+)
+, (2)
+where α = 0.1 and β = 0.2 are smoothing hyperparameters.
+A rule is activated for diagnosis only when Smatch(ri) ≥
+Sminmatch; otherwise it is ignored by the inference engine. These
+raw scores are normalized over all K activated rules to yield
+a posterior diagnostic probability:
+P(ri | O) = Sconf (ri)∑K
+k=1 Sconf (rk )
+. (3)
+The confidence threshold τ (Section III-D) is then applied
+to this normalized probability. Candidate diagnoses are then
+ranked according to a multi-key sorting protocol: Smatch
+(descending) > Priority (ascending, where a smaller value
+indicates higher priority) > Specificity (descending).
+C. RULE COVERAGE AND PHYSICAL CONSTRAINTS
+A practical question for any symbolic diagnostic system is
+how much of the relevant diagnostic space can activate at least
+one meaningful rule. The full theoretical parameter space
+contains many physically impossible states, such as zero
+feedwater flow alongside rising steam pressure. We therefore
+restrict coverage analysis to the physically reachable state
+space Sreachable = {s∈ Stotal | s satisfies Cphys}.
+For the synthetic equipment domains, coverage is esti-
+mated by constrained Monte-Carlo sampling over Sreachable.
+A sample is counted as covered when at least one rule has
+a positive partial match. In (4), NMC denotes the number of
+feasible Monte-Carlo samples used for coverage estimation
+119260 VOLUME 14, 2026
+------PAGE 119261------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+in the corresponding equipment domain:
+Coverage = 1NMC NMC∑j=1 I (∃ri ∈ Rules :
+Smatch(ri | sj) > 0, sj ∈ Sreachable
+)
+. (4)
+Coverage is not the same as diagnostic accuracy. It indi-
+cates whether the knowledge base can surface symbolic evi-
+dence somewhere in the feasible state space; the final diagno-
+sis still depends on normalized confidence, rule conflicts, and
+any LLM fallback decision. For the public-data benchmark,
+coverage is reported over the finite abnormal-predicate space
+of the compact LBNL/MetroPT rule base. A public predicate-
+space state is counted as activated only when at least one
+public rule reaches the same Smatch ≥ Sminmatch criterion used by
+the inference engine. This public coverage value is therefore
+a rule-space sanity check, not a claim that every public
+time-series sample is diagnosed correctly.
+D. HYBRID VALIDATION WITH LLM
+The hybrid diagnostic layer is designed as an expert-first
+system. The PMS engine first produces a ranked list of
+candidate diagnoses and a normalized confidence value for
+the top rule. If this confidence is high enough, the symbolic
+diagnosis is accepted directly. If the confidence is below
+the routing threshold, a structured LLM prompt is created
+from the equipment type, abnormal-parameter predicates,
+candidate fault labels, and, where appropriate, compact
+rule-guide context. For baseline reporting, standalone LLM
+outputs may be generated for all evaluation samples; the
+hybrid system, however, adopts or rejects those outputs
+according to the routing and arbitration policy.
+For the controlled synthetic benchmark, we retain the
+legacy weighted-selection rule used in the original architec-
+ture. When P(rtop | O) ≥ τ , the expert diagnosis is accepted.
+When P(rtop | O) < τ, expert and LLM outputs are compared
+using fixed weights (expert weight 0.7, LLM weight 0.3), and
+the label with the larger weighted confidence is selected. This
+provides a reproducible baseline for studying confidence-
+threshold routing.
+For the public benchmark, the implementation uses a
+stricter evidence-aware arbitration policy. Predicate evidence
+is first categorized as none, weak, moderate, or strong.
+When evidence is absent or weak, the LLM can provide
+an interpretation but normally does not override the expert
+decision. When evidence is strong and the expert and
+LLM disagree, the LLM can override only if it returns
+a concrete non-Normal diagnosis with confidence at least
+0.75 and the expert confidence is below a source-specific
+cap. This rule prevents a generative model from replacing
+a plausible symbolic diagnosis on sparse or noisy public
+predicates. For public predicates, non-Normal rules must
+match at least one abnormal predicate, and sparse evidence is
+damped to avoid over-confident single-predicate diagnoses.
+LBNL Boiler, Chiller, and RTU use source-specific z-score
+thresholds and routing parameters; MetroPT uses stricter
+trend-derived predicates to control false alarms.
+The real-LLM experiments use DeepSeek v4-pro through
+an OpenAI-compatible chat-completion interface. API keys
+and model configuration are supplied by environment
+variables, and the prompts require closed-set JSON-style
+diagnostic outputs, confidence values, abnormal/normal self-
+checks, and evidence-sufficiency self-checks. Thus, the LLM
+is used as a bounded diagnostic assistant rather than as
+an unconstrained controller. The final diagnostic output is
+always presented as a ranked, evidence-annotated recom-
+mendation; maintenance personnel or a supervisory control
+layer retains the authority to accept, override, or escalate the
+suggested diagnosis.
+IV. EXPERIMENTAL SETUP
+A. DATA GENERATION AND SYNTHETIC MODELING
+Getting large volumes of accurately labeled fault data from
+live industrial plants is difficult—proprietary constraints and
+safety rules make it nearly impossible to share. We therefore
+built a synthetic data generator (data_generator.py,
+included in the project repository) whose outputs follow
+physically plausible operating ranges and feasibility con-
+straints for the seven equipment types under study. The
+generator creates 500 base operating cases per equipment
+type, each run at three relative Gaussian noise levels
+(σrel = 0, 5%, 10%), with per-parameter perturbation ˜x ∼
+N (x, (σrel · |x|)2). After perturbation, values are clipped
+to the configured physically plausible operating range and
+rechecked against equipment feasibility constraints. This
+produces 10,500 samples (7 × 500 × 3). Multiple noise
+levels let us check how well the system tolerates the kind of
+sensor drift and electromagnetic interference common in IIoT
+settings [34]. The dataset spans both normal conditions and
+labeled faults, giving a controlled foundation for comparison.
+To test early fault detection, the generator also produces
+incipient (partial) fault samples. For each equipment
+type and noise level, we attempt to generate partial-fault
+cases at 20% of the base count (100 per equipment×noise
+combination), pick a diagnostic rule at random, and satisfy
+all but one of its conditions—the missing parameter stays
+at its normal value. Rules with fewer than two conditions
+are skipped because no condition can be withheld while
+retaining a partial match. This mimics a situation where
+degradation is only partly visible: e.g., a boiler showing
+abnormal gas flow and low pressure while steam flow still
+looks normal during early combustion efficiency decline. The
+ground-truth label keeps the original rule’s fault class. Adding
+these partial-fault cases brings the total dataset to 12,245
+samples (10,500 base + 1,745 partial-fault).
+B. BASELINES AND EVALUATION MODELS
+The experiments compare symbolic, generative, hybrid, and
+supervised baselines.
+VOLUME 14, 2026 119261
+------PAGE 119262------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+1) Pure Expert System: the PMS rule engine alone,
+without any LLM fallback.
+2) Mock LLM: a controlled generative ablation with a
+calibrated reasoning accuracy and hallucination rate.
+It is retained only to reproduce the original synthetic
+routing experiment under fixed stochastic assumptions.
+3) Real LLM: an API-backed DeepSeek v4-pro diagnos-
+tic model. It receives structured prompts containing
+equipment context, abnormal predicates, candidate
+labels, and rule-guide information depending on
+prompt mode. It returns a closed-set fault label, confi-
+dence, abnormality decision, and evidence-sufficiency
+self-check.
+4) Hybrid (Ours): expert-first routing with LLM fall-
+back. The synthetic benchmark uses the legacy
+weighted-selection rule, while the public benchmark
+uses evidence-aware arbitration.
+5) Supervised ML Baselines: Logistic Regression,
+Decision Tree, Random Forest, ExtraTrees, Gradient-
+Boosting, MLP , and XGBoost trained on the same
+abnormal-parameter representation for synthetic data
+and the extracted predicate representation for public
+data. These baselines test discriminative performance,
+but they do not provide the transparent rule traces or
+coverage audit supplied by the PMS system.
+C. PUBLIC BENCHMARK VALIDATION PROTOCOL
+To address external validity beyond synthetic abnormal-
+parameter records, the implementation includes a public-data
+validation layer using LBNL FDD [16] and MetroPT
+[17], [18]. LBNL Boiler Plant, Chiller Plant, and RTU scenar-
+ios are evaluated as scenario-level fault-classification tasks
+by comparing each fault scenario with a corresponding fault-
+free baseline. Baseline cases are retained as normal-operation
+samples for false-alarm analysis. MetroPT compressor/APU
+records are segmented into fixed time windows around
+annotated air-leak and oil-leak periods and evaluated as
+window-level fault detection and classification.
+In both datasets, raw multivariate time series are converted
+into interpretable abnormal-parameter predicates before
+diagnosis. Examples include elevated fuel demand, reduced
+heat delivery, abnormal cooling delivery, low refrigerant
+pressure, repeated pressure drop, slow pressure recovery, high
+motor current, and high oil temperature. LBNL uses source-
+specific z-score thresholds because its scenario deviations
+are smaller than MetroPT’s operational variability; MetroPT
+uses stricter thresholds and trend-derived predicates to reduce
+false alarms. The public benchmark therefore evaluates
+the final diagnostic layer targeted by this paper: abnormal
+predicates to equipment fault labels. It does not claim to
+validate upstream time-series forecasting, anomaly detection,
+or every continuous-parameter rule used in the synthetic
+seven-equipment knowledge base.
+The main public Real LLM setting uses the kb-guided
+prompt mode. This mode provides compact fault-indicator
+mappings, predicate descriptions, and mechanism-sufficiency
+constraints, but does not give the LLM the ground-truth
+label. The default public benchmark also uses source-specific
+min_match and τ values, together with evidence-aware
+arbitration, to avoid over-relying on the LLM when public
+predicates are sparse.
+D. EVALUATION METRICS
+Model performance is evaluated using accuracy, fault-
+only accuracy, macro-averaged precision/recall/F1 over fault
+classes, Expected Calibration Error (ECE), false-alarm rate
+on normal samples, and rule-space coverage.
+1) Accuracy is the fraction of correctly classified samples
+across all normal and fault instances.
+2) Fault-only accuracy is computed only over samples
+whose ground-truth label is a fault, isolating diagnostic
+performance from normal-case dominance.
+3) Macro-F1 is computed over fault classes, excluding
+the normal/no-fault class. Predictions outside the
+closed set of candidate fault labels are treated as
+invalid or unknown and penalized against the true fault
+class.
+4) ECE compares confidence with empirical correctness
+over confidence bins.
+5) False-alarm rate is the proportion of normal samples
+diagnosed as non-Normal.
+6) Coverage measures whether at least one rule can
+activate in the constrained rule space. It is reported
+separately from accuracy because a covered state
+can still have low confidence or conflicting partial
+matches.
+For robustness, the synthetic benchmark also reports
+repeated-run means, standard deviations, and 95% confi-
+dence intervals. Hyperparameter sensitivity is evaluated for
+α, β, and τ . Latency and scalability are measured by
+increasing the number of PMS rules and reporting mean and
+P95 inference time.
+V. RESULTS
+A. COVERAGE
+Figure 2 reports the Monte-Carlo partial-match coverage
+estimates defined by (4), which range from 75.4% (Water
+Supply) to 100.0% (Power Distribution), with an average of
+92.6% across the seven equipment domains. These values
+indicate that the rule base usually provides at least one
+relevant partial diagnostic rule over the physically feasible
+state space. Coverage, however, is not identical to a high-
+confidence diagnosis: a partially activated rule can still
+produce low normalized confidence, which is precisely the
+case handled by the LLM fallback in Section III-D.
+B. DIAGNOSTIC ACCURACY
+Table 2 and Figure 3 show that the pure expert system
+posts the highest overall accuracy (0.933), largely because
+unmatched normal-operation samples default correctly to
+‘‘no fault.’’ Its fault-only accuracy (0.881) and macro F1
+(0.814) are lower, reflecting missed or ambiguous faults
+119262 VOLUME 14, 2026
+------PAGE 119263------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+FIGURE 2. Rule coverage percentage across the seven physical equipment domains.
+TABLE 2. Comprehensive diagnostic metrics comparing the Pure Expert System, Mock LLM, and the proposed Hybrid framework.
+FIGURE 3. Multi-dimensional radar chart comparing overall accuracy,
+fault-only accuracy, macro-precision, macro-recall, and macro-F1 from
+Table 2.
+where partial rule activation does not yield sufficient confi-
+dence. The hybrid model records the highest fault diagnosis
+accuracy (0.946), the strongest macro-recall ( 0.912), and the
+best macro-F1 (0.855). The LLM fallback thus broadens
+diagnostic reach while preserving precision.
+FIGURE 4. Kernel Density Estimation (KDE) plot revealing the
+multi-modal distribution of expert confidence scores.
+C. CALIBRATION
+The hybrid model records an ECE of 0.182, indicating
+moderate calibration. Compared with the pure expert system
+(ECE = 0.146), the hybrid pays a small calibration penalty
+for its gain in fault recall. Figure 4 plots the distribution
+of expert-system confidence scores, which falls into three
+modes: a dominant spike at zero (no rule activated), a narrow
+mid-confidence band from partial multi-rule matches, and a
+sharp peak at confidence = 1.0 for unambiguous single-rule
+VOLUME 14, 2026 119263
+------PAGE 119264------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+FIGURE 5. Stability of fault accuracy, macro-recall, and ECE across confidence thresholds.
+TABLE 3. Sensitivity to the confidence threshold τ in the controlled
+synthetic benchmark.
+matches. In the controlled synthetic benchmark, this natural
+clustering supports the default fallback threshold τ = 0.6,
+which separates ambiguous or low-confidence samples from
+high-confidence diagnoses.
+D. PARAMETER SENSITIVITY ANAL YSIS
+The fallback threshold τ is stable across a broad range
+because PMS confidence scores are naturally clustered.
+Single-rule matches tend to produce high confidence and
+are accepted directly; unmatched cases have near-zero
+confidence and are routed to the LLM; only a small
+mid-confidence band can change route as τ changes. The
+corresponding threshold sweep is reported in Table 3 and
+visualized in Figure 5.
+We also evaluated the PMS smoothing parametersα and β.
+The best hybrid macro-F1 was 0.8503 at α = 0.05, β = 0.1,
+while the default setting α = 0.1, β = 0.2 produced
+macro-F1 = 0.8488 and ECE = 0.1832. This grid search uses
+a separate 300-sample-per-equipment sensitivity run, so its
+absolute macro-F1 values are not expected to exactly match
+the 500-sample-per-equipment main benchmark in Table 2.
+The difference is small, so the default values are retained for
+FIGURE 6. Hybrid macro-F1 across the α/β grid.
+interpretability and consistency across experiments. Figure 6
+shows the macro-F1 grid overα and β, and Figure 7 shows the
+per-equipment PMS confidence distributions used to interpret
+routing stability.
+E. PER-EQUIPMENT ANAL YSIS
+For a more detailed view of hybrid model behavior across
+the seven equipment types, hybrid confusion matrices were
+computed on the synthetic test set (Figure 8). These matrices
+expose class-level precision and recall, indicating where
+overlapping fault signatures and low-confidence routing most
+affect diagnostic performance.
+1) CONFUSION MATRICES
+The confusion matrices show two recurring error patterns.
+First, many off-diagonal entries originate from normal
+119264 VOLUME 14, 2026
+------PAGE 119265------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+FIGURE 7. Per-equipment PMS confidence distributions used to interpret routing stability.
+samples routed through the mock LLM fallback and
+assigned to broad generic labels such as control instability,
+sensor calibration, or general performance degradation.
+This explains why the hybrid system improves fault recall
+while reducing overall accuracy relative to the expert-
+only baseline. Second, several equipment-specific fault pairs
+remain difficult to separate because their abnormal-parameter
+signatures overlap, such as refrigerant leak versus low coolant
+flow in Chiller, insufficient vacuum versus motor overload
+in V acuum Machine, and pipe blockage versus heat-related
+degradation in Water Supply. These patterns support the need
+for more specific fault signatures and conservative fallback
+arbitration.
+The following per-equipment results use the controlled
+synthetic benchmark and the same Mock LLM / legacy
+weighted-routing setting as Table 2. The expert system retains
+higher overall accuracy in each equipment group because
+normal cases and high-confidence direct matches are handled
+conservatively, while the hybrid system improves macro-F1
+in every group by recovering additional fault cases through
+fallback routing.
+2) PER-EQUIPMENT ACCURACY SUMMARY
+Table 4 compares Expert and Hybrid performance by
+equipment type, while Figure 9 visualizes the Hybrid per-
+equipment metrics. Together, they highlight a consistent
+trade-off. The expert system has higher per-equipment overall
+accuracy because conservative normal/default decisions are
+often correct, whereas the hybrid system improves macro-
+F1 across all equipment groups by increasing macro-recall.
+VOLUME 14, 2026 119265
+------PAGE 119266------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+FIGURE 8. Hybrid confusion matrices for the seven synthetic equipment categories.
+This recall gain is obtained with only small changes
+in macro-precision for most equipment categories. Boiler
+remains the lowest hybrid macro-F1 case (0.763), which is
+consistent with the overlap among pressure-, temperature-
+, and flow-related boiler fault signatures. V acuum Machine
+shows the smallest hybrid macro-F1 gain, indicating that its
+rule base would benefit from additional fault signatures or
+more finely separated operating regimes.
+F. INCIPIENT FAUL T DETECTION (PARTIAL SYMPTOM
+PRESENTATION)
+A notable property of the hybrid architecture is its capacity
+to detect incipient faults—early-stage degradation in which
+only a subset of diagnostic conditions are abnormal. To eval-
+uate this capability, partial-fault samples (Section IV -A) were
+used to compare the pure expert system and the hybrid
+framework across multiple activation thresholds.
+The identical 100% and 75% rows are expected: under
+the partial-fault generation protocol, lowering Sminmatch from
+100% to 75% does not introduce additional accepted expert
+diagnoses for partial-fault samples, so the hybrid system
+routes the same cases to the mock LLM fallback. Only at 50%
+does the relaxed threshold admit additional partial matches,
+at the cost of many false activations on normal samples.
+Two findings stand out in Table 5. First, the pure expert
+system is fundamentally unable to detect incipient faults
+119266 VOLUME 14, 2026
+------PAGE 119267------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+TABLE 4. Expert vs. Hybrid per-equipment comparison on the controlled synthetic benchmark with Mock LLM fallback and legacy weighted routing.
+FIGURE 9. Heatmap isolating performance metrics across the equipment taxonomy, highlighting
+equipment-specific differences in macro-F1 and recall.
+TABLE 5. Incipient fault detection rates comparing Expert-only and Hybrid architectures at varying activation thresholds Sminmatch.
+(0.0% detection at any threshold ≥ 75%), because partial-
+fault samples, by design, lack enough satisfied conditions to
+trigger a full rule activation. Second, the hybrid framework
+achieves a 55.6% incipient fault detection rate at the default
+threshold (S minmatch = 75%), a gain of +55.6 percentage
+points over the expert-only baseline. The mechanism is
+straightforward: when no rule fully activates for a partial-
+fault sample, the expert system returns near-zero confidence,
+which routes the case to the LLM fallback. In this controlled
+ablation, the mock LLM simulator represents an assumed
+fallback diagnostic capability with calibrated accuracy and
+hallucination rate; it demonstrates the value of routing
+incomplete cases to a second-stage diagnostic module rather
+than proving Real LLM reasoning on partial faults. Lowering
+the activation threshold to 50% lifts the expert’s partial detec-
+tion rate to 36.6%, but normal-sample accuracy crashes to
+17.1%. This supports using a second-stage fallback module,
+rather than aggressively lowering the symbolic activation
+VOLUME 14, 2026 119267
+------PAGE 119268------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+TABLE 6. Real LLM validation on the synthetic subset.
+TABLE 7. Public-data benchmark results using Real LLM outputs and
+evidence-aware arbitration.
+threshold, for handling incomplete symptom presentations in
+the controlled ablation.
+G. REAL LLM VALIDATION ON THE SYNTHETIC SUBSET
+The original mock-LLM experiment is retained as a con-
+trolled routing ablation, but it is not used as the sole
+evidence for LLM behavior. We therefore evaluated the same
+diagnostic interface with an API-backed Real LLM using a
+100-sample fault-only synthetic subset. Table 6 reports the
+Expert, Real LLM, and Hybrid results for this subset.
+The Real LLM result confirms that the LLM component
+can operate through the structured prompt interface without
+relying on the mock simulator. The hybrid result is slightly
+higher than both individual components on this subset. The
+result should be interpreted as a validation of the routing
+interface rather than as a claim that the LLM alone is a
+superior fault classifier.
+H. PUBLIC BENCHMARK RESUL TS ON LBNL FDD AND
+METROPT
+Table 7 summarizes the pooled public-data benchmark results
+using Real LLM outputs and evidence-aware arbitration.
+The public benchmark contains 104 samples from LBNL
+Boiler, LBNL Chiller, LBNL RTU, and MetroPT. The expert
+system remains the strongest single model on the pooled
+public benchmark, but the hybrid system preserves the
+expert false-alarm rate while allowing LLM validation on
+low-confidence cases. Compared with the legacy weighted
+routing rule, evidence-aware arbitration increased public
+benchmark accuracy from 0.712 to 0.779 while preserving
+the same false-alarm rate (0.071), supporting the need for
+conservative LLM arbitration on sparse public predicates.
+The result is intentionally more conservative than the
+synthetic benchmark because public predicates are sparse,
+source-specific, and extracted from real time-series data. The
+per-source breakdown is reported in Table 8.
+The public results reveal an important boundary of the
+method. MetroPT contains stronger and more repeated
+predicate patterns, and the hybrid system reaches 0.867 accu-
+racy. LBNL Chiller and RTU contain fewer scenario-level
+samples and sparser predicates, which limits both expert and
+LLM performance. Evidence-stratified public results further
+explain why arbitration must remain conservative: in strong-
+evidence cases, the expert system achieved 0.903 accuracy,
+compared with 0.726 for the LLM and 0.855 for the hybrid
+system; weak- and no-evidence cases provided little reliable
+basis for generative correction. This supports the paper’s
+central position: the proposed framework is a transparent
+diagnostic decision layer, but its performance depends on the
+quality and specificity of the abnormal predicates supplied
+to it.
+Public predicate-space activation coverage is 1.0 for all
+four public equipment groups under their source-specific
+min_match settings. Full-match coverage is also high:
+0.9963 for Boiler, 0.9997 for Chiller, 0.9881 for RTU, and
+0.9993 for MetroPT. All four public equipment groups also
+reached fault-class coverage of 1.0, indicating that every
+represented public fault label had at least one reachable
+symbolic rule pattern. These values are reported as rule-space
+sanity checks and are not treated as substitutes for sample-
+level accuracy.
+I. STATISTICAL ROBUSTNESS AND SUPERVISED
+BASELINES
+Repeated synthetic runs show that the main hybrid result
+is stable. Hybrid fault-only accuracy has mean = 0.9464,
+standard deviation = 0.0042, and 95% CI = 0.0026. Hybrid
+macro-F1 has mean = 0.8599, standard deviation = 0.0171,
+and 95% CI = 0.0106. Hybrid ECE has mean = 0.1808,
+standard deviation = 0.0059, and 95% CI = 0.0036. Table 9
+reports the supervised abnormal-parameter baselines on
+the synthetic benchmark used as additional performance
+references.
+The supervised synthetic baselines in Table 9 show that the
+abnormal-parameter representation contains useful discrimi-
+native information. As an auxiliary public-data comparison,
+public-predicate ML baselines were also evaluated on the
+final public-rule representation. On the pooled public split,
+the best overall accuracy was 0.8333, while MetroPT reached
+0.9444 accuracy for several tree-based models. However,
+the public supervised split used only 99 of 104 samples
+and 14 of 19 classes after filtering labels with fewer than
+two samples, and LBNL Boiler and Chiller could not
+support stratified source-specific holdout splits. These public
+ML results are therefore treated as auxiliary evidence that
+the predicates are informative, not as the main diagnostic
+comparison. Supervised models also do not provide rule-level
+explanations, coverage auditing, or explicit fallback routing,
+so they are reported as performance references rather than
+replacements for the PMS architecture.
+J. LATENCY AND SCALABILITY
+Table 10 reports PMS inference latency as the rule count
+increases.
+PMS inference scales approximately linearly with the
+number of rules and remains below one millisecond even at
+119268 VOLUME 14, 2026
+------PAGE 119269------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+TABLE 8. Per-source public benchmark results.
+TABLE 9. Supervised abnormal-parameter baselines on the synthetic
+benchmark.
+TABLE 10. PMS latency under increasing rule-base size.
+600 rules in this implementation. The local symbolic layer
+is therefore suitable for edge or near-real-time diagnostic
+screening. Real LLM latency is not included in this table
+because it depends on the model provider and network
+conditions; in the proposed architecture, the LLM is invoked
+selectively only for low-confidence or weak-evidence cases.
+VI. DISCUSSION
+The experiments support the central premise of the work,
+but they also call for a precise interpretation of the
+hybrid architecture. PMS scoring improves on rigid boolean
+rule matching by assigning confidence to partial symbolic
+evidence. The LLM fallback is useful when the expert system
+is uncertain, but the public benchmark shows that LLM output
+should be arbitrated conservatively rather than accepted as a
+universal correction. In the controlled synthetic benchmark,
+the hybrid system achieves the strongest fault-only accuracy
+and macro-F1. In the Real LLM synthetic subset, it reaches
+0.96 accuracy, slightly above both the expert system and the
+Real LLM alone. On public data, the expert system remains
+the strongest single component, and the hybrid system
+trades a small amount of pooled accuracy for a controlled
+fallback pathway and the same false-alarm rate as the expert
+system.
+The public benchmark is particularly informative because
+it separates three ideas that are easy to conflate. First,
+predicate extraction from real time-series data is an upstream
+problem with its own limitations. Second, rule-space
+coverage indicates whether symbolic evidence can activate,
+not whether the final diagnosis is necessarily correct. Third,
+LLM validation depends on the quality of the predicate
+evidence given to the model. MetroPT provides repeated
+and more separable pressure, current, and oil-temperature
+patterns, which explains the stronger hybrid performance.
+LBNL Chiller and RTU have fewer scenario-level samples
+and sparser public predicates, so both expert and LLM
+accuracy are lower.
+The sensitivity and repeated-run analyses suggest that the
+PMS scoring parameters are not fragile. The default α = 0.1
+and β = 0.2 are close to the best grid setting, and the near-flat
+τ curve follows from the clustered confidence distribution.
+Thus, the method does not depend on careful tuning of a
+narrow hyperparameter window. The latency experiment also
+indicates that PMS inference remains lightweight as the rule
+base grows, making it suitable as the front-line component in
+an industrial diagnostic pipeline.
+The main practical bottleneck remains knowledge engi-
+neering. Rule quality determines whether PMS confidence
+and LLM context are informative. The supervised abnormal-
+parameter baseline results, together with the auxiliary public-
+predicate baselines, confirm that the engineered features
+carry discriminative information, but supervised models
+do not provide the same audit trail, physical constraints,
+or coverage analysis. A data-assisted rule-mining audit
+did not identify high-purity rules that could be safely
+added without expert review, but it exposed repeated error
+signatures: some LBNL Chiller fouling cases produced
+no active public predicates, and some MetroPT Air Leak
+windows overlapped with Oil Leak predicate patterns. This
+direction is consistent with recent work on LLM-assisted
+maintenance rule extraction in industrial settings [35].
+A productive direction is therefore data-assisted rule refine-
+ment: supervised models or decision-tree audits can suggest
+missing predicate combinations, while domain experts and
+PMS constraints decide whether those combinations should
+become deployable rules.
+Safety also requires a bounded role for the LLM. In this
+architecture, the LLM does not directly control equipment.
+It receives a closed candidate-label set, structured abnor-
+mal predicates, rule-guide context, and evidence-sufficiency
+instructions. Evidence-aware arbitration rejects unknown
+labels and low-confidence overrides, and it normally pre-
+serves the expert decision under weak evidence unless the
+expert has no diagnosis and the LLM confidence is high.
+VOLUME 14, 2026 119269
+------PAGE 119270------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+For safety-critical interventions, the output should still be
+reviewed by maintenance personnel or a supervisory control
+layer.
+Several limitations remain. The controlled benchmark
+still uses synthetic abnormal-parameter records, although
+the added LBNL FDD and MetroPT experiments improve
+external validity. The public benchmark validates the final
+diagnostic decision layer after abnormal-predicate extraction;
+it does not validate an end-to-end forecasting and anomaly-
+detection pipeline. Public LBNL subsets are small and
+scenario-level, so per-source metrics should be interpreted
+cautiously. Finally, Real LLM behavior depends on model
+version, prompt design, and API conditions. For this reason,
+the LLM is treated as a bounded fallback component, not as
+an autonomous diagnostic authority.
+VII. CONCLUSION AND FUTURE WORK
+This study presented a Hybrid Probabilistic Expert System
+for industrial fault diagnosis. The system combines an inter-
+pretable rule base, PMS confidence scoring, rule-space cov-
+erage analysis, and selective LLM validation. The controlled
+synthetic benchmark shows that confidence-threshold routing
+improves fault diagnosis when symptoms are incomplete,
+while repeated-run analysis indicates that the result is stable.
+Real LLM validation confirms that the prompt-and-routing
+interface can operate with API-backed model outputs rather
+than only with a mock simulator. Public LBNL FDD [16]
+and MetroPT [17], [18] experiments further show that the
+same diagnostic layer can be applied to real public time-series
+benchmarks after abnormal predicates are extracted, although
+performance depends strongly on predicate quality and
+source-specific fault taxonomies.
+The main conclusion is therefore measured rather than
+absolute: expert-first LLM augmentation is useful when
+symbolic confidence is weak, but it should be constrained by
+closed-set labels, evidence checks, and conservative arbitra-
+tion. PMS provides the auditable front line; the LLM provides
+supplementary reasoning only under controlled conditions.
+This balance is appropriate for industrial settings where
+interpretability, false-alarm control, and safety boundaries are
+as important as raw classification accuracy. The architecture
+assumes human-in-the-loop oversight as the default oper-
+ating mode: the system proposes, explains, and calibrates,
+but a qualified operator makes the final safety-critical
+decision.
+Future work will focus on three directions. First, the
+upstream time-series forecasting and anomaly extraction
+stage should be evaluated end-to-end on larger industrial
+datasets. Second, rule acquisition should be improved
+through data-assisted and LLM-assisted rule proposal, fol-
+lowed by expert validation and physical-consistency checks.
+Third, deployment studies should measure Real LLM latency,
+prompt robustness, and human-in-the-loop decision support
+under live plant constraints [36], alongside cost-benefit
+analysis for predictive maintenance deployment [37].
+APPENDIX
+ABBREVIATIONS
+The following abbreviations are used in this manuscript:
+PdM Predictive Maintenance.
+IIoT Industrial Internet of Things.
+LLM Large Language Model.
+PMS Pattern Matching with Scoring.
+CNN Convolutional Neural Network.
+LSTM Long Short-Term Memory.
+HV AC Heating, V entilation, and Air Conditioning.
+RAG Retrieval-Augmented Generation.
+ECE Expected Calibration Error.
+KDE Kernel Density Estimation.
+AUTHOR CONTRIBUTIONS
+Conceptualization: Y unping Li and Zhaoxiang Zang; Data
+curation: Xin Tang, Yinbo Dai, and Hongyu Gao; Formal
+analysis: Zhaoxiang Zang; Funding acquisition: Y unping Li;
+Investigation: Y unping Li, Xin Tang, Yinbo Dai, Hongyu
+Gao, and Zhaoxiang Zang; Methodology: Yinbo Dai and
+Zhaoxiang Zang; Resources: Y unping Li and Liyu Qian; Soft-
+ware: Liyu Qian; V alidation: Y unping Li, Xin Tang, Hongyu
+Gao, and Liyu Qian; Writing—original draft: Zhaoxiang
+Zang; and Writing—review and editing: Zhaoxiang Zang. All
+authors have read and agreed to the published version of the
+manuscript.
+DATA AVAILABILITY
+The complete source code, synthetic data generator, and
+experimental scripts for this study are publicly available
+at https://github.com/zxzang/Probabilistic-Expert-System-
+with-LLM-Augmented-V alidation. The public benchmark
+data used in this study are available from the LBNL Fault
+Detection and Diagnostics Datasets and MetroPT repositories
+cited in the manuscript.
+CONFLICTS OF INTEREST
+The authors declare no conflicts of interest. The funders had
+no role in the design of the study; in the collection, analyses,
+or interpretation of data; in the writing of the manuscript; or
+in the decision to publish the results.
+ACKNOWLEDGMENT
+The authors would like to thank the editors and reviewers for
+their review efforts and helpful feedback.
+REFERENCES
+[1] T. Zonta, C. A. da Costa, R. da Rosa Righi, M. J. de Lima,
+E. S. da Trindade, and G. P . Li, ‘‘Predictive maintenance in the Industry
+4.0: A systematic literature review,’’ Comput. Ind. Eng., vol. 150,
+Dec. 2020, Art. no. 106889, doi: 10.1016/j.cie.2020.106889.
+[2] L. Lei, W. Li, S. Zhang, C. Wu, and H. Y u, ‘‘Research progress on data-
+driven industrial fault diagnosis methods,’’Sensors, vol. 25, no. 9, p. 2952,
+May 2025, doi: 10.3390/s25092952.
+[3] T. Zhou, T. Han, and E. L. Droguett, ‘‘Towards trustworthy machine
+fault diagnosis: A probabilistic Bayesian deep learning framework,’’
+Rel. Eng. Syst. Saf., vol. 224, Aug. 2022, Art. no. 108525, doi:
+10.1016/j.ress.2022.108525.
+119270 VOLUME 14, 2026
+------PAGE 119271------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+[4] C. Wang, Y . Sun, and X. Wang, ‘‘Image deep learning in fault diagnosis of
+mechanical equipment,’’ J. Intell. Manuf., vol. 35, no. 6, pp. 2475–2515,
+Aug. 2024, doi: 10.1007/s10845-023-02176-3.
+[5] J. L. Pérez-Ruiz, I. Loboda, I. González-Castillo, V . M. Pineda-Molina,
+K. A. Rendón-Cortés, and L. A. Miró-Zárate, ‘‘A comparative study of
+data-driven and physics-based gas turbine fault recognition approaches,’’
+Proc. Inst. Mech. Eng., O, J. Risk Rel., vol. 235, no. 4, pp. 591–609,
+Aug. 2021, doi: 10.1177/1748006x21989648.
+[6] E. H. Shortliffe, Computer-Based Medical Consultations: MYCIN.
+Amsterdam, The Netherlands: Elsevier, 1976.
+[7] S. Vranes, M. Stanojevic, and V . Stevanovic, ‘‘BEST-based diag-
+nostic systems for industrial plants,’’ WIT Trans. Ecol. Environ.,
+vol. 12, pp. 145–156, Jan. 1995, doi: 10.2495/AI950231. [Online]. Avail-
+able: https://www.witpress.com/elibrary/wit-transactions-on-information-
+and-communication-technologies/10/9591
+[8] B. S. Todd, R. Stamper, and P . Macpherson, ‘‘A probabilistic rule-based
+expert system,’’ Int. J. Bio-Med. Comput., vol. 33, no. 2, pp. 129–148,
+Sep. 1993, doi: 10.1016/0020-7101(93)90030-a.
+[9] V . Barr, ‘‘Applications of rule-base coverage measures to expert system
+evaluation,’’Knowl.-Based Syst., vol. 12, nos. 1–2, pp. 27–35, Apr. 1999,
+doi: 10.1016/s0950-7051(99)00005-2.
+[10] T. Brown et al., ‘‘Language models are few-shot learners,’’ in Proc. Adv.
+Neural Inf. Process. Syst., vol. 33, 2020, pp. 1877–1901.
+[11] M. J. Feldman, E. P . Hoffer, J. J. Conley, J. Chang, J. A. Chung,
+M. C. Jernigan, W. T. Lester, Z. H. Strasser, and H. C. Chueh, ‘‘Dedicated
+AI expert system vs generative AI with large language model for clinical
+diagnoses,’’JAMA Netw. Open, vol. 8, no. 5, May 2025, Art. no. e2512994,
+doi: 10.1001/jamanetworkopen.2025.12994.
+[12] Z. Ji, N. Lee, R. Frieske, T. Y u, D. Su, Y . Xu, E. Ishii, Y . J. Bang,
+A. Madotto, and P . Fung, ‘‘Survey of hallucination in natural language
+generation,’’ ACM Comput. Surv., vol. 55, no. 12, pp. 1–38, Dec. 2023,
+doi: 10.1145/3571730.
+[13] D. Edge, H. Trinh, N. Cheng, J. Bradley, A. Chao, A. Mody, S. Tru-
+itt, D. Metropolitansky, R. O. Ness, and J. Larson, ‘‘From local to
+global: A graph RAG approach to query-focused summarization,’’ 2024,
+arXiv:2404.16130.
+[14] Y . Zhao, S. Zhang, Y . Sun, W. Gu, Y . Sun, L. Wang, L. Shi, C. Huang,
+G. Y ang, L. Zhang, and D. Pei, ‘‘When LLMs listen to experts: Accurate
+failure diagnosis in operating systems,’’ inProc. IEEE/ACM 48th Int. Conf.
+Softw. Eng., Softw. Eng. Pract., Apr. 2026, pp. 46–57.
+[15] Q. He, J. Y u, and W. Wang, ‘‘Large language model-enhanced symbolic
+reasoning for knowledge base completion,’’ 2025, arXiv:2501.01246.
+[16] J. Granderson, G. Lin, Y . Chen, A. Casillas, P . Im, S. Jung, K. Benne,
+J. Ling, R. Gorthala, J. Wen, Z. Chen, S. Huang, and D. Vrabie, ‘‘LBNL
+fault detection and diagnostics datasets,’’ Dept. Lawrence Berkeley Nat.
+Lab., Berkeley, CA, USA, Tech. Rep. 991021960647704721, 2022, doi:
+10.25984/1881324.
+[17] B. V eloso, R. P . Ribeiro, J. Gama, and P . M. Pereira, ‘‘The MetroPT dataset
+for predictive maintenance,’’Sci. Data, vol. 9, no. 1, p. 764, Dec. 2022, doi:
+10.1038/s41597-022-01877-3.
+[18] B. V eloso, J. Gama, R. P . Ribeiro, and P . M. Pereira, ‘‘MetroPT2:
+A benchmark dataset for predictive maintenance,’’ Zenodo, 2022, doi:
+10.5281/zenodo.7766691.
+[19] G. Liu, J. Xu, and Z. Li, ‘‘On geometric algorithms for real-time grasping
+force optimization,’’ IEEE Trans. Control Syst. Technol., vol. 12, no. 6,
+pp. 843–859, Nov. 2004, doi: 10.1109/TCST.2004.833630.
+[20] J. D. Kiper, ‘‘Structural testing of rule-based expert systems,’’ ACM
+Trans. Softw. Eng. Methodol., vol. 1, no. 2, pp. 168–187, Apr. 1992, doi:
+10.1145/128894.128896.
+[21] X. Chen, R. Y ang, Y . Xue, M. Huang, R. Ferrero, and Z. Wang,
+‘‘Deep transfer learning for bearing fault diagnosis: A systematic review
+since 2016,’’ IEEE Trans. Instrum. Meas., vol. 72, pp. 1–28, 2023, doi:
+10.1109/TIM.2023.3244237.
+[22] S. Moosavi, M. Farajzadeh-Zanjani, R. Razavi-Far, V . Palade, and
+M. Saif, ‘‘Explainable AI in manufacturing and industrial cyber–physical
+systems: A survey,’’ Electronics, vol. 13, no. 17, p. 3497, Sep. 2024, doi:
+10.3390/electronics13173497.
+[23] Z. Alexander, D. H. Chau, and C. Saldaña, ‘‘An interrogative survey of
+explainable AI in manufacturing,’’ IEEE Trans. Ind. Informat., vol. 20,
+no. 5, pp. 7069–7081, May 2024, doi: 10.1109/TII.2024.3361489.
+[24] A. Jutte and U. Odyurt, ‘‘Explainable AI to improve machine learning
+reliability for industrial cyber-physical systems,’’ 2026,arXiv:2601.16074.
+[25] A. Li, C. Qiu, M. Kloft, P . Smyth, M. Rudolph, and S. Mandt, ‘‘Zero-
+shot anomaly detection via batch normalization,’’ in Proc. Adv. Neural Inf.
+Process. Syst., 2023, pp. 40963–40993.
+[26] M. Kavianpour, P . Kavianpour, A. Ramezani, and M. T. Beheshti, ‘‘A
+partial-imbalance robust domain adaptation framework for bearing fault
+diagnosis using physics-informed deep learning,’’ Measurement, vol. 257,
+Jan. 2026, Art. no. 118890, doi: 10.1016/j.measurement.2025.118890.
+[27] A. Khan, R. Nahar, H. Chen, G. E. Constante Flores, and C. Li,
+‘‘FaultExplainer: Leveraging large language models for interpretable fault
+detection and diagnosis,’’ Comput. Chem. Eng., vol. 199, Aug. 2025,
+Art. no. 109152, doi: 10.1016/j.compchemeng.2025.109152.
+[28] J. Li, Y . Y uan, and Z. Zhang, ‘‘Enhancing LLM factual accuracy with
+RAG to counter hallucinations: A case study on domain-specific queries
+in private knowledge-bases,’’ 2024, arXiv:2403.10446.
+[29] M. K. Sarker, L. Zhou, A. Eberhart, and P . Hitzler, ‘‘Neuro-symbolic
+artificial intelligence: Current trends,’’ AI Commun., vol. 34, no. 3,
+pp. 197–209, Mar. 2022, doi: 10.3233/aic-210084.
+[30] P . Hitzler, A. Eberhart, M. Ebrahimi, M. K. Sarker, and L. Zhou, ‘‘Neuro-
+symbolic approaches in artificial intelligence,’’ Nat. Sci. Rev., vol. 9, no. 6,
+p. 035, Jun. 2022, doi: 10.1093/nsr/nwac035.
+[31] K. Hamilton and A. Intizar, ‘‘Neuro-symbolic AI for predictive mainte-
+nance (PdM)—Review and recommendations,’’ 2026, arXiv:2602.00731.
+[32] Y .-N. Chuang, P . K. Sarma, P . Gopalan, J. Boccio, S. Bolouki, X. Hu,
+and H. Zhou, ‘‘Learning to route LLMs with confidence tokens,’’ 2024,
+arXiv:2410.13284.
+[33] Y .-N. Chuang, L. Y u, G. Wang, L. Zhang, Z. Liu, X. Cai, Y . Sui, V . Braver-
+man, and X. Hu, ‘‘Confident or seek stronger: Exploring uncertainty-based
+on-device LLM routing from benchmarking to generalization,’’ 2025,
+arXiv:2502.04428.
+[34] K. Shaheen, A. Chawla, and P . S. Rossi, ‘‘Trust-enhanced distributed
+Kalman filtering for sensor fault diagnosis in sensor networks,’’ IEEE
+Trans. Signal Inf. Process. over Netw., vol. 11, pp. 1178–1187, 2025, doi:
+10.1109/TSIPN.2025.3606167.
+[35] N. Tamascelli, N. Bhattacharya, C. Song, R. Borrison, and R. Gitzel,
+‘‘Leveraging large language models for robust maintenance rule
+extraction in industrial settings,’’ in Proc. IEEE 30th Int. Conf.
+Emerg. Technol. Factory Autom. (ETF A) , Sep. 2025, pp. 1–7, doi:
+10.1109/ETFA65518.2025.11205682.
+[36] Y . Li et al., ‘‘Large language models for manufacturing,’’ 2024,
+arXiv:2410.21418.
+[37] A. L. Busse, J. Metternich, and E. Abele, ‘‘Evaluating the benefits of
+predictive maintenance in production: A holistic approach for cost-benefit-
+analysis,’’ in Advances in Production Research. Cham, Switzerland:
+Springer, 2018, pp. 804–814, doi: 10.1007/978-3-030-03451-1_67.
+YUNPING LI is a Senior Technician, an Engi-
+neer, and a Electrical Maintenance Engineer with
+Kunming Cigarette Factory, Hongyun Honghe
+Group. He has devoted to research on energy
+efficiency, reliability, and safety of industrial
+power and energy systems. He has specialized in
+efficiency optimization and fault early warning
+analysis of factory power and energy supply
+systems, with 31 years of front-line experience
+in operation, maintenance, and fault diagnosis of
+industrial energy systems.
+XIN TANG received the bachelor’s degree in
+automation from Chang’an University, in 2013.
+He joined Kunming Cigarette Factory, Hongyun
+Honghe Group, in 2013. He is mainly engaged in
+research related to power supply and distribution
+technology and automatic control theory and
+technology.
+VOLUME 14, 2026 119271
+------PAGE 119272------
+Y. Li et al.: Enhancing Industrial Fault Diagnosis: A Probabilistic Expert System
+YINBO DAI received the Bachelor of Science
+degree in automation from Kunming University
+of Science and Technology, in 2001. He is cur-
+rently with Kunming Cigarette Factory, Hongyun
+Honghe Group. His research interests include
+automatic control and energy management.
+HONGYU GAO received the M.S. degree in low
+temperature refrigeration science from Kunming
+University of Science and Technology, in 2012.
+She is a Senior Technician and Engineer and an
+Electrical Maintenance Engineer with Kunming
+Cigarette Factory, Hongyun Honghe Group. Her
+research interests include automatic control of air
+compressors and air conditioning systems, energy
+management, and related fields.
+LIYU QIAN received the master’s degree in
+software engineering from Beihang University,
+in 2018. Currently, she is a Senior Technician and
+a Network Marketing Specialist with Kunming
+Cigarette Factory, Hongyun Honghe Group. With
+long-term engagement in research on cigarette
+process quality and the management of scientific
+and technological innovation, she has led the
+design and construction of the Cloud Sharing Plat-
+form for Scientific and Technological Innovation
+of Kunming Cigarette Factory. She is committed to building the enterprise’s
+technological innovation system and advancing the transformation and
+application of scientific research achievements.
+ZHAOXIANG ZANG received the B.S. degree
+in applied physics and the Ph.D. degree in con-
+trol science and engineering from the Huazhong
+University of Science and Technology (HUST),
+in 2008 and 2013, respectively. Currently, he is
+an Associate Professor with the Faculty of Infor-
+mation Engineering and Automation, Kunming
+University of Science and Technology (KUST);
+and a Research Fellow with the Key Laboratory
+of Artificial Intelligence, Y unnan. His research
+interests include machine learning, decision intelligence, reinforcement
+learning, and multi-modal learning.
+119272 VOLUME 14, 2026

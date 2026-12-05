@@ -1,0 +1,95 @@
+Knowledge_Victor_Base 使用说明
+
+一、它现在做什么
+
+Knowledge_Base.jsonl 保存28条文字知识。建库时仅把13条“数据特征”和13条
+“直观证据变量”编码成向量，共26条；两条“机组特征”作为固定画像。
+303检索14条候选，304检索12条候选。两个机组共用一个数据库，用unit_id隔开。
+
+模型为BGE-M3，生成1024维归一化语义向量。向量数据库使用Qdrant的本地持久化模式。
+这是真正通过Qdrant接口保存并检索的数据库，本地模式采用精确向量扫描，没有部署
+独立服务器，也没有构建HNSW图。所有编码与检索都在本机完成，不上传知识原文。
+
+检索输出包含：对应机组的固定画像、当前观测描述、相关知识原文与来源ID、相似度。
+相似度不是故障概率。生成的llm_context可以交给后续大模型，脚本本身不调用大模型。
+
+二、各文件是什么
+
+1. 机组特征_303.md、机组特征_304.md：两台机组的正常运行画像，供人修改维护。
+2. 数据特征_303.md、数据特征_304.md：每个类别各变量的相对高低，供人修改维护。
+3. 直观变量证据_303.md、直观变量证据_304.md：每个类别不超过3个直观证据变量。
+4. Knowledge_Base.md：把上述六份文档合成一份，便于人阅读。
+5. Knowledge_Base.jsonl：程序读取的知识源；每行一条知识，只有四个字段。
+6. Knowledge_Victor_Base/：实际向量数据库目录，程序读写，勿手工改内部数据。
+   - index_manifest.json：建库记录，包括模型版本、知识源哈希、向量数和维度。
+   - meta.json、collection/中的storage.sqlite等：Qdrant自动生成的配置和数据文件。
+   - .lock：数据库自动使用的访问锁文件。
+7. models/bge-m3/：把文字转为向量所需的模型，不是机组知识。
+   - pytorch_model.bin：BGE-M3的模型权重，是体积最大的文件。
+   - config.json、config_sentence_transformers.json、sentence_bert_config.json：模型配置。
+   - tokenizer.json、tokenizer_config.json、special_tokens_map.json、sentencepiece.bpe.model：
+     告诉模型怎样把文字切成可以处理的小片段。
+   - modules.json、1_Pooling/config.json：怎样把模型输出汇总成一个句子向量。
+   - README.md：模型作者提供的说明。
+   - download_manifest.json：下载版本与官方文件校验信息。
+8. verification/verification_report.json：实际检索检查结果，不是故障诊断准确率。
+9. verification/retrieval_example_303.json、retrieval_example_304.json：两次示例检索的完整结果。
+10. verification/llm_context_303.txt、llm_context_304.txt：示例中可以直接提供给LLM的文字。
+11. _analysis/：之前提炼特征时留下的统计和辅助材料，不参与本次向量检索。
+
+三、scripts下各脚本做什么
+
+build_knowledge_base.py：把六份源Markdown重新汇总成Knowledge_Base.md和Knowledge_Base.jsonl。
+prepare_embedding_model.py：下载固定版本BGE-M3并逐个校验文件；已有完整文件会直接复用。
+build_vector_index.py：把JSONL中的26条类别知识生成向量，并建立Knowledge_Victor_Base。
+retrieve_knowledge.py：按机组检索相关类别知识，附上固定画像，输出供LLM使用的内容。
+verify_vector_index.py：检查向量、知识原文、机组过滤、画像，以及关闭后重开是否仍能检索。
+kb_common.py：上述脚本共用的路径、知识校验和文本编码函数，平时不需要直接运行。
+requirements.txt：主要依赖及其版本，便于重新安装运行环境。
+environment_lock.txt：本次实际安装的全部Python包版本，便于复现实验环境。
+.venv/：本项目独立Python运行环境；包与依赖文件由安装工具自动生成。
+__pycache__/：Python自动生成的运行缓存，不是知识或向量数据库。
+
+四、在当前电脑怎样使用（PowerShell）
+
+先进入项目目录：
+Set-Location 'D:\Onedrive\GSHP Thesis'
+$env:PYTHONIOENCODING='utf-8'
+
+查询303：
+& '.\Experiment 2.0/Knowledge_Base\scripts\.venv\Scripts\python.exe' '.\Experiment 2.0/Knowledge_Base\scripts\retrieve_knowledge.py' --unit 303 --query '低级负载较高，高级负载接近零，两级负载明显不对称。' --top-k 4
+
+查询304：
+& '.\Experiment 2.0/Knowledge_Base\scripts\.venv\Scripts\python.exe' '.\Experiment 2.0/Knowledge_Base\scripts\retrieve_knowledge.py' --unit 304 --query '两级负载接近零，排气温度低，冷冻水出水温度偏高。' --top-k 4
+
+在命令末尾添加 --output '输出文件的路径.json' 可以把完整结果保存为JSON文件。
+添加 --type '直观证据变量' 或 --type '数据特征' 可以只检索其中一种知识。
+
+修改六份源Markdown后，依次执行：
+& '.\Experiment 2.0/Knowledge_Base\scripts\.venv\Scripts\python.exe' '.\Experiment 2.0/Knowledge_Base\scripts\build_knowledge_base.py'
+& '.\Experiment 2.0/Knowledge_Base\scripts\.venv\Scripts\python.exe' '.\Experiment 2.0/Knowledge_Base\scripts\build_vector_index.py'
+& '.\Experiment 2.0/Knowledge_Base\scripts\.venv\Scripts\python.exe' '.\Experiment 2.0/Knowledge_Base\scripts\verify_vector_index.py'
+
+重新建库会保留旧库为Knowledge_Victor_Base.backup-编号。不要同时运行建库和检索。
+查询时会核对JSONL与模型版本，若源文件修改后未重建数据库，程序会明确报错。
+已打开的KnowledgeRetriever需要关闭后重新打开，才能使用新数据库。
+
+若只修改Knowledge_Base.md，更新不会自动传回六份源文档；以后重新汇总会覆盖汇总文件。
+建议持续维护六份源文档，然后运行上述更新命令。直接改JSONL后仅需重建向量库，
+但再次运行build_knowledge_base.py时仍将以六份源文档为准。
+
+五、在另一台电脑重新安装
+
+使用Python 3.10或兼容版本新建虚拟环境，再安装CPU版PyTorch和其余依赖：
+python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r scripts/requirements.txt
+
+运行python scripts/prepare_embedding_model.py准备模型，再运行建库脚本即可。
+若模型目录已完整复制过去，编码与检索无需联网。虚拟环境不能直接跨电脑复制使用。
+
+正式故障诊断实验应从训练集构建数据特征；测试查询只描述观测，不提供真实标签。
+本次示例只验证检索流程，不能据此推断接入LLM后的诊断准确率。
+
+
+当前实验策略（2026-10-12更新）：不使用RAG/向量相似度；由main.py按VTMamba概率Top-2类别编号读取目标机组的数据特征、直观证据变量。目标机组不存在的候选类别明确标为无对应知识，不补选其他类别。知识高低措辞已更新，数值及原有判定边界不变。
+Knowledge_Victor_Base为旧版快照，当前未更新且不使用；若恢复向量检索，需要根据当前Knowledge_Base.jsonl重建索引，不能使用旧索引。

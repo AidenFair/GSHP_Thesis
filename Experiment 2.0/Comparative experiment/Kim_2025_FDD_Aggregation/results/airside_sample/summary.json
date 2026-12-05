@@ -1,0 +1,20 @@
+{
+  "fixture": "airside_sample.csv",
+  "sha256": "439ce165ba4f941590155fce63ab7a2fbb328cf3033f2324fab2a86be70aeab1",
+  "input_rows": 45723,
+  "no_timestamp": 0,
+  "diagnostic_events": 5396,
+  "by_diagnostic": {
+    "Duct Static Pressure Set Point Control Loop Dx": 765,
+    "Low Duct Static Pressure Dx": 765,
+    "High Duct Static Pressure Dx": 765,
+    "Supply-air Temperature Set Point Control Loop Dx": 765,
+    "Low Supply-air Temperature Dx": 765,
+    "High Supply-air Temperature Dx": 765,
+    "Operational Schedule Dx": 744,
+    "No Static Pressure Reset Dx": 31,
+    "No Supply-air Temperature Reset Dx": 31
+  },
+  "aggregate_rows": 1044,
+  "energy_impact_rows": 0
+}

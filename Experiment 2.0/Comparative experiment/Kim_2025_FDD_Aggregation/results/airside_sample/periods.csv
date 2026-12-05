@@ -1,0 +1,1045 @@
+period,interval,diagnostic,sensitivity,fault,okay,inconclusive,off,aggregate
+daily,2018-07-31,Duct Static Pressure Set Point Control Loop Dx,high,23,0,0,0,fault
+daily,2018-07-31,Duct Static Pressure Set Point Control Loop Dx,low,18,5,0,0,fault
+daily,2018-07-31,Duct Static Pressure Set Point Control Loop Dx,normal,23,0,0,0,fault
+daily,2018-07-31,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-07-31,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-07-31,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-07-31,High Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-07-31,High Supply-air Temperature Dx,low,12,12,0,0,okay
+daily,2018-07-31,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+daily,2018-07-31,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-07-31,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-07-31,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-07-31,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-07-31,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-07-31,Low Supply-air Temperature Dx,normal,5,19,0,0,okay
+daily,2018-07-31,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-07-31,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-07-31,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-07-31,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-07-31,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-07-31,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-07-31,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-07-31,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-07-31,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-07-31,Supply-air Temperature Set Point Control Loop Dx,high,23,0,0,0,fault
+daily,2018-07-31,Supply-air Temperature Set Point Control Loop Dx,low,23,0,0,0,fault
+daily,2018-07-31,Supply-air Temperature Set Point Control Loop Dx,normal,23,0,0,0,fault
+daily,2018-08-01,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-01,Duct Static Pressure Set Point Control Loop Dx,low,23,1,0,0,fault
+daily,2018-08-01,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-01,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-01,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-01,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-01,High Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-01,High Supply-air Temperature Dx,low,12,12,0,0,okay
+daily,2018-08-01,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+daily,2018-08-01,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-01,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-01,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-01,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-01,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-01,Low Supply-air Temperature Dx,normal,8,16,0,0,okay
+daily,2018-08-01,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-01,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-01,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-01,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-01,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-01,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-01,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-01,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-01,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-01,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-01,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-01,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-02,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-02,Duct Static Pressure Set Point Control Loop Dx,low,23,1,0,0,fault
+daily,2018-08-02,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-02,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-02,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-02,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-02,High Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-02,High Supply-air Temperature Dx,low,12,12,0,0,okay
+daily,2018-08-02,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+daily,2018-08-02,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-02,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-02,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-02,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-02,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-02,Low Supply-air Temperature Dx,normal,5,19,0,0,okay
+daily,2018-08-02,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-02,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-02,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-02,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-02,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-02,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-02,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-02,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-02,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-02,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-02,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-02,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-03,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-03,Duct Static Pressure Set Point Control Loop Dx,low,22,2,0,0,fault
+daily,2018-08-03,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-03,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-03,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-03,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-03,High Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-03,High Supply-air Temperature Dx,low,12,12,0,0,okay
+daily,2018-08-03,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+daily,2018-08-03,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-03,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-03,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-03,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-03,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-03,Low Supply-air Temperature Dx,normal,8,16,0,0,okay
+daily,2018-08-03,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-03,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-03,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-03,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-03,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-03,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-03,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-03,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-03,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-03,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-03,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-03,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-04,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-04,Duct Static Pressure Set Point Control Loop Dx,low,17,7,0,0,fault
+daily,2018-08-04,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-04,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-04,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-04,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-04,High Supply-air Temperature Dx,high,22,2,0,0,fault
+daily,2018-08-04,High Supply-air Temperature Dx,low,22,2,0,0,fault
+daily,2018-08-04,High Supply-air Temperature Dx,normal,22,2,0,0,fault
+daily,2018-08-04,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-04,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-04,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-04,Low Supply-air Temperature Dx,high,2,22,0,0,okay
+daily,2018-08-04,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-04,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-04,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-04,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-04,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-04,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-04,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-04,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-04,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-04,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-04,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-04,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-04,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-04,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-05,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-05,Duct Static Pressure Set Point Control Loop Dx,low,22,2,0,0,fault
+daily,2018-08-05,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-05,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-05,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-05,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-05,High Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-05,High Supply-air Temperature Dx,low,24,0,0,0,fault
+daily,2018-08-05,High Supply-air Temperature Dx,normal,24,0,0,0,fault
+daily,2018-08-05,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-05,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-05,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-05,Low Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-05,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-05,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-05,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-05,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-05,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-05,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-05,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-05,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-05,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-05,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-05,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-05,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-05,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-05,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-06,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-06,Duct Static Pressure Set Point Control Loop Dx,low,20,4,0,0,fault
+daily,2018-08-06,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-06,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-06,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-06,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-06,High Supply-air Temperature Dx,high,13,11,0,0,fault
+daily,2018-08-06,High Supply-air Temperature Dx,low,13,11,0,0,okay
+daily,2018-08-06,High Supply-air Temperature Dx,normal,13,11,0,0,fault
+daily,2018-08-06,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-06,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-06,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-06,Low Supply-air Temperature Dx,high,11,13,0,0,fault
+daily,2018-08-06,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-06,Low Supply-air Temperature Dx,normal,7,17,0,0,okay
+daily,2018-08-06,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-06,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-06,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-06,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-06,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-06,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-06,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-06,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-06,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-06,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-06,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-06,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-07,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-07,Duct Static Pressure Set Point Control Loop Dx,low,23,1,0,0,fault
+daily,2018-08-07,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-07,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-07,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-07,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-07,High Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-07,High Supply-air Temperature Dx,low,12,12,0,0,okay
+daily,2018-08-07,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+daily,2018-08-07,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-07,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-07,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-07,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+daily,2018-08-07,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-07,Low Supply-air Temperature Dx,normal,3,21,0,0,okay
+daily,2018-08-07,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-07,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-07,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-07,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-07,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-07,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-07,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-07,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-07,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-07,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-07,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-07,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-08,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-08,Duct Static Pressure Set Point Control Loop Dx,low,21,3,0,0,fault
+daily,2018-08-08,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-08,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-08,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-08,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-08,High Supply-air Temperature Dx,high,11,13,0,0,fault
+daily,2018-08-08,High Supply-air Temperature Dx,low,11,13,0,0,okay
+daily,2018-08-08,High Supply-air Temperature Dx,normal,11,13,0,0,okay
+daily,2018-08-08,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-08,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-08,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-08,Low Supply-air Temperature Dx,high,13,11,0,0,fault
+daily,2018-08-08,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-08,Low Supply-air Temperature Dx,normal,5,19,0,0,okay
+daily,2018-08-08,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-08,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-08,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-08,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-08,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-08,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-08,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-08,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-08,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-08,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-08,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-08,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-09,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-09,Duct Static Pressure Set Point Control Loop Dx,low,22,2,0,0,fault
+daily,2018-08-09,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-09,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-09,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-09,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-09,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-09,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-09,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-09,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-09,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-09,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-09,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-09,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-09,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-09,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-09,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-09,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-09,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-09,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-09,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-09,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-09,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-09,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-09,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-09,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-09,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-10,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-10,Duct Static Pressure Set Point Control Loop Dx,low,21,3,0,0,fault
+daily,2018-08-10,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-10,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-10,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-10,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-10,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-10,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-10,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-10,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-10,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-10,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-10,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-10,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-10,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-10,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-10,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-10,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-10,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-10,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-10,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-10,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-10,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-10,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-10,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-10,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-10,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-11,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-11,Duct Static Pressure Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-11,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-11,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-11,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-11,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-11,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-11,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-11,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-11,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-11,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-11,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-11,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-11,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-11,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-11,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-11,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-11,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-11,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-11,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-11,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-11,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-11,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-11,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-11,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-11,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-11,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-12,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-12,Duct Static Pressure Set Point Control Loop Dx,low,21,3,0,0,fault
+daily,2018-08-12,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-12,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-12,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-12,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-12,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-12,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-12,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-12,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-12,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-12,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-12,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-12,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-12,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-12,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-12,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-12,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-12,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-12,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-12,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-12,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-12,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-12,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-12,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-12,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-12,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-13,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-13,Duct Static Pressure Set Point Control Loop Dx,low,19,5,0,0,fault
+daily,2018-08-13,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-13,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-13,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-13,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-13,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-13,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-13,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-13,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-13,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-13,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-13,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-13,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-13,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-13,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-13,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-13,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-13,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-13,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-13,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-13,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-13,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-13,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-13,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-13,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-13,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-14,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-14,Duct Static Pressure Set Point Control Loop Dx,low,14,10,0,0,okay
+daily,2018-08-14,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-14,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-14,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-14,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-14,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-14,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-14,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-14,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-14,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-14,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-14,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-14,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-14,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-14,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-14,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-14,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-14,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-14,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-14,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-14,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-14,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-14,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-14,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-14,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-14,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-15,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-15,Duct Static Pressure Set Point Control Loop Dx,low,12,12,0,0,okay
+daily,2018-08-15,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-15,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-15,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-15,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-15,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-15,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-15,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-15,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-15,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-15,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-15,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-15,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-15,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-15,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-15,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-15,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-15,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-15,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-15,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-15,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-15,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-15,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-15,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-15,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-15,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-16,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-16,Duct Static Pressure Set Point Control Loop Dx,low,12,12,0,0,okay
+daily,2018-08-16,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-16,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-16,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-16,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-16,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-16,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-16,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-16,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-16,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-16,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-16,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-16,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-16,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-16,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-16,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-16,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-16,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-16,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-16,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-16,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-16,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-16,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-16,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-16,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-16,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-17,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-17,Duct Static Pressure Set Point Control Loop Dx,low,18,6,0,0,fault
+daily,2018-08-17,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-17,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-17,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-17,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-17,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-17,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-17,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-17,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-17,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-17,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-17,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-17,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-17,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-17,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-17,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-17,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-17,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-17,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-17,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-17,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-17,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-17,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-17,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-17,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-17,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-18,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-18,Duct Static Pressure Set Point Control Loop Dx,low,11,13,0,0,okay
+daily,2018-08-18,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-18,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-18,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-18,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-18,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-18,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-18,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-18,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-18,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-18,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-18,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-18,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-18,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-18,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-18,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-18,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-18,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-18,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-18,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-18,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-18,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-18,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-18,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-18,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-18,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-19,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-19,Duct Static Pressure Set Point Control Loop Dx,low,10,14,0,0,okay
+daily,2018-08-19,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-19,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-19,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-19,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-19,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-19,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-19,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-19,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-19,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-19,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-19,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-19,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-19,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-19,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-19,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-19,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-19,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-19,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-19,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-19,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-19,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-19,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-19,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-19,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-19,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-20,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-20,Duct Static Pressure Set Point Control Loop Dx,low,9,15,0,0,okay
+daily,2018-08-20,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-20,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-20,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-20,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-20,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-20,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-20,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-20,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-20,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-20,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-20,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-20,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-20,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-20,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-20,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-20,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-20,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-20,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-20,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-20,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-20,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-20,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-20,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-20,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-20,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-21,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-21,Duct Static Pressure Set Point Control Loop Dx,low,4,20,0,0,okay
+daily,2018-08-21,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-21,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-21,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-21,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-21,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-21,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-21,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-21,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-21,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-21,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-21,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-21,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-21,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-21,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-21,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-21,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-21,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-21,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-21,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-21,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-21,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-21,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-21,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-21,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-21,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-22,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-22,Duct Static Pressure Set Point Control Loop Dx,low,2,22,0,0,okay
+daily,2018-08-22,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-22,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-22,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-22,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-22,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-22,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-22,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-22,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-22,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-22,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-22,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-22,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-22,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-22,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-22,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-22,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-22,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-22,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-22,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-22,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-22,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-22,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-22,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-22,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-22,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-23,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-23,Duct Static Pressure Set Point Control Loop Dx,low,10,14,0,0,okay
+daily,2018-08-23,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-23,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-23,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-23,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-23,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-23,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-23,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-23,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-23,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-23,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-23,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-23,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-23,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-23,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-23,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-23,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-23,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-23,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-23,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-23,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-23,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-23,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-23,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-23,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-23,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-24,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-24,Duct Static Pressure Set Point Control Loop Dx,low,3,21,0,0,okay
+daily,2018-08-24,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-24,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-24,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-24,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-24,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-24,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-24,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-24,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-24,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-24,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-24,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-24,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-24,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-24,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-24,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-24,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-24,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-24,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-24,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-24,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-24,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-24,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-24,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-24,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-24,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-25,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-25,Duct Static Pressure Set Point Control Loop Dx,low,0,24,0,0,okay
+daily,2018-08-25,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-25,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-25,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-25,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-25,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-25,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-25,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-25,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-25,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-25,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-25,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-25,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-25,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-25,No Static Pressure Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-25,No Static Pressure Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-25,No Static Pressure Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-25,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-25,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-25,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-25,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-25,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-25,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-25,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-25,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-25,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-26,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-26,Duct Static Pressure Set Point Control Loop Dx,low,0,24,0,0,okay
+daily,2018-08-26,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-26,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-26,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-26,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-26,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-26,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-26,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-26,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-26,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-26,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-26,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-26,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-26,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-26,No Static Pressure Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-26,No Static Pressure Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-26,No Static Pressure Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-26,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-26,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-26,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-26,Operational Schedule Dx,high,24,0,0,0,fault
+daily,2018-08-26,Operational Schedule Dx,low,24,0,0,0,fault
+daily,2018-08-26,Operational Schedule Dx,normal,24,0,0,0,fault
+daily,2018-08-26,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-26,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-26,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-27,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-27,Duct Static Pressure Set Point Control Loop Dx,low,0,24,0,0,okay
+daily,2018-08-27,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-27,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-27,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-27,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-27,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-27,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-27,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-27,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-27,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-27,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-27,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-27,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-27,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-27,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-27,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-27,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-27,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-27,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-27,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-27,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-27,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-27,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-27,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-27,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-27,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-28,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-28,Duct Static Pressure Set Point Control Loop Dx,low,1,23,0,0,okay
+daily,2018-08-28,Duct Static Pressure Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-28,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-28,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-28,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-28,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-28,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-28,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-28,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-28,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-28,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-28,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-28,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-28,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-28,No Static Pressure Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-28,No Static Pressure Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-28,No Static Pressure Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-28,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-28,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-28,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-28,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-28,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-28,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-28,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-28,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-28,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-29,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-29,Duct Static Pressure Set Point Control Loop Dx,low,1,23,0,0,okay
+daily,2018-08-29,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-29,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-29,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-29,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-29,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-29,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-29,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-29,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-29,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-29,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-29,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-29,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-29,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-29,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-29,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-29,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-29,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-29,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-29,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-29,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-29,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-29,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-29,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-29,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-29,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-30,Duct Static Pressure Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-30,Duct Static Pressure Set Point Control Loop Dx,low,4,20,0,0,okay
+daily,2018-08-30,Duct Static Pressure Set Point Control Loop Dx,normal,23,1,0,0,fault
+daily,2018-08-30,High Duct Static Pressure Dx,high,0,24,0,0,okay
+daily,2018-08-30,High Duct Static Pressure Dx,low,0,24,0,0,okay
+daily,2018-08-30,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+daily,2018-08-30,High Supply-air Temperature Dx,high,0,24,0,0,okay
+daily,2018-08-30,High Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-30,High Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-30,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+daily,2018-08-30,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+daily,2018-08-30,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+daily,2018-08-30,Low Supply-air Temperature Dx,high,24,0,0,0,fault
+daily,2018-08-30,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+daily,2018-08-30,Low Supply-air Temperature Dx,normal,0,24,0,0,okay
+daily,2018-08-30,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+daily,2018-08-30,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+daily,2018-08-30,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+daily,2018-08-30,No Supply-air Temperature Reset Dx,high,1,0,0,0,inconclusive
+daily,2018-08-30,No Supply-air Temperature Reset Dx,low,1,0,0,0,inconclusive
+daily,2018-08-30,No Supply-air Temperature Reset Dx,normal,1,0,0,0,inconclusive
+daily,2018-08-30,Operational Schedule Dx,high,12,12,0,0,fault
+daily,2018-08-30,Operational Schedule Dx,low,12,12,0,0,okay
+daily,2018-08-30,Operational Schedule Dx,normal,12,12,0,0,fault
+daily,2018-08-30,Supply-air Temperature Set Point Control Loop Dx,high,24,0,0,0,fault
+daily,2018-08-30,Supply-air Temperature Set Point Control Loop Dx,low,24,0,0,0,fault
+daily,2018-08-30,Supply-air Temperature Set Point Control Loop Dx,normal,24,0,0,0,fault
+daily,2018-08-31,Duct Static Pressure Set Point Control Loop Dx,high,20,0,2,0,fault
+daily,2018-08-31,Duct Static Pressure Set Point Control Loop Dx,low,0,20,2,0,okay
+daily,2018-08-31,Duct Static Pressure Set Point Control Loop Dx,normal,20,0,2,0,fault
+daily,2018-08-31,High Duct Static Pressure Dx,high,0,19,2,0,okay
+daily,2018-08-31,High Duct Static Pressure Dx,low,0,19,2,0,okay
+daily,2018-08-31,High Duct Static Pressure Dx,normal,0,19,2,0,okay
+daily,2018-08-31,High Supply-air Temperature Dx,high,0,19,2,0,okay
+daily,2018-08-31,High Supply-air Temperature Dx,low,0,19,2,0,okay
+daily,2018-08-31,High Supply-air Temperature Dx,normal,0,19,2,0,okay
+daily,2018-08-31,Low Duct Static Pressure Dx,high,19,0,2,0,fault
+daily,2018-08-31,Low Duct Static Pressure Dx,low,19,0,2,0,fault
+daily,2018-08-31,Low Duct Static Pressure Dx,normal,19,0,2,0,fault
+daily,2018-08-31,Low Supply-air Temperature Dx,high,19,0,2,0,fault
+daily,2018-08-31,Low Supply-air Temperature Dx,low,0,19,2,0,okay
+daily,2018-08-31,Low Supply-air Temperature Dx,normal,0,19,2,0,okay
+daily,2018-08-31,Supply-air Temperature Set Point Control Loop Dx,high,20,0,2,0,fault
+daily,2018-08-31,Supply-air Temperature Set Point Control Loop Dx,low,20,0,2,0,fault
+daily,2018-08-31,Supply-air Temperature Set Point Control Loop Dx,normal,20,0,2,0,fault
+monthly,2018-07,Duct Static Pressure Set Point Control Loop Dx,high,23,0,0,0,fault
+monthly,2018-07,Duct Static Pressure Set Point Control Loop Dx,low,18,5,0,0,fault
+monthly,2018-07,Duct Static Pressure Set Point Control Loop Dx,normal,23,0,0,0,fault
+monthly,2018-07,High Duct Static Pressure Dx,high,0,24,0,0,okay
+monthly,2018-07,High Duct Static Pressure Dx,low,0,24,0,0,okay
+monthly,2018-07,High Duct Static Pressure Dx,normal,0,24,0,0,okay
+monthly,2018-07,High Supply-air Temperature Dx,high,12,12,0,0,fault
+monthly,2018-07,High Supply-air Temperature Dx,low,12,12,0,0,okay
+monthly,2018-07,High Supply-air Temperature Dx,normal,12,12,0,0,fault
+monthly,2018-07,Low Duct Static Pressure Dx,high,24,0,0,0,fault
+monthly,2018-07,Low Duct Static Pressure Dx,low,24,0,0,0,fault
+monthly,2018-07,Low Duct Static Pressure Dx,normal,24,0,0,0,fault
+monthly,2018-07,Low Supply-air Temperature Dx,high,12,12,0,0,fault
+monthly,2018-07,Low Supply-air Temperature Dx,low,0,24,0,0,okay
+monthly,2018-07,Low Supply-air Temperature Dx,normal,5,19,0,0,okay
+monthly,2018-07,No Static Pressure Reset Dx,high,0,1,0,0,inconclusive
+monthly,2018-07,No Static Pressure Reset Dx,low,0,1,0,0,inconclusive
+monthly,2018-07,No Static Pressure Reset Dx,normal,0,1,0,0,inconclusive
+monthly,2018-07,No Supply-air Temperature Reset Dx,high,0,1,0,0,inconclusive
+monthly,2018-07,No Supply-air Temperature Reset Dx,low,0,1,0,0,inconclusive
+monthly,2018-07,No Supply-air Temperature Reset Dx,normal,0,1,0,0,inconclusive
+monthly,2018-07,Operational Schedule Dx,high,12,12,0,0,fault
+monthly,2018-07,Operational Schedule Dx,low,12,12,0,0,okay
+monthly,2018-07,Operational Schedule Dx,normal,12,12,0,0,fault
+monthly,2018-07,Supply-air Temperature Set Point Control Loop Dx,high,23,0,0,0,fault
+monthly,2018-07,Supply-air Temperature Set Point Control Loop Dx,low,23,0,0,0,fault
+monthly,2018-07,Supply-air Temperature Set Point Control Loop Dx,normal,23,0,0,0,fault
+monthly,2018-08,Duct Static Pressure Set Point Control Loop Dx,high,740,0,2,0,fault
+monthly,2018-08,Duct Static Pressure Set Point Control Loop Dx,low,389,351,2,0,okay
+monthly,2018-08,Duct Static Pressure Set Point Control Loop Dx,normal,732,8,2,0,fault
+monthly,2018-08,High Duct Static Pressure Dx,high,0,739,2,0,okay
+monthly,2018-08,High Duct Static Pressure Dx,low,0,739,2,0,okay
+monthly,2018-08,High Duct Static Pressure Dx,normal,0,739,2,0,okay
+monthly,2018-08,High Supply-air Temperature Dx,high,118,621,2,0,okay
+monthly,2018-08,High Supply-air Temperature Dx,low,118,621,2,0,okay
+monthly,2018-08,High Supply-air Temperature Dx,normal,118,621,2,0,okay
+monthly,2018-08,Low Duct Static Pressure Dx,high,739,0,2,0,fault
+monthly,2018-08,Low Duct Static Pressure Dx,low,739,0,2,0,fault
+monthly,2018-08,Low Duct Static Pressure Dx,normal,739,0,2,0,fault
+monthly,2018-08,Low Supply-air Temperature Dx,high,621,118,2,0,fault
+monthly,2018-08,Low Supply-air Temperature Dx,low,0,739,2,0,okay
+monthly,2018-08,Low Supply-air Temperature Dx,normal,36,703,2,0,okay
+monthly,2018-08,No Static Pressure Reset Dx,high,3,27,0,0,okay
+monthly,2018-08,No Static Pressure Reset Dx,low,3,27,0,0,okay
+monthly,2018-08,No Static Pressure Reset Dx,normal,3,27,0,0,okay
+monthly,2018-08,No Supply-air Temperature Reset Dx,high,21,9,0,0,fault
+monthly,2018-08,No Supply-air Temperature Reset Dx,low,21,9,0,0,fault
+monthly,2018-08,No Supply-air Temperature Reset Dx,normal,21,9,0,0,fault
+monthly,2018-08,Operational Schedule Dx,high,456,264,0,0,fault
+monthly,2018-08,Operational Schedule Dx,low,456,264,0,0,fault
+monthly,2018-08,Operational Schedule Dx,normal,456,264,0,0,fault
+monthly,2018-08,Supply-air Temperature Set Point Control Loop Dx,high,740,0,2,0,fault
+monthly,2018-08,Supply-air Temperature Set Point Control Loop Dx,low,740,0,2,0,fault
+monthly,2018-08,Supply-air Temperature Set Point Control Loop Dx,normal,740,0,2,0,fault
+weekly,2018-W31,Duct Static Pressure Set Point Control Loop Dx,high,143,0,0,0,fault
+weekly,2018-W31,Duct Static Pressure Set Point Control Loop Dx,low,125,18,0,0,fault
+weekly,2018-W31,Duct Static Pressure Set Point Control Loop Dx,normal,143,0,0,0,fault
+weekly,2018-W31,High Duct Static Pressure Dx,high,0,144,0,0,okay
+weekly,2018-W31,High Duct Static Pressure Dx,low,0,144,0,0,okay
+weekly,2018-W31,High Duct Static Pressure Dx,normal,0,144,0,0,okay
+weekly,2018-W31,High Supply-air Temperature Dx,high,94,50,0,0,fault
+weekly,2018-W31,High Supply-air Temperature Dx,low,94,50,0,0,fault
+weekly,2018-W31,High Supply-air Temperature Dx,normal,94,50,0,0,fault
+weekly,2018-W31,Low Duct Static Pressure Dx,high,144,0,0,0,fault
+weekly,2018-W31,Low Duct Static Pressure Dx,low,144,0,0,0,fault
+weekly,2018-W31,Low Duct Static Pressure Dx,normal,144,0,0,0,fault
+weekly,2018-W31,Low Supply-air Temperature Dx,high,50,94,0,0,okay
+weekly,2018-W31,Low Supply-air Temperature Dx,low,0,144,0,0,okay
+weekly,2018-W31,Low Supply-air Temperature Dx,normal,26,118,0,0,okay
+weekly,2018-W31,No Static Pressure Reset Dx,high,0,6,0,0,okay
+weekly,2018-W31,No Static Pressure Reset Dx,low,0,6,0,0,okay
+weekly,2018-W31,No Static Pressure Reset Dx,normal,0,6,0,0,okay
+weekly,2018-W31,No Supply-air Temperature Reset Dx,high,0,6,0,0,okay
+weekly,2018-W31,No Supply-air Temperature Reset Dx,low,0,6,0,0,okay
+weekly,2018-W31,No Supply-air Temperature Reset Dx,normal,0,6,0,0,okay
+weekly,2018-W31,Operational Schedule Dx,high,96,48,0,0,fault
+weekly,2018-W31,Operational Schedule Dx,low,96,48,0,0,fault
+weekly,2018-W31,Operational Schedule Dx,normal,96,48,0,0,fault
+weekly,2018-W31,Supply-air Temperature Set Point Control Loop Dx,high,143,0,0,0,fault
+weekly,2018-W31,Supply-air Temperature Set Point Control Loop Dx,low,143,0,0,0,fault
+weekly,2018-W31,Supply-air Temperature Set Point Control Loop Dx,normal,143,0,0,0,fault
+weekly,2018-W32,Duct Static Pressure Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W32,Duct Static Pressure Set Point Control Loop Dx,low,152,16,0,0,fault
+weekly,2018-W32,Duct Static Pressure Set Point Control Loop Dx,normal,167,1,0,0,fault
+weekly,2018-W32,High Duct Static Pressure Dx,high,0,168,0,0,okay
+weekly,2018-W32,High Duct Static Pressure Dx,low,0,168,0,0,okay
+weekly,2018-W32,High Duct Static Pressure Dx,normal,0,168,0,0,okay
+weekly,2018-W32,High Supply-air Temperature Dx,high,36,132,0,0,okay
+weekly,2018-W32,High Supply-air Temperature Dx,low,36,132,0,0,okay
+weekly,2018-W32,High Supply-air Temperature Dx,normal,36,132,0,0,okay
+weekly,2018-W32,Low Duct Static Pressure Dx,high,168,0,0,0,fault
+weekly,2018-W32,Low Duct Static Pressure Dx,low,168,0,0,0,fault
+weekly,2018-W32,Low Duct Static Pressure Dx,normal,168,0,0,0,fault
+weekly,2018-W32,Low Supply-air Temperature Dx,high,132,36,0,0,fault
+weekly,2018-W32,Low Supply-air Temperature Dx,low,0,168,0,0,okay
+weekly,2018-W32,Low Supply-air Temperature Dx,normal,15,153,0,0,okay
+weekly,2018-W32,No Static Pressure Reset Dx,high,0,7,0,0,okay
+weekly,2018-W32,No Static Pressure Reset Dx,low,0,7,0,0,okay
+weekly,2018-W32,No Static Pressure Reset Dx,normal,0,7,0,0,okay
+weekly,2018-W32,No Supply-air Temperature Reset Dx,high,3,4,0,0,fault
+weekly,2018-W32,No Supply-air Temperature Reset Dx,low,3,4,0,0,okay
+weekly,2018-W32,No Supply-air Temperature Reset Dx,normal,3,4,0,0,fault
+weekly,2018-W32,Operational Schedule Dx,high,108,60,0,0,fault
+weekly,2018-W32,Operational Schedule Dx,low,108,60,0,0,fault
+weekly,2018-W32,Operational Schedule Dx,normal,108,60,0,0,fault
+weekly,2018-W32,Supply-air Temperature Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W32,Supply-air Temperature Set Point Control Loop Dx,low,168,0,0,0,fault
+weekly,2018-W32,Supply-air Temperature Set Point Control Loop Dx,normal,168,0,0,0,fault
+weekly,2018-W33,Duct Static Pressure Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W33,Duct Static Pressure Set Point Control Loop Dx,low,96,72,0,0,okay
+weekly,2018-W33,Duct Static Pressure Set Point Control Loop Dx,normal,167,1,0,0,fault
+weekly,2018-W33,High Duct Static Pressure Dx,high,0,168,0,0,okay
+weekly,2018-W33,High Duct Static Pressure Dx,low,0,168,0,0,okay
+weekly,2018-W33,High Duct Static Pressure Dx,normal,0,168,0,0,okay
+weekly,2018-W33,High Supply-air Temperature Dx,high,0,168,0,0,okay
+weekly,2018-W33,High Supply-air Temperature Dx,low,0,168,0,0,okay
+weekly,2018-W33,High Supply-air Temperature Dx,normal,0,168,0,0,okay
+weekly,2018-W33,Low Duct Static Pressure Dx,high,168,0,0,0,fault
+weekly,2018-W33,Low Duct Static Pressure Dx,low,168,0,0,0,fault
+weekly,2018-W33,Low Duct Static Pressure Dx,normal,168,0,0,0,fault
+weekly,2018-W33,Low Supply-air Temperature Dx,high,168,0,0,0,fault
+weekly,2018-W33,Low Supply-air Temperature Dx,low,0,168,0,0,okay
+weekly,2018-W33,Low Supply-air Temperature Dx,normal,0,168,0,0,okay
+weekly,2018-W33,No Static Pressure Reset Dx,high,0,7,0,0,okay
+weekly,2018-W33,No Static Pressure Reset Dx,low,0,7,0,0,okay
+weekly,2018-W33,No Static Pressure Reset Dx,normal,0,7,0,0,okay
+weekly,2018-W33,No Supply-air Temperature Reset Dx,high,7,0,0,0,fault
+weekly,2018-W33,No Supply-air Temperature Reset Dx,low,7,0,0,0,fault
+weekly,2018-W33,No Supply-air Temperature Reset Dx,normal,7,0,0,0,fault
+weekly,2018-W33,Operational Schedule Dx,high,108,60,0,0,fault
+weekly,2018-W33,Operational Schedule Dx,low,108,60,0,0,fault
+weekly,2018-W33,Operational Schedule Dx,normal,108,60,0,0,fault
+weekly,2018-W33,Supply-air Temperature Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W33,Supply-air Temperature Set Point Control Loop Dx,low,168,0,0,0,fault
+weekly,2018-W33,Supply-air Temperature Set Point Control Loop Dx,normal,168,0,0,0,fault
+weekly,2018-W34,Duct Static Pressure Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W34,Duct Static Pressure Set Point Control Loop Dx,low,28,140,0,0,okay
+weekly,2018-W34,Duct Static Pressure Set Point Control Loop Dx,normal,164,4,0,0,fault
+weekly,2018-W34,High Duct Static Pressure Dx,high,0,168,0,0,okay
+weekly,2018-W34,High Duct Static Pressure Dx,low,0,168,0,0,okay
+weekly,2018-W34,High Duct Static Pressure Dx,normal,0,168,0,0,okay
+weekly,2018-W34,High Supply-air Temperature Dx,high,0,168,0,0,okay
+weekly,2018-W34,High Supply-air Temperature Dx,low,0,168,0,0,okay
+weekly,2018-W34,High Supply-air Temperature Dx,normal,0,168,0,0,okay
+weekly,2018-W34,Low Duct Static Pressure Dx,high,168,0,0,0,fault
+weekly,2018-W34,Low Duct Static Pressure Dx,low,168,0,0,0,fault
+weekly,2018-W34,Low Duct Static Pressure Dx,normal,168,0,0,0,fault
+weekly,2018-W34,Low Supply-air Temperature Dx,high,168,0,0,0,fault
+weekly,2018-W34,Low Supply-air Temperature Dx,low,0,168,0,0,okay
+weekly,2018-W34,Low Supply-air Temperature Dx,normal,0,168,0,0,okay
+weekly,2018-W34,No Static Pressure Reset Dx,high,2,5,0,0,fault
+weekly,2018-W34,No Static Pressure Reset Dx,low,2,5,0,0,okay
+weekly,2018-W34,No Static Pressure Reset Dx,normal,2,5,0,0,okay
+weekly,2018-W34,No Supply-air Temperature Reset Dx,high,7,0,0,0,fault
+weekly,2018-W34,No Supply-air Temperature Reset Dx,low,7,0,0,0,fault
+weekly,2018-W34,No Supply-air Temperature Reset Dx,normal,7,0,0,0,fault
+weekly,2018-W34,Operational Schedule Dx,high,108,60,0,0,fault
+weekly,2018-W34,Operational Schedule Dx,low,108,60,0,0,fault
+weekly,2018-W34,Operational Schedule Dx,normal,108,60,0,0,fault
+weekly,2018-W34,Supply-air Temperature Set Point Control Loop Dx,high,168,0,0,0,fault
+weekly,2018-W34,Supply-air Temperature Set Point Control Loop Dx,low,168,0,0,0,fault
+weekly,2018-W34,Supply-air Temperature Set Point Control Loop Dx,normal,168,0,0,0,fault
+weekly,2018-W35,Duct Static Pressure Set Point Control Loop Dx,high,116,0,2,0,fault
+weekly,2018-W35,Duct Static Pressure Set Point Control Loop Dx,low,6,110,2,0,okay
+weekly,2018-W35,Duct Static Pressure Set Point Control Loop Dx,normal,114,2,2,0,fault
+weekly,2018-W35,High Duct Static Pressure Dx,high,0,115,2,0,okay
+weekly,2018-W35,High Duct Static Pressure Dx,low,0,115,2,0,okay
+weekly,2018-W35,High Duct Static Pressure Dx,normal,0,115,2,0,okay
+weekly,2018-W35,High Supply-air Temperature Dx,high,0,115,2,0,okay
+weekly,2018-W35,High Supply-air Temperature Dx,low,0,115,2,0,okay
+weekly,2018-W35,High Supply-air Temperature Dx,normal,0,115,2,0,okay
+weekly,2018-W35,Low Duct Static Pressure Dx,high,115,0,2,0,fault
+weekly,2018-W35,Low Duct Static Pressure Dx,low,115,0,2,0,fault
+weekly,2018-W35,Low Duct Static Pressure Dx,normal,115,0,2,0,fault
+weekly,2018-W35,Low Supply-air Temperature Dx,high,115,0,2,0,fault
+weekly,2018-W35,Low Supply-air Temperature Dx,low,0,115,2,0,okay
+weekly,2018-W35,Low Supply-air Temperature Dx,normal,0,115,2,0,okay
+weekly,2018-W35,No Static Pressure Reset Dx,high,1,3,0,0,inconclusive
+weekly,2018-W35,No Static Pressure Reset Dx,low,1,3,0,0,inconclusive
+weekly,2018-W35,No Static Pressure Reset Dx,normal,1,3,0,0,inconclusive
+weekly,2018-W35,No Supply-air Temperature Reset Dx,high,4,0,0,0,inconclusive
+weekly,2018-W35,No Supply-air Temperature Reset Dx,low,4,0,0,0,inconclusive
+weekly,2018-W35,No Supply-air Temperature Reset Dx,normal,4,0,0,0,inconclusive
+weekly,2018-W35,Operational Schedule Dx,high,48,48,0,0,fault
+weekly,2018-W35,Operational Schedule Dx,low,48,48,0,0,okay
+weekly,2018-W35,Operational Schedule Dx,normal,48,48,0,0,fault
+weekly,2018-W35,Supply-air Temperature Set Point Control Loop Dx,high,116,0,2,0,fault
+weekly,2018-W35,Supply-air Temperature Set Point Control Loop Dx,low,116,0,2,0,fault
+weekly,2018-W35,Supply-air Temperature Set Point Control Loop Dx,normal,116,0,2,0,fault

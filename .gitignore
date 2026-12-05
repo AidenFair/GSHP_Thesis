@@ -1,0 +1,56 @@
+# secrets / local env
+.env
+.env.*
+!.env.example
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# regenerable / oversized experiment artifacts
+**/.venv/
+**/site-packages/
+Paper/_backup/
+
+# trained weights & checkpoints (regenerable; blow GitHub limits)
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+
+# heavy run/output dumps (keep source + metrics elsewhere)
+Experiment 2.0/Code/Output/
+Experiment 2.0/Model/runs/
+Experiment 2.0/Comparative experiment/**/Output/
+
+# drawio / editor junk
+*.bkp
+**/.$*
+
+# vendor dumps / archives (re-downloadable; kill push size)
+*.zip
+Experiment 2.0/Comparative experiment/**/sources/
+Experiment 2.0/Comparative experiment/**/runs/
+Experiment 2.0/Comparative experiment/**/gshp_data/
+Experiment 2.0/Comparative experiment/**/raw_public_validation/
+Experiment 2.0/Comparative experiment/**/reader/
+Experiment 2.0/Comparative experiment/**/*.npz
+Experiment 2.0/Model/experiment_*/**/predictions_*.csv

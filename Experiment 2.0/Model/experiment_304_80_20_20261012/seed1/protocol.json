@@ -1,0 +1,154 @@
+{
+  "split": "chronological 80/20 rows; windows fully inside each partition; no extra gap",
+  "source_sha256": "71b89b673ff5e4894dab62d825710e071ab18149f01933c4be3563f322f1198f",
+  "source_csv": "D:\\Onedrive\\GSHP Thesis\\Data\\304_修正版\\热泵304数据_修正版_噪声.csv",
+  "train": {
+    "rows": 188735,
+    "time_start": "2024-10-01 00:01:00",
+    "time_end": "2025-02-09 05:35:00",
+    "label_counts": {
+      "0": 6387,
+      "1": 49463,
+      "2": 13872,
+      "3": 62968,
+      "4": 6172,
+      "5": 49873
+    },
+    "clean_label_available": true,
+    "clean_label_counts": {
+      "0": 1663,
+      "1": 57469,
+      "2": 6097,
+      "3": 69596,
+      "4": 1200,
+      "5": 52710
+    },
+    "missing_feature_values": 0,
+    "provenance": {
+      "csv_path": "D:\\Onedrive\\GSHP Thesis\\Data\\304_修正版\\热泵304数据_修正版_噪声.csv"
+    },
+    "window": 30,
+    "stride": 5,
+    "max_gap_minutes": 2.0,
+    "valid_windows_before_stride": 188590,
+    "selected_windows": 37718,
+    "endpoint_label_counts": {
+      "0": 1250,
+      "1": 9817,
+      "2": 2727,
+      "3": 12636,
+      "4": 1295,
+      "5": 9993
+    },
+    "endpoint_clean_label_counts": {
+      "0": 334,
+      "1": 11469,
+      "2": 1218,
+      "3": 13914,
+      "4": 240,
+      "5": 10543
+    },
+    "unknown_label_windows": 0,
+    "unknown_clean_label_windows": 0
+  },
+  "test": {
+    "rows": 47184,
+    "time_start": "2025-02-09 05:36:00",
+    "time_end": "2025-03-13 23:59:00",
+    "label_counts": {
+      "0": 6272,
+      "1": 4196,
+      "2": 2635,
+      "3": 24084,
+      "4": 1619,
+      "5": 8378
+    },
+    "clean_label_available": true,
+    "clean_label_counts": {
+      "0": 6780,
+      "1": 4025,
+      "2": 258,
+      "3": 27856,
+      "4": 736,
+      "5": 7529
+    },
+    "missing_feature_values": 0,
+    "provenance": {
+      "csv_path": "D:\\Onedrive\\GSHP Thesis\\Data\\304_修正版\\热泵304数据_修正版_噪声.csv"
+    },
+    "window": 30,
+    "stride": 1,
+    "max_gap_minutes": 2.0,
+    "valid_windows_before_stride": 47155,
+    "selected_windows": 47155,
+    "endpoint_label_counts": {
+      "0": 6270,
+      "1": 4171,
+      "2": 2635,
+      "3": 24084,
+      "4": 1617,
+      "5": 8378
+    },
+    "endpoint_clean_label_counts": {
+      "0": 6780,
+      "1": 3996,
+      "2": 258,
+      "3": 27856,
+      "4": 736,
+      "5": 7529
+    },
+    "unknown_label_windows": 0,
+    "unknown_clean_label_windows": 0
+  },
+  "training_label": "label_id",
+  "reference_label": "label_id_clean",
+  "checkpoint_selection": "fixed final epoch 30; no validation, no test selection",
+  "seed": 1,
+  "epochs": 30,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "temperature": 1.0,
+  "model_config": {
+    "n_features": 18,
+    "n_classes": 6,
+    "window": 30,
+    "d_model": 64,
+    "n_heads": 4,
+    "d_state": 8,
+    "dropout": 0.1,
+    "variant": "full"
+  },
+  "device": "cpu",
+  "torch": "2.14.0+cpu",
+  "python": "3.10.0 | packaged by conda-forge | (default, Nov 10 2021, 13:20:59) [MSC v.1916 64 bit (AMD64)]",
+  "code_sha256": {
+    "audit_data.py": "b202a02bf358febc79c618a55bae7a80fc8854107850100b584aca9cfdb13b56",
+    "data.py": "114778dcde351a0ac1bfec71c2fcf98d1743bb2fe17382e1c69a6494623f35fa",
+    "integration_cloud.py": "e8f6888d17a8e010b4c5a8f2fa12ba07fdb487f4e555db9fcabb735bca94c5fd",
+    "integration_package.py": "914baa82a66ed264de0e1a809b5431f865a6e9cef267712474ca0324d0bd5694",
+    "integration_prepare.py": "c472fb9b473578d40057e0712bdbeaeb5a738c35e84423d04be1e70fa60891d7",
+    "make_vtmamba_a4_figure.py": "8b7b9130398ecb938e29958f3b2f78a675105945d8d33355b8dc6c0ebfd1a6f4",
+    "make_vtmamba_compact_figure.py": "0bf547f20c52c5c5a2e3a8474bd1df30013b24eef163d853bcf3cb05a3ae7f84",
+    "make_vtmamba_diagram.py": "64db053710c4a1bc984131fdfeb11a1306059d1c37d89aa6c571b21f31ec8830",
+    "make_vtmamba_landscape_figure.py": "fa4097d6c8017c20369595ca578dca68582edea21e7abc2126d3d328eb094257",
+    "make_vtmamba_paper_figure.py": "e54f81a2b181832f89fb7466246f527ddb6dfad1f16f392d9bbade6f9406b3c0",
+    "metrics.py": "cadb959f7634941b42e052f387941bdf8589652c1b9561f8ce488e527fd493ce",
+    "model.py": "2c5d245976c64fa7452dd7eb45ce96ce900de3ef7cabbbcd0d17977a8f4ba7b7",
+    "predict.py": "53969cd88dbed5330377e5852a72a26d6f3669e50e070595fa1c4335944300e5",
+    "prepare_deepseek_sizes.py": "50c1c4b454f9b0d0d2435f834c457ccdc903a81b54e0d1f080e66a79a60f5f47",
+    "report_four_tasks.py": "6b82fe8007c914ae7dd1f892960dd14e148534d5da661c616324e2d65fdeee08",
+    "run_304_80_20.py": "ac2cc0bda9c978ea232855035c1ed4072a0edd3c3b33d6cfe923f2e9f6e540cd",
+    "run_dpm_full.py": "321636f284c7429457a25820e8f3f892a11a96ea4218d9ee0e50c00a2d316e0c",
+    "run_experiment.py": "78bcea5ef7b949a0c9d8b2483168446f9e95b1eda8cb86cfb1c878088facefa8",
+    "run_suite.py": "0441d3de9b053edb2afc2b0a0f3b3f1b722ec128a2dc6d8960766f6471ba5843",
+    "run_vtmamba_full.py": "c4551039ba6e717e23fbd2c845a65722d57372ddf3537d46604ba1f03bf93152",
+    "summarize.py": "4ece43d6704e619028760d8a9d7441c0401e9765beee8463d0c3cc393272993a",
+    "test_data.py": "5207aca167c84a5e6760e9dfb342d3c2ffe296c87b23dba33a2e9ec604747f22",
+    "test_integration.py": "fecd72aeaa1ece316a9e4ae4ffd14f57a38ad513f44b4afcfd1b667cbd4f3d57",
+    "test_metrics.py": "d778260bf98913f9b7f2ffdbf5c4e0af5dff63faa442bb84984c6693c119c3bb",
+    "test_model.py": "b9eaf5b5653457a55f3c62fc72243e99bd717f1439bf6716d6f70a8b7b0ee930",
+    "test_predict.py": "0cee06d15d11ee2c877cde3c3aa900eba466356078a0977b3966f13a0e64f9e9",
+    "__init__.py": "ab96d29fa429c9ada3c9b7471b8fc02d9de4edc40429621930d295406879a6c7"
+  }
+}

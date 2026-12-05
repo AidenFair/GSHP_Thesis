@@ -1,0 +1,16 @@
+{
+  "fixture": "sample_data.csv",
+  "sha256": "c867c0e243d63f687a795e3cb3caa03f569bcb359e599846bb33b1bb32f314e4",
+  "input_rows": 488039,
+  "no_timestamp": 0,
+  "diagnostic_events": 1538614,
+  "by_diagnostic": {
+    "Temperature Sensor Dx": 307862,
+    "Not Economizing When Unit Should Dx": 307688,
+    "Economizing When Unit Should Not Dx": 307688,
+    "Excess Outdoor-air Intake Dx": 307688,
+    "Insufficient Outdoor-air Intake Dx": 307688
+  },
+  "aggregate_rows": 6150,
+  "energy_impact_rows": 130277
+}

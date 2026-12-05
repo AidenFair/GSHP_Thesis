@@ -1,0 +1,68 @@
+{
+  "checked_at_utc": "2026-10-12T07:37:25.409477+00:00",
+  "checks": {
+    "payload_matches_source": true,
+    "unique_stable_ids": true,
+    "vectors_finite_and_normalized": true,
+    "profiles_excluded": true,
+    "unit_filter": true,
+    "type_filter": true,
+    "correct_fixed_profile": true,
+    "reopen_and_repeat_search": true
+  },
+  "vector_count": 26,
+  "dimension": 1024,
+  "queries": {
+    "303": {
+      "query": "低级电机负载保持较高水平，高级电机负载接近零，两级负载明显不对称，冷凝器制冷剂压力约119。",
+      "results": [
+        {
+          "id": "303_data_class_3",
+          "knowledge_type": "数据特征",
+          "score": 0.7877314732629797
+        },
+        {
+          "id": "303_data_class_5",
+          "knowledge_type": "数据特征",
+          "score": 0.785679124816353
+        },
+        {
+          "id": "303_data_class_0",
+          "knowledge_type": "数据特征",
+          "score": 0.7839813181611262
+        },
+        {
+          "id": "303_evidence_class_7",
+          "knowledge_type": "直观证据变量",
+          "score": 0.782151076898504
+        }
+      ]
+    },
+    "304": {
+      "query": "两级电机负载都接近零，HS压缩机排气温度很低，冷冻水出水温度明显偏高。",
+      "results": [
+        {
+          "id": "304_data_class_3",
+          "knowledge_type": "数据特征",
+          "score": 0.7330802613811842
+        },
+        {
+          "id": "304_data_class_2",
+          "knowledge_type": "数据特征",
+          "score": 0.7318658979296536
+        },
+        {
+          "id": "304_data_class_1",
+          "knowledge_type": "数据特征",
+          "score": 0.7165381775366526
+        },
+        {
+          "id": "304_data_class_0",
+          "knowledge_type": "数据特征",
+          "score": 0.7144581981604783
+        }
+      ]
+    }
+  },
+  "note": "检索功能验证；不是故障诊断准确率评估。查询只含变量观测，不含类别标签。"
+}

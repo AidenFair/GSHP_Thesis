@@ -1,0 +1,13 @@
+当前入口：Code/train_VTMamba.py
+解释器：D:/Anaconda3/envs/llm/python.exe，使用-s参数；GPU依赖位于项目Code/.venv。
+训练：完整新版303、304数据按类别分层8:2划分，使用全部有效窗口，GPU依次训练100轮。
+最终权重：Model/VTMamba/VTMamba_303.pt 与 Model/VTMamba/VTMamba_304.pt。
+训练状态与结果：Code/Output/local_llm_vtmamba_20261012/。
+代码目录只保留训练入口和必需依赖。历史代码压缩备份及清理清单位于Code/Output/maintenance/。
+详细协议和启动命令见README.md。
+
+整体实验入口：Code/main.py。
+四个方向各150条，共600条；本地执行全部实验逻辑，云端仅提供DeepSeek-32B的vLLM服务。
+结果与进度：Code/Output/vtmamba_kb2_32b_150_20261012/。
+当前改进轮：main.py只测两个跨域方向，各150条；每条提示固定加入目标机组23个变量的正常中位数。
+本轮输出：Code/Output/cross_normal_medians_150_20261012/。

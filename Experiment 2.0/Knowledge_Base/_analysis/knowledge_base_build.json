@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "机组特征_303.md": "103fed42864f08468e39abd73adc4700e61380aab0ea219bc46f22930a921d99",
+    "数据特征_303.md": "b4b09eaa10fbf8116688ff8b730dc413c971d8fa59f9283495ac03d010e6e904",
+    "直观变量证据_303.md": "85da031d053bcb74f8b106cab949f376852e753d4df4ce381e1351c2d8403aed",
+    "固定阈值先验经验_303.md": "0a92b0fffb542968c4c9618b84f7367505f799ca50171b693ce444bf530f74ca",
+    "机组特征_304.md": "9d005eab74d953c9d5539bf60631aa68c3337b8ad90c1bd9ce3ede35d0067b97",
+    "数据特征_304.md": "3b48b48ef3ad479fb2192f3e36621bc4f0625a885cb5ee16b80b9db0897868f4",
+    "直观变量证据_304.md": "3c4b9f83af52251c18324e0face3a92a1f8a720cbfd4afa4ef9ab726fa1a6816",
+    "固定阈值先验经验_304.md": "12d2a526b1781113ff3ff559a96ffa4581ef49e7dd9c7714d5ae502dd98b4db9"
+  },
+  "outputs": {
+    "Knowledge_Base.md": "662be05ccd3fbb7e7494fe1bb1b6344dd4c141f1072e3fcc76e18c7b9331f5ed",
+    "Knowledge_Base.jsonl": "6df56e62a42e40131b976c5f31156951a6b444fa7a1dd45062dbe0e3edc9685f"
+  },
+  "record_count": 30,
+  "records_by_unit": {
+    "303": 16,
+    "304": 14
+  },
+  "records_by_type": {
+    "机组特征": 2,
+    "固定阈值先验经验": 2,
+    "数据特征": 13,
+    "直观证据变量": 13
+  },
+  "record_characters": {
+    "min": 241,
+    "max": 852
+  },
+  "chunking": "One profile per unit, one complete data-feature record per class, one evidence record per class."
+}

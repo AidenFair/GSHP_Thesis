@@ -1,0 +1,17 @@
+{
+  "coverage": {
+    "Boiler": 97.05,
+    "Chiller": 99.3,
+    "HVAC": 83.25,
+    "Air Compressor": 96.65,
+    "Vacuum Machine": 96.55,
+    "Power Distribution": 100.0,
+    "Water Supply": 75.35
+  },
+  "accuracy": {
+    "expert": 0.9333333333333333,
+    "llm": 0.8535238095238096,
+    "hybrid": 0.8618095238095238
+  },
+  "total_samples": 10500
+}

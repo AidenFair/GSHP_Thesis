@@ -1,0 +1,58 @@
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 26 partial-fault samples for Chiller at noise=0.0; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 25 partial-fault samples for Chiller at noise=0.05; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 20 partial-fault samples for Chiller at noise=0.1; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 27 partial-fault samples for HVAC at noise=0.0; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 17 partial-fault samples for HVAC at noise=0.05; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 16 partial-fault samples for HVAC at noise=0.1; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 22 partial-fault samples for Vacuum Machine at noise=0.0; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 24 partial-fault samples for Vacuum Machine at noise=0.05; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 22 partial-fault samples for Vacuum Machine at noise=0.1; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 21 partial-fault samples for Power Distribution at noise=0.0; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 30 partial-fault samples for Power Distribution at noise=0.05; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 24 partial-fault samples for Power Distribution at noise=0.1; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 26 partial-fault samples for Water Supply at noise=0.0; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 26 partial-fault samples for Water Supply at noise=0.05; selected rules had fewer than two conditions.
+  warnings.warn(
+D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\data_generator.py:216: RuntimeWarning: Skipped 29 partial-fault samples for Water Supply at noise=0.1; selected rules had fewer than two conditions.
+  warnings.warn(
+Dataset: 12245 samples
+  fault: 3570
+  normal: 6930
+  partial_fault: 1745
+
+========================================================================================
+INCIPIENT FAULT DETECTION — EXPERT vs HYBRID COMPARISON
+========================================================================================
+
+min_match          Method         Normal      Fault    Partial    Overall
+------------------------------------------------------------------------------
+Boolean (100%)     Expert          0.9603     0.8849     0.0000     0.8015
+Boolean (100%)     Hybrid          0.8216     0.9485     0.5559     0.8207
+
+PMS-75%            Expert          0.9603     0.8849     0.0000     0.8015
+PMS-75%            Hybrid          0.8216     0.9485     0.5559     0.8207
+
+PMS-50%            Expert          0.1709     0.9123     0.3656     0.4148
+PMS-50%            Hybrid          0.1488     0.9283     0.4344     0.4167
+
+========================================================================================
+KEY RESULT (PMS-75%)
+  Expert-only partial fault detection:  0.00%  (0/1745)
+  Hybrid partial fault detection:       55.59%  (970/1745)
+  Hybrid improvement over Expert:       +55.6 pp
+========================================================================================
+
+Results saved to D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\partial_fault_results.json

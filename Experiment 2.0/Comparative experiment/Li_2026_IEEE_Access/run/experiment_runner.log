@@ -1,0 +1,11 @@
+Rule coverage percentages:
+  Boiler: 97.05%
+  Chiller: 99.3%
+  HVAC: 83.25%
+  Air Compressor: 96.65%
+  Vacuum Machine: 96.55%
+  Power Distribution: 100.0%
+  Water Supply: 75.35%
+Generated 10500 synthetic samples.
+Metrics written to D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\metrics.json
+Raw predictions written to D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\predictions.csv

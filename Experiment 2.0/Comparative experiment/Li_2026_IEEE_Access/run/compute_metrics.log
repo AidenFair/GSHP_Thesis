@@ -1,0 +1,37 @@
+============================================================
+MACRO-AVERAGED METRICS REPORT
+============================================================
+
+### Overall Metrics (Macro-Average) ###
+
+Method      Acc  FaultAcc  M-Prec  M-Rec   M-F1    ECE
+------------------------------------------------------
+expert    0.933     0.881   0.829  0.828  0.814  0.146
+llm       0.854     0.858   0.854  0.854  0.854      —
+hybrid    0.862     0.946   0.829  0.912  0.855  0.182
+
+### Per-Equipment Metrics (Hybrid, Macro-Average) ###
+
+Equipment                 Acc  M-Prec  M-Rec   M-F1
+--------------------------------------------------
+Air Compressor          0.844   0.730  0.888  0.801
+Boiler                  0.847   0.719  0.935  0.763
+Chiller                 0.877   0.879  0.930  0.903
+HVAC                    0.859   0.857  0.936  0.895
+Power Distribution      0.897   0.890  0.968  0.926
+Vacuum Machine          0.831   0.872  0.790  0.810
+Water Supply            0.877   0.893  0.937  0.914
+
+### Parameter Sensitivity Analysis ###
+
+  Tau    Acc  FaultAcc  M-Rec    ECE
+-------------------------------------
+  0.3  0.862     0.946  0.911  0.180
+  0.4  0.862     0.946  0.912  0.182
+  0.5  0.862     0.946  0.912  0.182
+  0.6  0.862     0.946  0.912  0.182
+  0.7  0.862     0.946  0.912  0.182
+  0.8  0.862     0.946  0.912  0.182
+  0.9  0.862     0.946  0.912  0.182
+
+Saved to D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\comprehensive_metrics.json

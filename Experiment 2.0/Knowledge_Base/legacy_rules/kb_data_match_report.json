@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "schema_match": "high",
+    "ontology_match": "high",
+    "fingerprint_match": "very_high",
+    "rule_engine_agreement_303": 0.8856,
+    "rule_engine_agreement_304": 0.8179,
+    "note": "KB rules approximate labeling pipeline; not bit-identical due to polish/smoothing/threshold drift"
+  },
+  "303": {
+    "agreement": 0.8856,
+    "main_gap": "旁路(5) large subset satisfies R-IDLE-COLD -> predicted 3",
+    "class_recalls": {
+      "0": 0.985,
+      "1": 0.992,
+      "2": 0.989,
+      "3": 1.0,
+      "4": 0.996,
+      "5": 0.761,
+      "7": 1.0
+    }
+  },
+  "304": {
+    "agreement": 0.8179,
+    "main_gap": "冷静置(3) often fails R-IDLE-COLD (unit-calibrated data used looser HS/CHW) -> falls to BYPASS; some 导流 mid-load hit EXH",
+    "class_recalls": {
+      "0": 0.983,
+      "1": 0.917,
+      "2": 0.999,
+      "3": 0.614,
+      "4": 0.973,
+      "5": 1.0
+    },
+    "kb_class7_absent_in_data": true
+  }
+}

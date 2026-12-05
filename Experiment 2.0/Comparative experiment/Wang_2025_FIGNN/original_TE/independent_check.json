@@ -1,0 +1,10 @@
+{
+  "identical_classes_and_threshold_decisions": 63,
+  "largest_membership_abs_error": 1.5660526849481382e-06,
+  "checked_starts": [
+    160,
+    507,
+    854
+  ],
+  "all_saved_reference_count": 14595
+}

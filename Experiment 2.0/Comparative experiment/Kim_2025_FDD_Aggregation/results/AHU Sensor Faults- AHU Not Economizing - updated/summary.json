@@ -1,0 +1,16 @@
+{
+  "fixture": "AHU Sensor Faults- AHU Not Economizing - updated.csv",
+  "sha256": "a223feca787922010692f2ecb1d550a7b7ae4db29deb4da8aa561d89d03f2420",
+  "input_rows": 45823,
+  "no_timestamp": 1,
+  "diagnostic_events": 147401,
+  "by_diagnostic": {
+    "Temperature Sensor Dx": 29481,
+    "Not Economizing When Unit Should Dx": 29480,
+    "Economizing When Unit Should Not Dx": 29480,
+    "Excess Outdoor-air Intake Dx": 29480,
+    "Insufficient Outdoor-air Intake Dx": 29480
+  },
+  "aggregate_rows": 585,
+  "energy_impact_rows": 21324
+}

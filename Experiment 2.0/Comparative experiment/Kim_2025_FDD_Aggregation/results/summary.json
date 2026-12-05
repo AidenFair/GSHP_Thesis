@@ -1,0 +1,70 @@
+[
+  {
+    "fixture": "airside_sample.csv",
+    "sha256": "439ce165ba4f941590155fce63ab7a2fbb328cf3033f2324fab2a86be70aeab1",
+    "input_rows": 45723,
+    "no_timestamp": 0,
+    "diagnostic_events": 5396,
+    "by_diagnostic": {
+      "Duct Static Pressure Set Point Control Loop Dx": 765,
+      "Low Duct Static Pressure Dx": 765,
+      "High Duct Static Pressure Dx": 765,
+      "Supply-air Temperature Set Point Control Loop Dx": 765,
+      "Low Supply-air Temperature Dx": 765,
+      "High Supply-air Temperature Dx": 765,
+      "Operational Schedule Dx": 744,
+      "No Static Pressure Reset Dx": 31,
+      "No Supply-air Temperature Reset Dx": 31
+    },
+    "aggregate_rows": 1044,
+    "energy_impact_rows": 0
+  },
+  {
+    "fixture": "AHU Sensor Faults- AHU Economizing when it should not - updated.csv",
+    "sha256": "0eafd9a0a188e6e21f423c174e0083ad8cd79e4d1cacaff22e26fede74ea6a6f",
+    "input_rows": 45823,
+    "no_timestamp": 1,
+    "diagnostic_events": 147401,
+    "by_diagnostic": {
+      "Temperature Sensor Dx": 29481,
+      "Not Economizing When Unit Should Dx": 29480,
+      "Economizing When Unit Should Not Dx": 29480,
+      "Excess Outdoor-air Intake Dx": 29480,
+      "Insufficient Outdoor-air Intake Dx": 29480
+    },
+    "aggregate_rows": 585,
+    "energy_impact_rows": 21324
+  },
+  {
+    "fixture": "AHU Sensor Faults- AHU Not Economizing - updated.csv",
+    "sha256": "a223feca787922010692f2ecb1d550a7b7ae4db29deb4da8aa561d89d03f2420",
+    "input_rows": 45823,
+    "no_timestamp": 1,
+    "diagnostic_events": 147401,
+    "by_diagnostic": {
+      "Temperature Sensor Dx": 29481,
+      "Not Economizing When Unit Should Dx": 29480,
+      "Economizing When Unit Should Not Dx": 29480,
+      "Excess Outdoor-air Intake Dx": 29480,
+      "Insufficient Outdoor-air Intake Dx": 29480
+    },
+    "aggregate_rows": 585,
+    "energy_impact_rows": 21324
+  },
+  {
+    "fixture": "sample_data.csv",
+    "sha256": "c867c0e243d63f687a795e3cb3caa03f569bcb359e599846bb33b1bb32f314e4",
+    "input_rows": 488039,
+    "no_timestamp": 0,
+    "diagnostic_events": 1538614,
+    "by_diagnostic": {
+      "Temperature Sensor Dx": 307862,
+      "Not Economizing When Unit Should Dx": 307688,
+      "Economizing When Unit Should Not Dx": 307688,
+      "Excess Outdoor-air Intake Dx": 307688,
+      "Insufficient Outdoor-air Intake Dx": 307688
+    },
+    "aggregate_rows": 6150,
+    "energy_impact_rows": 130277
+  }
+]

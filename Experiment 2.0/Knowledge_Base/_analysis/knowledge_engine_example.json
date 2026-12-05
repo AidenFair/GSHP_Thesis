@@ -1,0 +1,1300 @@
+{
+  "unit_id": "304",
+  "label_id": null,
+  "suggested_label": 2,
+  "state": "uncertain",
+  "reason": "候选之间区分不足",
+  "margin": 0.02941176470588236,
+  "score_kind": "heuristic knowledge match, not probability",
+  "settings": {
+    "min_score": 0.6,
+    "min_margin": 0.1,
+    "min_coverage": 0.5
+  },
+  "knowledge_sha256": {
+    "Knowledge_Base.jsonl": "2296b721a87e9367225c45e8052184bcc43529b5e71ffb129f0ba2e08bb9e077",
+    "_analysis\\相对高低_303.json": "a3e2e19fd4fbd55ca6da3d62a8a9855b7a35ed922b1b0d072ea00fbb1cfd5a46",
+    "_analysis\\相对高低_304.json": "16144c0704844f10e7eeef26639291767868c178517a19c950927ef66c1b98ce"
+  },
+  "rankings": [
+    {
+      "label_id": 2,
+      "score": 0.9117647058823529,
+      "feature_score": 0.8235294117647058,
+      "interval_score": 1.0,
+      "feature_coverage": 0.7391304347826086,
+      "evidence_coverage": 1.0,
+      "checks": [
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "平均低级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            68.09415434448765,
+            92.24434165213336
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "平均高级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            73.58621230790158,
+            93.97462383128959
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            155.7642355322708,
+            183.31183972369038
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "蒸发器制冷剂压力",
+          "value": 64.89650343827819,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            45.12775321566942,
+            57.982366524017515
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "observed_level": "正常范围内",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            43.78575059019051,
+            59.276758382120185
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "LS压缩机制冷剂排放温度",
+          "value": 44.638108408404335,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            25.913123669597056,
+            40.545922637155634
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷冻水进水温度",
+          "value": 10.082927716591971,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            9.597833911084086,
+            11.540601480637447
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷冻水出水温度",
+          "value": 10.41427876085769,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            7.1471597044281845,
+            9.881998888692682
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷凝水进水温度",
+          "value": 41.08530580017804,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.65777720474119,
+            40.78350569626734
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷凝水出水温度",
+          "value": 40.57271395857224,
+          "observed_level": "低于正常值",
+          "expected_level": "低于正常值",
+          "normal_range": [
+            40.64187104195049,
+            46.812310743992185
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷凝器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            40.66124510196495,
+            48.02609817859492
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "蒸发器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            0.024394294433223503,
+            5.98500897210096
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "过冷制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            35.88821952821281,
+            43.46544333078847
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "蒸发器制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "高于正常值很多",
+          "normal_range": [
+            1.6817578383852385,
+            9.14149298145854
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "冷凝器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            -0.04448618990575053,
+            1.0679098988936446
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "蒸发器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            46.04794194287834,
+            50.16899950952879
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "load_mean",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            71.49041851482679,
+            91.96641801451688
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "load_imbalance",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.7431424982953105,
+            10.722968167007444
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "ΔP_ref",
+          "value": 7.288335572127593,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            106.1234763841499,
+            135.09152704413816
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "ΔT_chw",
+          "value": -0.3313510442657179,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            0.9933949348321409,
+            3.2210198949158593
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "ΔT_cdw",
+          "value": -0.5125918416057971,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            0.8804286438067408,
+            7.037972567286728
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "superheat_proxy",
+          "value": 60.28207051020321,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            38.84317667725955,
+            56.64055241895351
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_2",
+          "variable": "subcool_proxy",
+          "value": -0.0901882700400253,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            1.916433583022176,
+            7.481327771296184
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_evidence_class_2",
+          "variable": "load_mean",
+          "value": 0.0,
+          "class_range": [
+            0.0,
+            4.37
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_2",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "class_range": [
+            57.37,
+            65.17
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_2",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "class_range": [
+            60.95,
+            74.14
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        }
+      ]
+    },
+    {
+      "label_id": 5,
+      "score": 0.8823529411764706,
+      "feature_score": 0.7647058823529411,
+      "interval_score": 1.0,
+      "feature_coverage": 0.7391304347826086,
+      "evidence_coverage": 1.0,
+      "checks": [
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "平均低级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            68.09415434448765,
+            92.24434165213336
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "平均高级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            73.58621230790158,
+            93.97462383128959
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            155.7642355322708,
+            183.31183972369038
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "蒸发器制冷剂压力",
+          "value": 64.89650343827819,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            45.12775321566942,
+            57.982366524017515
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            43.78575059019051,
+            59.276758382120185
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "LS压缩机制冷剂排放温度",
+          "value": 44.638108408404335,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            25.913123669597056,
+            40.545922637155634
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷冻水进水温度",
+          "value": 10.082927716591971,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            9.597833911084086,
+            11.540601480637447
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷冻水出水温度",
+          "value": 10.41427876085769,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            7.1471597044281845,
+            9.881998888692682
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷凝水进水温度",
+          "value": 41.08530580017804,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.65777720474119,
+            40.78350569626734
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷凝水出水温度",
+          "value": 40.57271395857224,
+          "observed_level": "低于正常值",
+          "expected_level": "低于正常值",
+          "normal_range": [
+            40.64187104195049,
+            46.812310743992185
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷凝器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            40.66124510196495,
+            48.02609817859492
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "蒸发器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            0.024394294433223503,
+            5.98500897210096
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "过冷制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            35.88821952821281,
+            43.46544333078847
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "蒸发器制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "高于正常值很多",
+          "normal_range": [
+            1.6817578383852385,
+            9.14149298145854
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "冷凝器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            -0.04448618990575053,
+            1.0679098988936446
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "蒸发器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            46.04794194287834,
+            50.16899950952879
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "load_mean",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            71.49041851482679,
+            91.96641801451688
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "load_imbalance",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.7431424982953105,
+            10.722968167007444
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "ΔP_ref",
+          "value": 7.288335572127593,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            106.1234763841499,
+            135.09152704413816
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "ΔT_chw",
+          "value": -0.3313510442657179,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            0.9933949348321409,
+            3.2210198949158593
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "ΔT_cdw",
+          "value": -0.5125918416057971,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.8804286438067408,
+            7.037972567286728
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "superheat_proxy",
+          "value": 60.28207051020321,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.84317667725955,
+            56.64055241895351
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_5",
+          "variable": "subcool_proxy",
+          "value": -0.0901882700400253,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值很多",
+          "normal_range": [
+            1.916433583022176,
+            7.481327771296184
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_evidence_class_5",
+          "variable": "load_mean",
+          "value": 0.0,
+          "class_range": [
+            0.0,
+            54.07
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_5",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "class_range": [
+            37.79,
+            60.04
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_5",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "class_range": [
+            61.66,
+            96.54
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        }
+      ]
+    },
+    {
+      "label_id": 0,
+      "score": 0.3088235294117647,
+      "feature_score": 0.11764705882352941,
+      "interval_score": 0.5,
+      "feature_coverage": 0.7391304347826086,
+      "evidence_coverage": 0.6666666666666666,
+      "checks": [
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "平均低级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            68.09415434448765,
+            92.24434165213336
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "平均高级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            73.58621230790158,
+            93.97462383128959
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            155.7642355322708,
+            183.31183972369038
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "蒸发器制冷剂压力",
+          "value": 64.89650343827819,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            45.12775321566942,
+            57.982366524017515
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            43.78575059019051,
+            59.276758382120185
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "LS压缩机制冷剂排放温度",
+          "value": 44.638108408404335,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            25.913123669597056,
+            40.545922637155634
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷冻水进水温度",
+          "value": 10.082927716591971,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            9.597833911084086,
+            11.540601480637447
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷冻水出水温度",
+          "value": 10.41427876085769,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            7.1471597044281845,
+            9.881998888692682
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷凝水进水温度",
+          "value": 41.08530580017804,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.65777720474119,
+            40.78350569626734
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷凝水出水温度",
+          "value": 40.57271395857224,
+          "observed_level": "低于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            40.64187104195049,
+            46.812310743992185
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷凝器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            40.66124510196495,
+            48.02609817859492
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "蒸发器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.024394294433223503,
+            5.98500897210096
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "过冷制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            35.88821952821281,
+            43.46544333078847
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "蒸发器制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            1.6817578383852385,
+            9.14149298145854
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "冷凝器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            -0.04448618990575053,
+            1.0679098988936446
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "蒸发器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            46.04794194287834,
+            50.16899950952879
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "load_mean",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            71.49041851482679,
+            91.96641801451688
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "load_imbalance",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.7431424982953105,
+            10.722968167007444
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "ΔP_ref",
+          "value": 7.288335572127593,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            106.1234763841499,
+            135.09152704413816
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "ΔT_chw",
+          "value": -0.3313510442657179,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.9933949348321409,
+            3.2210198949158593
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "ΔT_cdw",
+          "value": -0.5125918416057971,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.8804286438067408,
+            7.037972567286728
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "superheat_proxy",
+          "value": 60.28207051020321,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.84317667725955,
+            56.64055241895351
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_0",
+          "variable": "subcool_proxy",
+          "value": -0.0901882700400253,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            1.916433583022176,
+            7.481327771296184
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_evidence_class_0",
+          "variable": "load_mean",
+          "value": 0.0,
+          "class_range": [
+            71.49,
+            91.97
+          ],
+          "match": 0.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_0",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "class_range": [
+            43.79,
+            59.28
+          ],
+          "match": 1.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_0",
+          "variable": "蒸发器制冷剂饱和温度",
+          "value": null,
+          "class_range": [
+            0.02,
+            5.99
+          ],
+          "match": null,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        }
+      ]
+    },
+    {
+      "label_id": 4,
+      "score": 0.1323529411764706,
+      "feature_score": 0.2647058823529412,
+      "interval_score": 0.0,
+      "feature_coverage": 0.7391304347826086,
+      "evidence_coverage": 1.0,
+      "checks": [
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "平均低级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值",
+          "normal_range": [
+            68.09415434448765,
+            92.24434165213336
+          ],
+          "match": 0.5
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "平均高级电机负载",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值",
+          "normal_range": [
+            73.58621230790158,
+            93.97462383128959
+          ],
+          "match": 0.5
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷凝器制冷剂压力",
+          "value": 72.18483901040578,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            155.7642355322708,
+            183.31183972369038
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "蒸发器制冷剂压力",
+          "value": 64.89650343827819,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            45.12775321566942,
+            57.982366524017515
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "observed_level": "正常范围内",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            43.78575059019051,
+            59.276758382120185
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "LS压缩机制冷剂排放温度",
+          "value": 44.638108408404335,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            25.913123669597056,
+            40.545922637155634
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷冻水进水温度",
+          "value": 10.082927716591971,
+          "observed_level": "正常范围内",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            9.597833911084086,
+            11.540601480637447
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷冻水出水温度",
+          "value": 10.41427876085769,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            7.1471597044281845,
+            9.881998888692682
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷凝水进水温度",
+          "value": 41.08530580017804,
+          "observed_level": "高于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            38.65777720474119,
+            40.78350569626734
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷凝水出水温度",
+          "value": 40.57271395857224,
+          "observed_level": "低于正常值",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            40.64187104195049,
+            46.812310743992185
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷凝器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            40.66124510196495,
+            48.02609817859492
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "蒸发器制冷剂饱和温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.024394294433223503,
+            5.98500897210096
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "过冷制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            35.88821952821281,
+            43.46544333078847
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "蒸发器制冷剂液体温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            1.6817578383852385,
+            9.14149298145854
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "冷凝器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "正常范围内",
+          "normal_range": [
+            -0.04448618990575053,
+            1.0679098988936446
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "蒸发器压差温度",
+          "value": null,
+          "observed_level": null,
+          "expected_level": "低于正常值",
+          "normal_range": [
+            46.04794194287834,
+            50.16899950952879
+          ],
+          "match": null
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "load_mean",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "低于正常值",
+          "normal_range": [
+            71.49041851482679,
+            91.96641801451688
+          ],
+          "match": 0.5
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "load_imbalance",
+          "value": 0.0,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.7431424982953105,
+            10.722968167007444
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "ΔP_ref",
+          "value": 7.288335572127593,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            106.1234763841499,
+            135.09152704413816
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "ΔT_chw",
+          "value": -0.3313510442657179,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.9933949348321409,
+            3.2210198949158593
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "ΔT_cdw",
+          "value": -0.5125918416057971,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            0.8804286438067408,
+            7.037972567286728
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "superheat_proxy",
+          "value": 60.28207051020321,
+          "observed_level": "高于正常值",
+          "expected_level": "高于正常值",
+          "normal_range": [
+            38.84317667725955,
+            56.64055241895351
+          ],
+          "match": 1.0
+        },
+        {
+          "knowledge_id": "304_data_class_4",
+          "variable": "subcool_proxy",
+          "value": -0.0901882700400253,
+          "observed_level": "低于正常值很多",
+          "expected_level": "正常范围内",
+          "normal_range": [
+            1.916433583022176,
+            7.481327771296184
+          ],
+          "match": 0.0
+        },
+        {
+          "knowledge_id": "304_evidence_class_4",
+          "variable": "load_mean",
+          "value": 0.0,
+          "class_range": [
+            59.45,
+            74.18
+          ],
+          "match": 0.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_4",
+          "variable": "load_imbalance",
+          "value": 0.0,
+          "class_range": [
+            3.72,
+            16.61
+          ],
+          "match": 0.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        },
+        {
+          "knowledge_id": "304_evidence_class_4",
+          "variable": "HS压缩机制冷剂排放温度",
+          "value": 59.04470622552792,
+          "class_range": [
+            63.57,
+            72.49
+          ],
+          "match": 0.0,
+          "note": "P10-P90 typical range; outside is a mismatch, not proof excluding the class"
+        }
+      ]
+    }
+  ],
+  "unused_fields": [
+    "is_running"
+  ]
+}

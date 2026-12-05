@@ -1,0 +1,586 @@
+period,interval,diagnostic,sensitivity,fault,okay,inconclusive,off,aggregate
+daily,2018-07-31,Economizing When Unit Should Not Dx,high,0,417,339,0,okay
+daily,2018-07-31,Economizing When Unit Should Not Dx,low,0,417,339,0,okay
+daily,2018-07-31,Economizing When Unit Should Not Dx,normal,0,417,339,0,okay
+daily,2018-07-31,Excess Outdoor-air Intake Dx,high,0,417,339,0,okay
+daily,2018-07-31,Excess Outdoor-air Intake Dx,low,0,417,339,0,okay
+daily,2018-07-31,Excess Outdoor-air Intake Dx,normal,0,417,339,0,okay
+daily,2018-07-31,Insufficient Outdoor-air Intake Dx,high,83,334,339,0,okay
+daily,2018-07-31,Insufficient Outdoor-air Intake Dx,low,18,399,339,0,okay
+daily,2018-07-31,Insufficient Outdoor-air Intake Dx,normal,28,389,339,0,okay
+daily,2018-07-31,Not Economizing When Unit Should Dx,high,417,0,339,0,fault
+daily,2018-07-31,Not Economizing When Unit Should Dx,low,417,0,339,0,fault
+daily,2018-07-31,Not Economizing When Unit Should Dx,normal,417,0,339,0,fault
+daily,2018-07-31,Temperature Sensor Dx,high,0,418,339,0,okay
+daily,2018-07-31,Temperature Sensor Dx,low,0,418,339,0,okay
+daily,2018-07-31,Temperature Sensor Dx,normal,0,418,339,0,okay
+daily,2018-08-01,Economizing When Unit Should Not Dx,high,0,366,358,0,okay
+daily,2018-08-01,Economizing When Unit Should Not Dx,low,0,366,358,0,okay
+daily,2018-08-01,Economizing When Unit Should Not Dx,normal,0,366,358,0,okay
+daily,2018-08-01,Excess Outdoor-air Intake Dx,high,0,366,358,0,okay
+daily,2018-08-01,Excess Outdoor-air Intake Dx,low,0,366,358,0,okay
+daily,2018-08-01,Excess Outdoor-air Intake Dx,normal,0,366,358,0,okay
+daily,2018-08-01,Insufficient Outdoor-air Intake Dx,high,38,328,358,0,okay
+daily,2018-08-01,Insufficient Outdoor-air Intake Dx,low,13,353,358,0,okay
+daily,2018-08-01,Insufficient Outdoor-air Intake Dx,normal,19,347,358,0,okay
+daily,2018-08-01,Not Economizing When Unit Should Dx,high,366,0,358,0,fault
+daily,2018-08-01,Not Economizing When Unit Should Dx,low,366,0,358,0,fault
+daily,2018-08-01,Not Economizing When Unit Should Dx,normal,366,0,358,0,fault
+daily,2018-08-01,Temperature Sensor Dx,high,0,366,358,0,okay
+daily,2018-08-01,Temperature Sensor Dx,low,0,366,358,0,okay
+daily,2018-08-01,Temperature Sensor Dx,normal,0,366,358,0,okay
+daily,2018-08-02,Economizing When Unit Should Not Dx,high,0,507,311,0,okay
+daily,2018-08-02,Economizing When Unit Should Not Dx,low,0,507,311,0,okay
+daily,2018-08-02,Economizing When Unit Should Not Dx,normal,0,507,311,0,okay
+daily,2018-08-02,Excess Outdoor-air Intake Dx,high,0,507,311,0,okay
+daily,2018-08-02,Excess Outdoor-air Intake Dx,low,0,507,311,0,okay
+daily,2018-08-02,Excess Outdoor-air Intake Dx,normal,0,507,311,0,okay
+daily,2018-08-02,Insufficient Outdoor-air Intake Dx,high,37,470,311,0,okay
+daily,2018-08-02,Insufficient Outdoor-air Intake Dx,low,9,498,311,0,okay
+daily,2018-08-02,Insufficient Outdoor-air Intake Dx,normal,19,488,311,0,okay
+daily,2018-08-02,Not Economizing When Unit Should Dx,high,507,0,311,0,fault
+daily,2018-08-02,Not Economizing When Unit Should Dx,low,485,22,311,0,fault
+daily,2018-08-02,Not Economizing When Unit Should Dx,normal,507,0,311,0,fault
+daily,2018-08-02,Temperature Sensor Dx,high,0,507,311,0,okay
+daily,2018-08-02,Temperature Sensor Dx,low,0,507,311,0,okay
+daily,2018-08-02,Temperature Sensor Dx,normal,0,507,311,0,okay
+daily,2018-08-03,Economizing When Unit Should Not Dx,high,0,687,250,0,okay
+daily,2018-08-03,Economizing When Unit Should Not Dx,low,0,687,250,0,okay
+daily,2018-08-03,Economizing When Unit Should Not Dx,normal,0,687,250,0,okay
+daily,2018-08-03,Excess Outdoor-air Intake Dx,high,0,687,250,0,okay
+daily,2018-08-03,Excess Outdoor-air Intake Dx,low,0,687,250,0,okay
+daily,2018-08-03,Excess Outdoor-air Intake Dx,normal,0,687,250,0,okay
+daily,2018-08-03,Insufficient Outdoor-air Intake Dx,high,35,652,250,0,okay
+daily,2018-08-03,Insufficient Outdoor-air Intake Dx,low,18,669,250,0,okay
+daily,2018-08-03,Insufficient Outdoor-air Intake Dx,normal,21,666,250,0,okay
+daily,2018-08-03,Not Economizing When Unit Should Dx,high,687,0,250,0,fault
+daily,2018-08-03,Not Economizing When Unit Should Dx,low,375,312,250,0,fault
+daily,2018-08-03,Not Economizing When Unit Should Dx,normal,687,0,250,0,fault
+daily,2018-08-03,Temperature Sensor Dx,high,0,687,250,0,okay
+daily,2018-08-03,Temperature Sensor Dx,low,0,687,250,0,okay
+daily,2018-08-03,Temperature Sensor Dx,normal,0,687,250,0,okay
+daily,2018-08-04,Economizing When Unit Should Not Dx,high,0,732,236,0,okay
+daily,2018-08-04,Economizing When Unit Should Not Dx,low,0,732,236,0,okay
+daily,2018-08-04,Economizing When Unit Should Not Dx,normal,0,732,236,0,okay
+daily,2018-08-04,Excess Outdoor-air Intake Dx,high,0,732,236,0,okay
+daily,2018-08-04,Excess Outdoor-air Intake Dx,low,0,732,236,0,okay
+daily,2018-08-04,Excess Outdoor-air Intake Dx,normal,0,732,236,0,okay
+daily,2018-08-04,Insufficient Outdoor-air Intake Dx,high,40,692,236,0,okay
+daily,2018-08-04,Insufficient Outdoor-air Intake Dx,low,7,725,236,0,okay
+daily,2018-08-04,Insufficient Outdoor-air Intake Dx,normal,31,701,236,0,okay
+daily,2018-08-04,Not Economizing When Unit Should Dx,high,711,21,236,0,fault
+daily,2018-08-04,Not Economizing When Unit Should Dx,low,413,319,236,0,fault
+daily,2018-08-04,Not Economizing When Unit Should Dx,normal,627,105,236,0,fault
+daily,2018-08-04,Temperature Sensor Dx,high,0,732,236,0,okay
+daily,2018-08-04,Temperature Sensor Dx,low,0,732,236,0,okay
+daily,2018-08-04,Temperature Sensor Dx,normal,0,732,236,0,okay
+daily,2018-08-05,Economizing When Unit Should Not Dx,high,0,703,246,0,okay
+daily,2018-08-05,Economizing When Unit Should Not Dx,low,0,703,246,0,okay
+daily,2018-08-05,Economizing When Unit Should Not Dx,normal,0,703,246,0,okay
+daily,2018-08-05,Excess Outdoor-air Intake Dx,high,0,703,246,0,okay
+daily,2018-08-05,Excess Outdoor-air Intake Dx,low,0,703,246,0,okay
+daily,2018-08-05,Excess Outdoor-air Intake Dx,normal,0,703,246,0,okay
+daily,2018-08-05,Insufficient Outdoor-air Intake Dx,high,42,661,246,0,okay
+daily,2018-08-05,Insufficient Outdoor-air Intake Dx,low,16,687,246,0,okay
+daily,2018-08-05,Insufficient Outdoor-air Intake Dx,normal,33,670,246,0,okay
+daily,2018-08-05,Not Economizing When Unit Should Dx,high,703,0,246,0,fault
+daily,2018-08-05,Not Economizing When Unit Should Dx,low,625,78,246,0,fault
+daily,2018-08-05,Not Economizing When Unit Should Dx,normal,703,0,246,0,fault
+daily,2018-08-05,Temperature Sensor Dx,high,0,703,246,0,okay
+daily,2018-08-05,Temperature Sensor Dx,low,0,703,246,0,okay
+daily,2018-08-05,Temperature Sensor Dx,normal,0,703,246,0,okay
+daily,2018-08-06,Economizing When Unit Should Not Dx,high,0,660,260,0,okay
+daily,2018-08-06,Economizing When Unit Should Not Dx,low,0,660,260,0,okay
+daily,2018-08-06,Economizing When Unit Should Not Dx,normal,0,660,260,0,okay
+daily,2018-08-06,Excess Outdoor-air Intake Dx,high,0,660,260,0,okay
+daily,2018-08-06,Excess Outdoor-air Intake Dx,low,0,660,260,0,okay
+daily,2018-08-06,Excess Outdoor-air Intake Dx,normal,0,660,260,0,okay
+daily,2018-08-06,Insufficient Outdoor-air Intake Dx,high,45,615,260,0,okay
+daily,2018-08-06,Insufficient Outdoor-air Intake Dx,low,7,653,260,0,okay
+daily,2018-08-06,Insufficient Outdoor-air Intake Dx,normal,31,629,260,0,okay
+daily,2018-08-06,Not Economizing When Unit Should Dx,high,660,0,260,0,fault
+daily,2018-08-06,Not Economizing When Unit Should Dx,low,514,146,260,0,fault
+daily,2018-08-06,Not Economizing When Unit Should Dx,normal,660,0,260,0,fault
+daily,2018-08-06,Temperature Sensor Dx,high,0,660,260,0,okay
+daily,2018-08-06,Temperature Sensor Dx,low,0,660,260,0,okay
+daily,2018-08-06,Temperature Sensor Dx,normal,0,660,260,0,okay
+daily,2018-08-07,Economizing When Unit Should Not Dx,high,0,599,280,0,okay
+daily,2018-08-07,Economizing When Unit Should Not Dx,low,0,599,280,0,okay
+daily,2018-08-07,Economizing When Unit Should Not Dx,normal,0,599,280,0,okay
+daily,2018-08-07,Excess Outdoor-air Intake Dx,high,0,599,280,0,okay
+daily,2018-08-07,Excess Outdoor-air Intake Dx,low,0,599,280,0,okay
+daily,2018-08-07,Excess Outdoor-air Intake Dx,normal,0,599,280,0,okay
+daily,2018-08-07,Insufficient Outdoor-air Intake Dx,high,67,532,280,0,okay
+daily,2018-08-07,Insufficient Outdoor-air Intake Dx,low,41,558,280,0,okay
+daily,2018-08-07,Insufficient Outdoor-air Intake Dx,normal,53,546,280,0,okay
+daily,2018-08-07,Not Economizing When Unit Should Dx,high,599,0,280,0,fault
+daily,2018-08-07,Not Economizing When Unit Should Dx,low,599,0,280,0,fault
+daily,2018-08-07,Not Economizing When Unit Should Dx,normal,599,0,280,0,fault
+daily,2018-08-07,Temperature Sensor Dx,high,0,599,280,0,okay
+daily,2018-08-07,Temperature Sensor Dx,low,0,599,280,0,okay
+daily,2018-08-07,Temperature Sensor Dx,normal,0,599,280,0,okay
+daily,2018-08-08,Economizing When Unit Should Not Dx,high,0,584,285,0,okay
+daily,2018-08-08,Economizing When Unit Should Not Dx,low,0,584,285,0,okay
+daily,2018-08-08,Economizing When Unit Should Not Dx,normal,0,584,285,0,okay
+daily,2018-08-08,Excess Outdoor-air Intake Dx,high,0,584,285,0,okay
+daily,2018-08-08,Excess Outdoor-air Intake Dx,low,0,584,285,0,okay
+daily,2018-08-08,Excess Outdoor-air Intake Dx,normal,0,584,285,0,okay
+daily,2018-08-08,Insufficient Outdoor-air Intake Dx,high,55,529,285,0,okay
+daily,2018-08-08,Insufficient Outdoor-air Intake Dx,low,19,565,285,0,okay
+daily,2018-08-08,Insufficient Outdoor-air Intake Dx,normal,32,552,285,0,okay
+daily,2018-08-08,Not Economizing When Unit Should Dx,high,584,0,285,0,fault
+daily,2018-08-08,Not Economizing When Unit Should Dx,low,564,20,285,0,fault
+daily,2018-08-08,Not Economizing When Unit Should Dx,normal,584,0,285,0,fault
+daily,2018-08-08,Temperature Sensor Dx,high,0,584,285,0,okay
+daily,2018-08-08,Temperature Sensor Dx,low,0,584,285,0,okay
+daily,2018-08-08,Temperature Sensor Dx,normal,0,584,285,0,okay
+daily,2018-08-09,Economizing When Unit Should Not Dx,high,0,508,294,0,okay
+daily,2018-08-09,Economizing When Unit Should Not Dx,low,0,508,294,0,okay
+daily,2018-08-09,Economizing When Unit Should Not Dx,normal,0,508,294,0,okay
+daily,2018-08-09,Excess Outdoor-air Intake Dx,high,0,508,294,0,okay
+daily,2018-08-09,Excess Outdoor-air Intake Dx,low,0,508,294,0,okay
+daily,2018-08-09,Excess Outdoor-air Intake Dx,normal,0,508,294,0,okay
+daily,2018-08-09,Insufficient Outdoor-air Intake Dx,high,115,393,294,0,okay
+daily,2018-08-09,Insufficient Outdoor-air Intake Dx,low,49,459,294,0,okay
+daily,2018-08-09,Insufficient Outdoor-air Intake Dx,normal,64,444,294,0,okay
+daily,2018-08-09,Not Economizing When Unit Should Dx,high,508,0,294,0,fault
+daily,2018-08-09,Not Economizing When Unit Should Dx,low,508,0,294,0,fault
+daily,2018-08-09,Not Economizing When Unit Should Dx,normal,508,0,294,0,fault
+daily,2018-08-09,Temperature Sensor Dx,high,0,508,294,0,okay
+daily,2018-08-09,Temperature Sensor Dx,low,0,508,294,0,okay
+daily,2018-08-09,Temperature Sensor Dx,normal,0,508,294,0,okay
+daily,2018-08-10,Economizing When Unit Should Not Dx,high,0,400,346,0,okay
+daily,2018-08-10,Economizing When Unit Should Not Dx,low,0,400,346,0,okay
+daily,2018-08-10,Economizing When Unit Should Not Dx,normal,0,400,346,0,okay
+daily,2018-08-10,Excess Outdoor-air Intake Dx,high,0,400,346,0,okay
+daily,2018-08-10,Excess Outdoor-air Intake Dx,low,0,400,346,0,okay
+daily,2018-08-10,Excess Outdoor-air Intake Dx,normal,0,400,346,0,okay
+daily,2018-08-10,Insufficient Outdoor-air Intake Dx,high,92,308,346,0,okay
+daily,2018-08-10,Insufficient Outdoor-air Intake Dx,low,21,379,346,0,okay
+daily,2018-08-10,Insufficient Outdoor-air Intake Dx,normal,55,345,346,0,okay
+daily,2018-08-10,Not Economizing When Unit Should Dx,high,400,0,346,0,fault
+daily,2018-08-10,Not Economizing When Unit Should Dx,low,400,0,346,0,fault
+daily,2018-08-10,Not Economizing When Unit Should Dx,normal,400,0,346,0,fault
+daily,2018-08-10,Temperature Sensor Dx,high,0,400,346,0,okay
+daily,2018-08-10,Temperature Sensor Dx,low,0,400,346,0,okay
+daily,2018-08-10,Temperature Sensor Dx,normal,0,400,346,0,okay
+daily,2018-08-11,Economizing When Unit Should Not Dx,high,0,323,372,0,okay
+daily,2018-08-11,Economizing When Unit Should Not Dx,low,0,323,372,0,okay
+daily,2018-08-11,Economizing When Unit Should Not Dx,normal,0,323,372,0,okay
+daily,2018-08-11,Excess Outdoor-air Intake Dx,high,0,323,372,0,okay
+daily,2018-08-11,Excess Outdoor-air Intake Dx,low,0,323,372,0,okay
+daily,2018-08-11,Excess Outdoor-air Intake Dx,normal,0,323,372,0,okay
+daily,2018-08-11,Insufficient Outdoor-air Intake Dx,high,134,189,372,0,okay
+daily,2018-08-11,Insufficient Outdoor-air Intake Dx,low,45,278,372,0,okay
+daily,2018-08-11,Insufficient Outdoor-air Intake Dx,normal,76,247,372,0,okay
+daily,2018-08-11,Not Economizing When Unit Should Dx,high,323,0,372,0,fault
+daily,2018-08-11,Not Economizing When Unit Should Dx,low,323,0,372,0,fault
+daily,2018-08-11,Not Economizing When Unit Should Dx,normal,323,0,372,0,fault
+daily,2018-08-11,Temperature Sensor Dx,high,0,323,372,0,okay
+daily,2018-08-11,Temperature Sensor Dx,low,0,323,372,0,okay
+daily,2018-08-11,Temperature Sensor Dx,normal,0,323,372,0,okay
+daily,2018-08-12,Economizing When Unit Should Not Dx,high,0,776,221,0,okay
+daily,2018-08-12,Economizing When Unit Should Not Dx,low,0,776,221,0,okay
+daily,2018-08-12,Economizing When Unit Should Not Dx,normal,0,776,221,0,okay
+daily,2018-08-12,Excess Outdoor-air Intake Dx,high,0,776,221,0,okay
+daily,2018-08-12,Excess Outdoor-air Intake Dx,low,0,776,221,0,okay
+daily,2018-08-12,Excess Outdoor-air Intake Dx,normal,0,776,221,0,okay
+daily,2018-08-12,Insufficient Outdoor-air Intake Dx,high,39,737,221,0,okay
+daily,2018-08-12,Insufficient Outdoor-air Intake Dx,low,17,759,221,0,okay
+daily,2018-08-12,Insufficient Outdoor-air Intake Dx,normal,29,747,221,0,okay
+daily,2018-08-12,Not Economizing When Unit Should Dx,high,776,0,221,0,fault
+daily,2018-08-12,Not Economizing When Unit Should Dx,low,462,314,221,0,fault
+daily,2018-08-12,Not Economizing When Unit Should Dx,normal,776,0,221,0,fault
+daily,2018-08-12,Temperature Sensor Dx,high,0,776,221,0,okay
+daily,2018-08-12,Temperature Sensor Dx,low,0,776,221,0,okay
+daily,2018-08-12,Temperature Sensor Dx,normal,0,776,221,0,okay
+daily,2018-08-13,Economizing When Unit Should Not Dx,high,0,808,210,0,okay
+daily,2018-08-13,Economizing When Unit Should Not Dx,low,0,808,210,0,okay
+daily,2018-08-13,Economizing When Unit Should Not Dx,normal,0,808,210,0,okay
+daily,2018-08-13,Excess Outdoor-air Intake Dx,high,0,808,210,0,okay
+daily,2018-08-13,Excess Outdoor-air Intake Dx,low,0,808,210,0,okay
+daily,2018-08-13,Excess Outdoor-air Intake Dx,normal,0,808,210,0,okay
+daily,2018-08-13,Insufficient Outdoor-air Intake Dx,high,31,777,210,0,okay
+daily,2018-08-13,Insufficient Outdoor-air Intake Dx,low,11,797,210,0,okay
+daily,2018-08-13,Insufficient Outdoor-air Intake Dx,normal,16,792,210,0,okay
+daily,2018-08-13,Not Economizing When Unit Should Dx,high,650,158,210,0,fault
+daily,2018-08-13,Not Economizing When Unit Should Dx,low,347,461,210,0,okay
+daily,2018-08-13,Not Economizing When Unit Should Dx,normal,582,226,210,0,fault
+daily,2018-08-13,Temperature Sensor Dx,high,0,808,210,0,okay
+daily,2018-08-13,Temperature Sensor Dx,low,0,808,210,0,okay
+daily,2018-08-13,Temperature Sensor Dx,normal,0,808,210,0,okay
+daily,2018-08-14,Economizing When Unit Should Not Dx,high,0,822,206,0,okay
+daily,2018-08-14,Economizing When Unit Should Not Dx,low,0,822,206,0,okay
+daily,2018-08-14,Economizing When Unit Should Not Dx,normal,0,822,206,0,okay
+daily,2018-08-14,Excess Outdoor-air Intake Dx,high,0,822,206,0,okay
+daily,2018-08-14,Excess Outdoor-air Intake Dx,low,0,822,206,0,okay
+daily,2018-08-14,Excess Outdoor-air Intake Dx,normal,0,822,206,0,okay
+daily,2018-08-14,Insufficient Outdoor-air Intake Dx,high,26,796,206,0,okay
+daily,2018-08-14,Insufficient Outdoor-air Intake Dx,low,7,815,206,0,okay
+daily,2018-08-14,Insufficient Outdoor-air Intake Dx,normal,14,808,206,0,okay
+daily,2018-08-14,Not Economizing When Unit Should Dx,high,725,97,206,0,fault
+daily,2018-08-14,Not Economizing When Unit Should Dx,low,332,490,206,0,okay
+daily,2018-08-14,Not Economizing When Unit Should Dx,normal,619,203,206,0,fault
+daily,2018-08-14,Temperature Sensor Dx,high,0,822,206,0,okay
+daily,2018-08-14,Temperature Sensor Dx,low,0,822,206,0,okay
+daily,2018-08-14,Temperature Sensor Dx,normal,0,822,206,0,okay
+daily,2018-08-15,Economizing When Unit Should Not Dx,high,0,820,206,0,okay
+daily,2018-08-15,Economizing When Unit Should Not Dx,low,0,820,206,0,okay
+daily,2018-08-15,Economizing When Unit Should Not Dx,normal,0,820,206,0,okay
+daily,2018-08-15,Excess Outdoor-air Intake Dx,high,0,820,206,0,okay
+daily,2018-08-15,Excess Outdoor-air Intake Dx,low,0,820,206,0,okay
+daily,2018-08-15,Excess Outdoor-air Intake Dx,normal,0,820,206,0,okay
+daily,2018-08-15,Insufficient Outdoor-air Intake Dx,high,33,787,206,0,okay
+daily,2018-08-15,Insufficient Outdoor-air Intake Dx,low,13,807,206,0,okay
+daily,2018-08-15,Insufficient Outdoor-air Intake Dx,normal,20,800,206,0,okay
+daily,2018-08-15,Not Economizing When Unit Should Dx,high,820,0,206,0,fault
+daily,2018-08-15,Not Economizing When Unit Should Dx,low,393,427,206,0,okay
+daily,2018-08-15,Not Economizing When Unit Should Dx,normal,797,23,206,0,fault
+daily,2018-08-15,Temperature Sensor Dx,high,0,820,206,0,okay
+daily,2018-08-15,Temperature Sensor Dx,low,0,820,206,0,okay
+daily,2018-08-15,Temperature Sensor Dx,normal,0,820,206,0,okay
+daily,2018-08-16,Economizing When Unit Should Not Dx,high,0,651,262,0,okay
+daily,2018-08-16,Economizing When Unit Should Not Dx,low,0,651,262,0,okay
+daily,2018-08-16,Economizing When Unit Should Not Dx,normal,0,651,262,0,okay
+daily,2018-08-16,Excess Outdoor-air Intake Dx,high,0,651,262,0,okay
+daily,2018-08-16,Excess Outdoor-air Intake Dx,low,0,651,262,0,okay
+daily,2018-08-16,Excess Outdoor-air Intake Dx,normal,0,651,262,0,okay
+daily,2018-08-16,Insufficient Outdoor-air Intake Dx,high,97,554,262,0,okay
+daily,2018-08-16,Insufficient Outdoor-air Intake Dx,low,23,628,262,0,okay
+daily,2018-08-16,Insufficient Outdoor-air Intake Dx,normal,64,587,262,0,okay
+daily,2018-08-16,Not Economizing When Unit Should Dx,high,651,0,262,0,fault
+daily,2018-08-16,Not Economizing When Unit Should Dx,low,651,0,262,0,fault
+daily,2018-08-16,Not Economizing When Unit Should Dx,normal,651,0,262,0,fault
+daily,2018-08-16,Temperature Sensor Dx,high,0,651,262,0,okay
+daily,2018-08-16,Temperature Sensor Dx,low,0,651,262,0,okay
+daily,2018-08-16,Temperature Sensor Dx,normal,0,651,262,0,okay
+daily,2018-08-17,Economizing When Unit Should Not Dx,high,0,186,418,0,okay
+daily,2018-08-17,Economizing When Unit Should Not Dx,low,0,186,418,0,okay
+daily,2018-08-17,Economizing When Unit Should Not Dx,normal,0,186,418,0,okay
+daily,2018-08-17,Excess Outdoor-air Intake Dx,high,0,186,418,0,okay
+daily,2018-08-17,Excess Outdoor-air Intake Dx,low,0,186,418,0,okay
+daily,2018-08-17,Excess Outdoor-air Intake Dx,normal,0,186,418,0,okay
+daily,2018-08-17,Insufficient Outdoor-air Intake Dx,high,171,15,418,0,fault
+daily,2018-08-17,Insufficient Outdoor-air Intake Dx,low,51,135,418,0,okay
+daily,2018-08-17,Insufficient Outdoor-air Intake Dx,normal,122,64,418,0,fault
+daily,2018-08-17,Not Economizing When Unit Should Dx,high,186,0,418,0,fault
+daily,2018-08-17,Not Economizing When Unit Should Dx,low,186,0,418,0,fault
+daily,2018-08-17,Not Economizing When Unit Should Dx,normal,186,0,418,0,fault
+daily,2018-08-17,Temperature Sensor Dx,high,0,186,418,0,okay
+daily,2018-08-17,Temperature Sensor Dx,low,0,186,418,0,okay
+daily,2018-08-17,Temperature Sensor Dx,normal,0,186,418,0,okay
+daily,2018-08-18,Economizing When Unit Should Not Dx,high,0,583,285,0,okay
+daily,2018-08-18,Economizing When Unit Should Not Dx,low,0,583,285,0,okay
+daily,2018-08-18,Economizing When Unit Should Not Dx,normal,0,583,285,0,okay
+daily,2018-08-18,Excess Outdoor-air Intake Dx,high,0,583,285,0,okay
+daily,2018-08-18,Excess Outdoor-air Intake Dx,low,0,583,285,0,okay
+daily,2018-08-18,Excess Outdoor-air Intake Dx,normal,0,583,285,0,okay
+daily,2018-08-18,Insufficient Outdoor-air Intake Dx,high,37,546,285,0,okay
+daily,2018-08-18,Insufficient Outdoor-air Intake Dx,low,28,555,285,0,okay
+daily,2018-08-18,Insufficient Outdoor-air Intake Dx,normal,33,550,285,0,okay
+daily,2018-08-18,Not Economizing When Unit Should Dx,high,583,0,285,0,fault
+daily,2018-08-18,Not Economizing When Unit Should Dx,low,517,66,285,0,fault
+daily,2018-08-18,Not Economizing When Unit Should Dx,normal,583,0,285,0,fault
+daily,2018-08-18,Temperature Sensor Dx,high,0,583,285,0,okay
+daily,2018-08-18,Temperature Sensor Dx,low,0,583,285,0,okay
+daily,2018-08-18,Temperature Sensor Dx,normal,0,583,285,0,okay
+daily,2018-08-19,Economizing When Unit Should Not Dx,high,0,728,237,0,okay
+daily,2018-08-19,Economizing When Unit Should Not Dx,low,0,728,237,0,okay
+daily,2018-08-19,Economizing When Unit Should Not Dx,normal,0,728,237,0,okay
+daily,2018-08-19,Excess Outdoor-air Intake Dx,high,0,728,237,0,okay
+daily,2018-08-19,Excess Outdoor-air Intake Dx,low,0,728,237,0,okay
+daily,2018-08-19,Excess Outdoor-air Intake Dx,normal,0,728,237,0,okay
+daily,2018-08-19,Insufficient Outdoor-air Intake Dx,high,51,677,237,0,okay
+daily,2018-08-19,Insufficient Outdoor-air Intake Dx,low,24,704,237,0,okay
+daily,2018-08-19,Insufficient Outdoor-air Intake Dx,normal,42,686,237,0,okay
+daily,2018-08-19,Not Economizing When Unit Should Dx,high,728,0,237,0,fault
+daily,2018-08-19,Not Economizing When Unit Should Dx,low,476,252,237,0,fault
+daily,2018-08-19,Not Economizing When Unit Should Dx,normal,728,0,237,0,fault
+daily,2018-08-19,Temperature Sensor Dx,high,0,728,237,0,okay
+daily,2018-08-19,Temperature Sensor Dx,low,0,728,237,0,okay
+daily,2018-08-19,Temperature Sensor Dx,normal,0,728,237,0,okay
+daily,2018-08-20,Economizing When Unit Should Not Dx,high,0,648,264,0,okay
+daily,2018-08-20,Economizing When Unit Should Not Dx,low,0,648,264,0,okay
+daily,2018-08-20,Economizing When Unit Should Not Dx,normal,0,648,264,0,okay
+daily,2018-08-20,Excess Outdoor-air Intake Dx,high,0,648,264,0,okay
+daily,2018-08-20,Excess Outdoor-air Intake Dx,low,0,648,264,0,okay
+daily,2018-08-20,Excess Outdoor-air Intake Dx,normal,0,648,264,0,okay
+daily,2018-08-20,Insufficient Outdoor-air Intake Dx,high,59,589,264,0,okay
+daily,2018-08-20,Insufficient Outdoor-air Intake Dx,low,18,630,264,0,okay
+daily,2018-08-20,Insufficient Outdoor-air Intake Dx,normal,43,605,264,0,okay
+daily,2018-08-20,Not Economizing When Unit Should Dx,high,648,0,264,0,fault
+daily,2018-08-20,Not Economizing When Unit Should Dx,low,531,117,264,0,fault
+daily,2018-08-20,Not Economizing When Unit Should Dx,normal,648,0,264,0,fault
+daily,2018-08-20,Temperature Sensor Dx,high,0,648,264,0,okay
+daily,2018-08-20,Temperature Sensor Dx,low,0,648,264,0,okay
+daily,2018-08-20,Temperature Sensor Dx,normal,0,648,264,0,okay
+daily,2018-08-21,Economizing When Unit Should Not Dx,high,0,626,271,0,okay
+daily,2018-08-21,Economizing When Unit Should Not Dx,low,0,626,271,0,okay
+daily,2018-08-21,Economizing When Unit Should Not Dx,normal,0,626,271,0,okay
+daily,2018-08-21,Excess Outdoor-air Intake Dx,high,0,626,271,0,okay
+daily,2018-08-21,Excess Outdoor-air Intake Dx,low,0,626,271,0,okay
+daily,2018-08-21,Excess Outdoor-air Intake Dx,normal,0,626,271,0,okay
+daily,2018-08-21,Insufficient Outdoor-air Intake Dx,high,112,514,271,0,okay
+daily,2018-08-21,Insufficient Outdoor-air Intake Dx,low,30,596,271,0,okay
+daily,2018-08-21,Insufficient Outdoor-air Intake Dx,normal,77,549,271,0,okay
+daily,2018-08-21,Not Economizing When Unit Should Dx,high,626,0,271,0,fault
+daily,2018-08-21,Not Economizing When Unit Should Dx,low,562,64,271,0,fault
+daily,2018-08-21,Not Economizing When Unit Should Dx,normal,626,0,271,0,fault
+daily,2018-08-21,Temperature Sensor Dx,high,0,626,271,0,okay
+daily,2018-08-21,Temperature Sensor Dx,low,0,626,271,0,okay
+daily,2018-08-21,Temperature Sensor Dx,normal,0,626,271,0,okay
+daily,2018-08-22,Economizing When Unit Should Not Dx,high,0,764,226,0,okay
+daily,2018-08-22,Economizing When Unit Should Not Dx,low,0,764,226,0,okay
+daily,2018-08-22,Economizing When Unit Should Not Dx,normal,0,764,226,0,okay
+daily,2018-08-22,Excess Outdoor-air Intake Dx,high,0,764,226,0,okay
+daily,2018-08-22,Excess Outdoor-air Intake Dx,low,0,764,226,0,okay
+daily,2018-08-22,Excess Outdoor-air Intake Dx,normal,0,764,226,0,okay
+daily,2018-08-22,Insufficient Outdoor-air Intake Dx,high,78,686,226,0,okay
+daily,2018-08-22,Insufficient Outdoor-air Intake Dx,low,47,717,226,0,okay
+daily,2018-08-22,Insufficient Outdoor-air Intake Dx,normal,71,693,226,0,okay
+daily,2018-08-22,Not Economizing When Unit Should Dx,high,764,0,226,0,fault
+daily,2018-08-22,Not Economizing When Unit Should Dx,low,487,277,226,0,fault
+daily,2018-08-22,Not Economizing When Unit Should Dx,normal,764,0,226,0,fault
+daily,2018-08-22,Temperature Sensor Dx,high,0,764,226,0,okay
+daily,2018-08-22,Temperature Sensor Dx,low,0,764,226,0,okay
+daily,2018-08-22,Temperature Sensor Dx,normal,0,764,226,0,okay
+daily,2018-08-23,Economizing When Unit Should Not Dx,high,0,713,232,0,okay
+daily,2018-08-23,Economizing When Unit Should Not Dx,low,0,713,232,0,okay
+daily,2018-08-23,Economizing When Unit Should Not Dx,normal,0,713,232,0,okay
+daily,2018-08-23,Excess Outdoor-air Intake Dx,high,0,713,232,0,okay
+daily,2018-08-23,Excess Outdoor-air Intake Dx,low,0,713,232,0,okay
+daily,2018-08-23,Excess Outdoor-air Intake Dx,normal,0,713,232,0,okay
+daily,2018-08-23,Insufficient Outdoor-air Intake Dx,high,98,615,232,0,okay
+daily,2018-08-23,Insufficient Outdoor-air Intake Dx,low,20,693,232,0,okay
+daily,2018-08-23,Insufficient Outdoor-air Intake Dx,normal,53,660,232,0,okay
+daily,2018-08-23,Not Economizing When Unit Should Dx,high,713,0,232,0,fault
+daily,2018-08-23,Not Economizing When Unit Should Dx,low,713,0,232,0,fault
+daily,2018-08-23,Not Economizing When Unit Should Dx,normal,713,0,232,0,fault
+daily,2018-08-23,Temperature Sensor Dx,high,0,713,232,0,okay
+daily,2018-08-23,Temperature Sensor Dx,low,0,713,232,0,okay
+daily,2018-08-23,Temperature Sensor Dx,normal,0,713,232,0,okay
+daily,2018-08-24,Economizing When Unit Should Not Dx,high,0,658,260,0,okay
+daily,2018-08-24,Economizing When Unit Should Not Dx,low,0,658,260,0,okay
+daily,2018-08-24,Economizing When Unit Should Not Dx,normal,0,658,260,0,okay
+daily,2018-08-24,Excess Outdoor-air Intake Dx,high,0,658,260,0,okay
+daily,2018-08-24,Excess Outdoor-air Intake Dx,low,0,658,260,0,okay
+daily,2018-08-24,Excess Outdoor-air Intake Dx,normal,0,658,260,0,okay
+daily,2018-08-24,Insufficient Outdoor-air Intake Dx,high,52,606,260,0,okay
+daily,2018-08-24,Insufficient Outdoor-air Intake Dx,low,16,642,260,0,okay
+daily,2018-08-24,Insufficient Outdoor-air Intake Dx,normal,31,627,260,0,okay
+daily,2018-08-24,Not Economizing When Unit Should Dx,high,658,0,260,0,fault
+daily,2018-08-24,Not Economizing When Unit Should Dx,low,378,280,260,0,fault
+daily,2018-08-24,Not Economizing When Unit Should Dx,normal,658,0,260,0,fault
+daily,2018-08-24,Temperature Sensor Dx,high,0,658,260,0,okay
+daily,2018-08-24,Temperature Sensor Dx,low,0,658,260,0,okay
+daily,2018-08-24,Temperature Sensor Dx,normal,0,658,260,0,okay
+daily,2018-08-25,Economizing When Unit Should Not Dx,high,0,928,170,0,okay
+daily,2018-08-25,Economizing When Unit Should Not Dx,low,0,928,170,0,okay
+daily,2018-08-25,Economizing When Unit Should Not Dx,normal,0,928,170,0,okay
+daily,2018-08-25,Excess Outdoor-air Intake Dx,high,0,928,170,0,okay
+daily,2018-08-25,Excess Outdoor-air Intake Dx,low,0,928,170,0,okay
+daily,2018-08-25,Excess Outdoor-air Intake Dx,normal,0,928,170,0,okay
+daily,2018-08-25,Insufficient Outdoor-air Intake Dx,high,47,881,170,0,okay
+daily,2018-08-25,Insufficient Outdoor-air Intake Dx,low,13,915,170,0,okay
+daily,2018-08-25,Insufficient Outdoor-air Intake Dx,normal,30,898,170,0,okay
+daily,2018-08-25,Not Economizing When Unit Should Dx,high,737,191,170,0,fault
+daily,2018-08-25,Not Economizing When Unit Should Dx,low,355,573,170,0,okay
+daily,2018-08-25,Not Economizing When Unit Should Dx,normal,670,258,170,0,fault
+daily,2018-08-25,Temperature Sensor Dx,high,0,928,170,0,okay
+daily,2018-08-25,Temperature Sensor Dx,low,0,928,170,0,okay
+daily,2018-08-25,Temperature Sensor Dx,normal,0,928,170,0,okay
+daily,2018-08-26,Economizing When Unit Should Not Dx,high,0,1010,143,0,okay
+daily,2018-08-26,Economizing When Unit Should Not Dx,low,0,1010,143,0,okay
+daily,2018-08-26,Economizing When Unit Should Not Dx,normal,0,1010,143,0,okay
+daily,2018-08-26,Excess Outdoor-air Intake Dx,high,0,1010,143,0,okay
+daily,2018-08-26,Excess Outdoor-air Intake Dx,low,0,1010,143,0,okay
+daily,2018-08-26,Excess Outdoor-air Intake Dx,normal,0,1010,143,0,okay
+daily,2018-08-26,Insufficient Outdoor-air Intake Dx,high,68,942,143,0,okay
+daily,2018-08-26,Insufficient Outdoor-air Intake Dx,low,32,978,143,0,okay
+daily,2018-08-26,Insufficient Outdoor-air Intake Dx,normal,41,969,143,0,okay
+daily,2018-08-26,Not Economizing When Unit Should Dx,high,1010,0,143,0,fault
+daily,2018-08-26,Not Economizing When Unit Should Dx,low,688,322,143,0,fault
+daily,2018-08-26,Not Economizing When Unit Should Dx,normal,1010,0,143,0,fault
+daily,2018-08-26,Temperature Sensor Dx,high,0,1010,143,0,okay
+daily,2018-08-26,Temperature Sensor Dx,low,0,1010,143,0,okay
+daily,2018-08-26,Temperature Sensor Dx,normal,0,1010,143,0,okay
+daily,2018-08-27,Economizing When Unit Should Not Dx,high,0,927,171,0,okay
+daily,2018-08-27,Economizing When Unit Should Not Dx,low,0,927,171,0,okay
+daily,2018-08-27,Economizing When Unit Should Not Dx,normal,0,927,171,0,okay
+daily,2018-08-27,Excess Outdoor-air Intake Dx,high,0,927,171,0,okay
+daily,2018-08-27,Excess Outdoor-air Intake Dx,low,0,927,171,0,okay
+daily,2018-08-27,Excess Outdoor-air Intake Dx,normal,0,927,171,0,okay
+daily,2018-08-27,Insufficient Outdoor-air Intake Dx,high,115,812,171,0,okay
+daily,2018-08-27,Insufficient Outdoor-air Intake Dx,low,34,893,171,0,okay
+daily,2018-08-27,Insufficient Outdoor-air Intake Dx,normal,88,839,171,0,okay
+daily,2018-08-27,Not Economizing When Unit Should Dx,high,927,0,171,0,fault
+daily,2018-08-27,Not Economizing When Unit Should Dx,low,771,156,171,0,fault
+daily,2018-08-27,Not Economizing When Unit Should Dx,normal,927,0,171,0,fault
+daily,2018-08-27,Temperature Sensor Dx,high,0,927,171,0,okay
+daily,2018-08-27,Temperature Sensor Dx,low,0,927,171,0,okay
+daily,2018-08-27,Temperature Sensor Dx,normal,0,927,171,0,okay
+daily,2018-08-28,Economizing When Unit Should Not Dx,high,0,1010,143,0,okay
+daily,2018-08-28,Economizing When Unit Should Not Dx,low,0,1010,143,0,okay
+daily,2018-08-28,Economizing When Unit Should Not Dx,normal,0,1010,143,0,okay
+daily,2018-08-28,Excess Outdoor-air Intake Dx,high,0,1010,143,0,okay
+daily,2018-08-28,Excess Outdoor-air Intake Dx,low,0,1010,143,0,okay
+daily,2018-08-28,Excess Outdoor-air Intake Dx,normal,0,1010,143,0,okay
+daily,2018-08-28,Insufficient Outdoor-air Intake Dx,high,42,968,143,0,okay
+daily,2018-08-28,Insufficient Outdoor-air Intake Dx,low,5,1005,143,0,okay
+daily,2018-08-28,Insufficient Outdoor-air Intake Dx,normal,28,982,143,0,okay
+daily,2018-08-28,Not Economizing When Unit Should Dx,high,677,333,143,0,fault
+daily,2018-08-28,Not Economizing When Unit Should Dx,low,301,709,143,0,okay
+daily,2018-08-28,Not Economizing When Unit Should Dx,normal,561,449,143,0,fault
+daily,2018-08-28,Temperature Sensor Dx,high,0,1010,143,0,okay
+daily,2018-08-28,Temperature Sensor Dx,low,0,1010,143,0,okay
+daily,2018-08-28,Temperature Sensor Dx,normal,0,1010,143,0,okay
+daily,2018-08-29,Economizing When Unit Should Not Dx,high,0,857,194,0,okay
+daily,2018-08-29,Economizing When Unit Should Not Dx,low,0,857,194,0,okay
+daily,2018-08-29,Economizing When Unit Should Not Dx,normal,0,857,194,0,okay
+daily,2018-08-29,Excess Outdoor-air Intake Dx,high,0,857,194,0,okay
+daily,2018-08-29,Excess Outdoor-air Intake Dx,low,0,857,194,0,okay
+daily,2018-08-29,Excess Outdoor-air Intake Dx,normal,0,857,194,0,okay
+daily,2018-08-29,Insufficient Outdoor-air Intake Dx,high,31,826,194,0,okay
+daily,2018-08-29,Insufficient Outdoor-air Intake Dx,low,6,851,194,0,okay
+daily,2018-08-29,Insufficient Outdoor-air Intake Dx,normal,16,841,194,0,okay
+daily,2018-08-29,Not Economizing When Unit Should Dx,high,680,177,194,0,fault
+daily,2018-08-29,Not Economizing When Unit Should Dx,low,286,571,194,0,okay
+daily,2018-08-29,Not Economizing When Unit Should Dx,normal,528,329,194,0,fault
+daily,2018-08-29,Temperature Sensor Dx,high,0,857,194,0,okay
+daily,2018-08-29,Temperature Sensor Dx,low,0,857,194,0,okay
+daily,2018-08-29,Temperature Sensor Dx,normal,0,857,194,0,okay
+daily,2018-08-30,Economizing When Unit Should Not Dx,high,0,607,277,0,okay
+daily,2018-08-30,Economizing When Unit Should Not Dx,low,0,607,277,0,okay
+daily,2018-08-30,Economizing When Unit Should Not Dx,normal,0,607,277,0,okay
+daily,2018-08-30,Excess Outdoor-air Intake Dx,high,0,607,277,0,okay
+daily,2018-08-30,Excess Outdoor-air Intake Dx,low,0,607,277,0,okay
+daily,2018-08-30,Excess Outdoor-air Intake Dx,normal,0,607,277,0,okay
+daily,2018-08-30,Insufficient Outdoor-air Intake Dx,high,95,512,277,0,okay
+daily,2018-08-30,Insufficient Outdoor-air Intake Dx,low,70,537,277,0,okay
+daily,2018-08-30,Insufficient Outdoor-air Intake Dx,normal,88,519,277,0,okay
+daily,2018-08-30,Not Economizing When Unit Should Dx,high,607,0,277,0,fault
+daily,2018-08-30,Not Economizing When Unit Should Dx,low,606,1,277,0,fault
+daily,2018-08-30,Not Economizing When Unit Should Dx,normal,607,0,277,0,fault
+daily,2018-08-30,Temperature Sensor Dx,high,0,607,277,0,okay
+daily,2018-08-30,Temperature Sensor Dx,low,0,607,277,0,okay
+daily,2018-08-30,Temperature Sensor Dx,normal,0,607,277,0,okay
+daily,2018-08-31,Economizing When Unit Should Not Dx,high,0,716,183,0,okay
+daily,2018-08-31,Economizing When Unit Should Not Dx,low,0,716,183,0,okay
+daily,2018-08-31,Economizing When Unit Should Not Dx,normal,0,716,183,0,okay
+daily,2018-08-31,Excess Outdoor-air Intake Dx,high,0,716,183,0,okay
+daily,2018-08-31,Excess Outdoor-air Intake Dx,low,0,716,183,0,okay
+daily,2018-08-31,Excess Outdoor-air Intake Dx,normal,0,716,183,0,okay
+daily,2018-08-31,Insufficient Outdoor-air Intake Dx,high,76,640,183,0,okay
+daily,2018-08-31,Insufficient Outdoor-air Intake Dx,low,36,680,183,0,okay
+daily,2018-08-31,Insufficient Outdoor-air Intake Dx,normal,56,660,183,0,okay
+daily,2018-08-31,Not Economizing When Unit Should Dx,high,716,0,183,0,fault
+daily,2018-08-31,Not Economizing When Unit Should Dx,low,477,239,183,0,fault
+daily,2018-08-31,Not Economizing When Unit Should Dx,normal,716,0,183,0,fault
+daily,2018-08-31,Temperature Sensor Dx,high,0,716,183,0,okay
+daily,2018-08-31,Temperature Sensor Dx,low,0,716,183,0,okay
+daily,2018-08-31,Temperature Sensor Dx,normal,0,716,183,0,okay
+monthly,2018-07,Economizing When Unit Should Not Dx,high,0,417,339,0,okay
+monthly,2018-07,Economizing When Unit Should Not Dx,low,0,417,339,0,okay
+monthly,2018-07,Economizing When Unit Should Not Dx,normal,0,417,339,0,okay
+monthly,2018-07,Excess Outdoor-air Intake Dx,high,0,417,339,0,okay
+monthly,2018-07,Excess Outdoor-air Intake Dx,low,0,417,339,0,okay
+monthly,2018-07,Excess Outdoor-air Intake Dx,normal,0,417,339,0,okay
+monthly,2018-07,Insufficient Outdoor-air Intake Dx,high,83,334,339,0,okay
+monthly,2018-07,Insufficient Outdoor-air Intake Dx,low,18,399,339,0,okay
+monthly,2018-07,Insufficient Outdoor-air Intake Dx,normal,28,389,339,0,okay
+monthly,2018-07,Not Economizing When Unit Should Dx,high,417,0,339,0,fault
+monthly,2018-07,Not Economizing When Unit Should Dx,low,417,0,339,0,fault
+monthly,2018-07,Not Economizing When Unit Should Dx,normal,417,0,339,0,fault
+monthly,2018-07,Temperature Sensor Dx,high,0,418,339,0,okay
+monthly,2018-07,Temperature Sensor Dx,low,0,418,339,0,okay
+monthly,2018-07,Temperature Sensor Dx,normal,0,418,339,0,okay
+monthly,2018-08,Economizing When Unit Should Not Dx,high,0,20907,7817,0,okay
+monthly,2018-08,Economizing When Unit Should Not Dx,low,0,20907,7817,0,okay
+monthly,2018-08,Economizing When Unit Should Not Dx,normal,0,20907,7817,0,okay
+monthly,2018-08,Excess Outdoor-air Intake Dx,high,0,20907,7817,0,okay
+monthly,2018-08,Excess Outdoor-air Intake Dx,low,0,20907,7817,0,okay
+monthly,2018-08,Excess Outdoor-air Intake Dx,normal,0,20907,7817,0,okay
+monthly,2018-08,Insufficient Outdoor-air Intake Dx,high,2058,18849,7817,0,okay
+monthly,2018-08,Insufficient Outdoor-air Intake Dx,low,746,20161,7817,0,okay
+monthly,2018-08,Insufficient Outdoor-air Intake Dx,normal,1396,19511,7817,0,okay
+monthly,2018-08,Not Economizing When Unit Should Dx,high,19930,977,7817,0,fault
+monthly,2018-08,Not Economizing When Unit Should Dx,low,14691,6216,7817,0,fault
+monthly,2018-08,Not Economizing When Unit Should Dx,normal,19314,1593,7817,0,fault
+monthly,2018-08,Temperature Sensor Dx,high,0,20907,7817,0,okay
+monthly,2018-08,Temperature Sensor Dx,low,0,20907,7817,0,okay
+monthly,2018-08,Temperature Sensor Dx,normal,0,20907,7817,0,okay
+weekly,2018-W31,Economizing When Unit Should Not Dx,high,0,3412,1740,0,okay
+weekly,2018-W31,Economizing When Unit Should Not Dx,low,0,3412,1740,0,okay
+weekly,2018-W31,Economizing When Unit Should Not Dx,normal,0,3412,1740,0,okay
+weekly,2018-W31,Excess Outdoor-air Intake Dx,high,0,3412,1740,0,okay
+weekly,2018-W31,Excess Outdoor-air Intake Dx,low,0,3412,1740,0,okay
+weekly,2018-W31,Excess Outdoor-air Intake Dx,normal,0,3412,1740,0,okay
+weekly,2018-W31,Insufficient Outdoor-air Intake Dx,high,275,3137,1740,0,okay
+weekly,2018-W31,Insufficient Outdoor-air Intake Dx,low,81,3331,1740,0,okay
+weekly,2018-W31,Insufficient Outdoor-air Intake Dx,normal,151,3261,1740,0,okay
+weekly,2018-W31,Not Economizing When Unit Should Dx,high,3391,21,1740,0,fault
+weekly,2018-W31,Not Economizing When Unit Should Dx,low,2681,731,1740,0,fault
+weekly,2018-W31,Not Economizing When Unit Should Dx,normal,3307,105,1740,0,fault
+weekly,2018-W31,Temperature Sensor Dx,high,0,3413,1740,0,okay
+weekly,2018-W31,Temperature Sensor Dx,low,0,3413,1740,0,okay
+weekly,2018-W31,Temperature Sensor Dx,normal,0,3413,1740,0,okay
+weekly,2018-W32,Economizing When Unit Should Not Dx,high,0,3850,2058,0,okay
+weekly,2018-W32,Economizing When Unit Should Not Dx,low,0,3850,2058,0,okay
+weekly,2018-W32,Economizing When Unit Should Not Dx,normal,0,3850,2058,0,okay
+weekly,2018-W32,Excess Outdoor-air Intake Dx,high,0,3850,2058,0,okay
+weekly,2018-W32,Excess Outdoor-air Intake Dx,low,0,3850,2058,0,okay
+weekly,2018-W32,Excess Outdoor-air Intake Dx,normal,0,3850,2058,0,okay
+weekly,2018-W32,Insufficient Outdoor-air Intake Dx,high,547,3303,2058,0,okay
+weekly,2018-W32,Insufficient Outdoor-air Intake Dx,low,199,3651,2058,0,okay
+weekly,2018-W32,Insufficient Outdoor-air Intake Dx,normal,340,3510,2058,0,okay
+weekly,2018-W32,Not Economizing When Unit Should Dx,high,3850,0,2058,0,fault
+weekly,2018-W32,Not Economizing When Unit Should Dx,low,3370,480,2058,0,fault
+weekly,2018-W32,Not Economizing When Unit Should Dx,normal,3850,0,2058,0,fault
+weekly,2018-W32,Temperature Sensor Dx,high,0,3850,2058,0,okay
+weekly,2018-W32,Temperature Sensor Dx,low,0,3850,2058,0,okay
+weekly,2018-W32,Temperature Sensor Dx,normal,0,3850,2058,0,okay
+weekly,2018-W33,Economizing When Unit Should Not Dx,high,0,4598,1824,0,okay
+weekly,2018-W33,Economizing When Unit Should Not Dx,low,0,4598,1824,0,okay
+weekly,2018-W33,Economizing When Unit Should Not Dx,normal,0,4598,1824,0,okay
+weekly,2018-W33,Excess Outdoor-air Intake Dx,high,0,4598,1824,0,okay
+weekly,2018-W33,Excess Outdoor-air Intake Dx,low,0,4598,1824,0,okay
+weekly,2018-W33,Excess Outdoor-air Intake Dx,normal,0,4598,1824,0,okay
+weekly,2018-W33,Insufficient Outdoor-air Intake Dx,high,446,4152,1824,0,okay
+weekly,2018-W33,Insufficient Outdoor-air Intake Dx,low,157,4441,1824,0,okay
+weekly,2018-W33,Insufficient Outdoor-air Intake Dx,normal,311,4287,1824,0,okay
+weekly,2018-W33,Not Economizing When Unit Should Dx,high,4343,255,1824,0,fault
+weekly,2018-W33,Not Economizing When Unit Should Dx,low,2902,1696,1824,0,fault
+weekly,2018-W33,Not Economizing When Unit Should Dx,normal,4146,452,1824,0,fault
+weekly,2018-W33,Temperature Sensor Dx,high,0,4598,1824,0,okay
+weekly,2018-W33,Temperature Sensor Dx,low,0,4598,1824,0,okay
+weekly,2018-W33,Temperature Sensor Dx,normal,0,4598,1824,0,okay
+weekly,2018-W34,Economizing When Unit Should Not Dx,high,0,5347,1566,0,okay
+weekly,2018-W34,Economizing When Unit Should Not Dx,low,0,5347,1566,0,okay
+weekly,2018-W34,Economizing When Unit Should Not Dx,normal,0,5347,1566,0,okay
+weekly,2018-W34,Excess Outdoor-air Intake Dx,high,0,5347,1566,0,okay
+weekly,2018-W34,Excess Outdoor-air Intake Dx,low,0,5347,1566,0,okay
+weekly,2018-W34,Excess Outdoor-air Intake Dx,normal,0,5347,1566,0,okay
+weekly,2018-W34,Insufficient Outdoor-air Intake Dx,high,514,4833,1566,0,okay
+weekly,2018-W34,Insufficient Outdoor-air Intake Dx,low,176,5171,1566,0,okay
+weekly,2018-W34,Insufficient Outdoor-air Intake Dx,normal,346,5001,1566,0,okay
+weekly,2018-W34,Not Economizing When Unit Should Dx,high,5156,191,1566,0,fault
+weekly,2018-W34,Not Economizing When Unit Should Dx,low,3714,1633,1566,0,fault
+weekly,2018-W34,Not Economizing When Unit Should Dx,normal,5089,258,1566,0,fault
+weekly,2018-W34,Temperature Sensor Dx,high,0,5347,1566,0,okay
+weekly,2018-W34,Temperature Sensor Dx,low,0,5347,1566,0,okay
+weekly,2018-W34,Temperature Sensor Dx,normal,0,5347,1566,0,okay
+weekly,2018-W35,Economizing When Unit Should Not Dx,high,0,4117,968,0,okay
+weekly,2018-W35,Economizing When Unit Should Not Dx,low,0,4117,968,0,okay
+weekly,2018-W35,Economizing When Unit Should Not Dx,normal,0,4117,968,0,okay
+weekly,2018-W35,Excess Outdoor-air Intake Dx,high,0,4117,968,0,okay
+weekly,2018-W35,Excess Outdoor-air Intake Dx,low,0,4117,968,0,okay
+weekly,2018-W35,Excess Outdoor-air Intake Dx,normal,0,4117,968,0,okay
+weekly,2018-W35,Insufficient Outdoor-air Intake Dx,high,359,3758,968,0,okay
+weekly,2018-W35,Insufficient Outdoor-air Intake Dx,low,151,3966,968,0,okay
+weekly,2018-W35,Insufficient Outdoor-air Intake Dx,normal,276,3841,968,0,okay
+weekly,2018-W35,Not Economizing When Unit Should Dx,high,3607,510,968,0,fault
+weekly,2018-W35,Not Economizing When Unit Should Dx,low,2441,1676,968,0,fault
+weekly,2018-W35,Not Economizing When Unit Should Dx,normal,3339,778,968,0,fault
+weekly,2018-W35,Temperature Sensor Dx,high,0,4117,968,0,okay
+weekly,2018-W35,Temperature Sensor Dx,low,0,4117,968,0,okay
+weekly,2018-W35,Temperature Sensor Dx,normal,0,4117,968,0,okay

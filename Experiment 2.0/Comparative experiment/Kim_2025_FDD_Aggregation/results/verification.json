@@ -1,0 +1,55 @@
+{
+  "pnnl_published_aggregation_test_cases_matched": 60,
+  "published_figures": {
+    "figure_7_weekly": {
+      "faults": 26,
+      "eligible_observations": 52,
+      "fault_fraction": 0.5,
+      "threshold_counts_high_normal_low": [
+        19,
+        26,
+        33
+      ],
+      "decisions": {
+        "low": "okay",
+        "normal": "fault",
+        "high": "fault"
+      }
+    },
+    "figure_8_monthly": {
+      "faults": 133,
+      "eligible_observations": 226,
+      "fault_fraction": 0.588495575221239,
+      "threshold_counts_high_normal_low": [
+        98,
+        113,
+        128
+      ],
+      "decisions": {
+        "low": "fault",
+        "normal": "fault",
+        "high": "fault"
+      }
+    }
+  },
+  "figure_1_n50": {
+    "paper_text_high_normal_low": [
+      17,
+      25,
+      33
+    ],
+    "pnnl_discrete_quantiles_high_normal_low": [
+      18,
+      25,
+      32
+    ]
+  },
+  "four_public_fixtures": {
+    "input_rows": 625408,
+    "rows_without_time": 2,
+    "timestamped_rows": 625406,
+    "events": 1838812,
+    "period_diagnostic_sensitivity_rows": 8364,
+    "energy_impact_rows": 172925
+  }
+}

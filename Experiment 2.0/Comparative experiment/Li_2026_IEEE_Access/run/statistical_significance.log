@@ -1,0 +1,59 @@
+{
+  "expert_accuracy": {
+    "mean": 0.9316,
+    "std": 0.003,
+    "ci95": 0.0019
+  },
+  "expert_fault_only_accuracy": {
+    "mean": 0.877,
+    "std": 0.0059,
+    "ci95": 0.0037
+  },
+  "expert_macro_f1": {
+    "mean": 0.8031,
+    "std": 0.0274,
+    "ci95": 0.017
+  },
+  "expert_ece": {
+    "mean": 0.1475,
+    "std": 0.0088,
+    "ci95": 0.0055
+  },
+  "llm_accuracy": {
+    "mean": 0.8514,
+    "std": 0.0028,
+    "ci95": 0.0017
+  },
+  "llm_fault_only_accuracy": {
+    "mean": 0.8508,
+    "std": 0.005,
+    "ci95": 0.0031
+  },
+  "llm_macro_f1": {
+    "mean": 0.8476,
+    "std": 0.0208,
+    "ci95": 0.0129
+  },
+  "hybrid_accuracy": {
+    "mean": 0.8622,
+    "std": 0.0037,
+    "ci95": 0.0023
+  },
+  "hybrid_fault_only_accuracy": {
+    "mean": 0.9464,
+    "std": 0.0042,
+    "ci95": 0.0026
+  },
+  "hybrid_macro_f1": {
+    "mean": 0.8599,
+    "std": 0.0171,
+    "ci95": 0.0106
+  },
+  "hybrid_ece": {
+    "mean": 0.1808,
+    "std": 0.0059,
+    "ci95": 0.0036
+  }
+}
+Wrote D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\statistical_significance_runs.csv
+Wrote D:\Onedrive\GSHP Thesis\Experiment 2.0\Comparative experiment\Li_2026_IEEE_Access\run\experiment_outputs\statistical_significance_summary.json

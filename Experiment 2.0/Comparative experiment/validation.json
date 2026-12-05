@@ -1,0 +1,73 @@
+{
+  "dataset_protocol_checks": "5 methods x 2 directions passed real-data preparation",
+  "protocol_unit_tests": 3,
+  "TCA_unit_tests": 3,
+  "causal_graph_unit_tests": 7,
+  "CAN_formal_224_cuda_forward_backward": "passed",
+  "formal_training_started": false,
+  "note": "Smoke accuracy is not a paper comparison result. See per-method Output for independently recorded runs.",
+  "unit_tests_passed": 21,
+  "neural_unit_tests": 8,
+  "real_data_smoke_runs": [
+    {
+      "method": "TCDF_CAN",
+      "direction": "303to304",
+      "state": "passed",
+      "record": "TCDF_CAN\\Output\\smoke_verified\\303to304\\metrics.json"
+    },
+    {
+      "method": "TCDF_CAN",
+      "direction": "304to303",
+      "state": "passed",
+      "record": "TCDF_CAN\\Output\\smoke_verified\\304to303\\metrics.json"
+    },
+    {
+      "method": "AWA_Ensemble",
+      "direction": "303to304",
+      "state": "passed",
+      "record": "AWA_Ensemble\\Output\\agent_smoke_20261025\\303to304\\metrics.json"
+    },
+    {
+      "method": "AWA_Ensemble",
+      "direction": "304to303",
+      "state": "passed",
+      "record": "AWA_Ensemble\\Output\\agent_smoke_20261025\\304to303\\metrics.json"
+    },
+    {
+      "method": "Graph_UDA",
+      "direction": "303to304",
+      "state": "passed",
+      "record": "Graph_UDA\\Output\\smoke_verified\\303to304\\metrics.json"
+    },
+    {
+      "method": "Graph_UDA",
+      "direction": "304to303",
+      "state": "passed",
+      "record": "Graph_UDA\\Output\\smoke_verified\\304to303\\metrics.json"
+    },
+    {
+      "method": "TCA_SVM_AD",
+      "direction": "303to304",
+      "state": "passed",
+      "record": "TCA_SVM_AD\\Output\\smoke_20261025_final\\303to304\\metrics.json"
+    },
+    {
+      "method": "TCA_SVM_AD",
+      "direction": "304to303",
+      "state": "passed",
+      "record": "TCA_SVM_AD\\Output\\smoke_20261025_final\\304to303\\metrics.json"
+    },
+    {
+      "method": "HDS_DANN",
+      "direction": "303to304",
+      "state": "passed",
+      "record": "HDS_DANN\\Output\\agent_smoke_20261025\\303to304\\metrics.json"
+    },
+    {
+      "method": "HDS_DANN",
+      "direction": "304to303",
+      "state": "passed",
+      "record": "HDS_DANN\\Output\\agent_smoke_20261025\\304to303\\metrics.json"
+    }
+  ]
+}

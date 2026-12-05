@@ -1,0 +1,1337 @@
+{
+  "kb_id": "gshp_process_corrected_kb_v2",
+  "title": "地源热泵303/304故障分类知识库（过程修正与噪声实验版）",
+  "version": "2.0",
+  "language": "zh-CN",
+  "applies_to": {
+    "units": [
+      "303",
+      "304"
+    ],
+    "station": "2号能源站",
+    "datasets": {
+      "clean": [
+        "Data 2/303_修正版/热泵303数据_修正版.csv",
+        "Data 2/304_修正版/热泵304数据_修正版.csv"
+      ],
+      "noisy": [
+        "Data 2/303_修正版/热泵303数据_修正版_噪声.csv",
+        "Data 2/304_修正版/热泵304数据_修正版_噪声.csv"
+      ],
+      "raw_source": [
+        "Data 2/热泵303数据_labeled.csv",
+        "Data 2/热泵304数据_labeled.csv"
+      ]
+    },
+    "label_source_clean": "process_rule_from_raw",
+    "label_source_noisy": "process_rule_from_raw_noisy",
+    "notes": [
+      "干净标签仅由原始CSV过程量分位数+分层物理规则重标定，未使用历史修正版文件",
+      "噪声版在干净标签上叠加：易混类改标p_flip=0.12、均匀误标p_uniform=0.04、特征高斯σ=0.08·std、类间特征混合blend=0.08",
+      "噪声版基础MLP acc≈0.82（目标约0.80）；干净版MLP macro-F1≈0.98",
+      "本KB物理规则基于干净过程语义；噪声数据上规则宜作软约束/置信度加权",
+      "303 与 304 的“正常 vs 导流”判别轴不同：303靠更高冷凝压，304靠更低HS排气温度"
+    ]
+  },
+  "ontology": {
+    "entity_types": [
+      "Equipment",
+      "Measurand",
+      "StateFault",
+      "Mechanism",
+      "Feature",
+      "Rule",
+      "OperatingCluster",
+      "UnitPattern"
+    ],
+    "relation_types": [
+      "part_of",
+      "measures",
+      "indicates",
+      "causes",
+      "associated_with",
+      "confused_with",
+      "distinguished_by",
+      "priority_before",
+      "subclass_of",
+      "forbids_feature",
+      "unit_specific"
+    ]
+  },
+  "equipment": [
+    {
+      "id": "eq.compressor_ls",
+      "name": "低级压缩机/电机",
+      "name_en": "LS compressor/motor"
+    },
+    {
+      "id": "eq.compressor_hs",
+      "name": "高级压缩机/电机",
+      "name_en": "HS compressor/motor"
+    },
+    {
+      "id": "eq.evaporator",
+      "name": "蒸发器",
+      "name_en": "Evaporator"
+    },
+    {
+      "id": "eq.condenser",
+      "name": "冷凝器",
+      "name_en": "Condenser"
+    },
+    {
+      "id": "eq.oil_pump_lp",
+      "name": "低压级油泵",
+      "name_en": "LP oil pump"
+    },
+    {
+      "id": "eq.guide_vane",
+      "name": "导流叶片",
+      "name_en": "Guide vane"
+    },
+    {
+      "id": "eq.bypass",
+      "name": "旁路",
+      "name_en": "Bypass"
+    }
+  ],
+  "measurands": [
+    {
+      "id": "m.cond_pressure",
+      "field": "冷凝器制冷剂压力",
+      "importance": "critical",
+      "role": "高压侧主判别轴"
+    },
+    {
+      "id": "m.evap_pressure",
+      "field": "蒸发器制冷剂压力",
+      "importance": "high",
+      "role": "低压侧/压缩比"
+    },
+    {
+      "id": "m.load_ls",
+      "field": "平均低级电机负载",
+      "importance": "critical",
+      "role": "运行/停机主轴",
+      "valid_range": [
+        0,
+        100
+      ]
+    },
+    {
+      "id": "m.load_hs",
+      "field": "平均高级电机负载",
+      "importance": "critical",
+      "role": "运行/停机主轴",
+      "valid_range": [
+        0,
+        100
+      ],
+      "preprocess": "clip_to_0_100"
+    },
+    {
+      "id": "m.hs_discharge_t",
+      "field": "HS压缩机制冷剂排放温度",
+      "importance": "high",
+      "role": "排气温度/残余热/冷静置；304上区分正常与导流的关键轴"
+    },
+    {
+      "id": "m.ls_discharge_t",
+      "field": "LS压缩机制冷剂排放温度",
+      "importance": "high",
+      "role": "低级排气温度"
+    },
+    {
+      "id": "m.cond_sat_t",
+      "field": "冷凝器制冷剂饱和温度",
+      "importance": "high",
+      "role": "与冷凝压耦合"
+    },
+    {
+      "id": "m.subcool_t",
+      "field": "过冷制冷剂液体温度",
+      "importance": "high",
+      "role": "过冷状态"
+    },
+    {
+      "id": "m.chw_out",
+      "field": "冷冻水出水温度",
+      "importance": "medium",
+      "role": "负荷侧出水；冷静置偏高"
+    },
+    {
+      "id": "m.chw_in",
+      "field": "冷冻水进水温度",
+      "importance": "medium",
+      "role": "负荷侧进水"
+    },
+    {
+      "id": "m.cdw_out",
+      "field": "冷凝水出水温度",
+      "importance": "medium",
+      "role": "地源侧出水"
+    },
+    {
+      "id": "m.cdw_in",
+      "field": "冷凝水进水温度",
+      "importance": "medium",
+      "role": "地源侧进水"
+    },
+    {
+      "id": "m.evap_sat_t",
+      "field": "蒸发器制冷剂饱和温度",
+      "importance": "medium",
+      "role": "低压侧温度"
+    },
+    {
+      "id": "m.evap_liquid_t",
+      "field": "蒸发器制冷剂液体温度",
+      "importance": "medium",
+      "role": "蒸发侧液体温度"
+    },
+    {
+      "id": "m.cond_dT",
+      "field": "冷凝器压差温度",
+      "importance": "low",
+      "role": "逼近度"
+    },
+    {
+      "id": "m.evap_dT",
+      "field": "蒸发器压差温度",
+      "importance": "low",
+      "role": "逼近度；304近常量弱信号"
+    },
+    {
+      "id": "m.alarm",
+      "field": "警告",
+      "importance": "low_medium",
+      "role": "告警位；303多为0/1，304取值范围更宽"
+    },
+    {
+      "id": "m.sys_state",
+      "field": "系统状态",
+      "importance": "leak_risk",
+      "role": "原始BMS状态码；过程标签任务默认禁用"
+    },
+    {
+      "id": "m.flow_chw",
+      "field": "冷冻水盐水流量",
+      "importance": "none",
+      "role": "本数据恒0，禁用能量计算"
+    },
+    {
+      "id": "m.flow_cdw",
+      "field": "冷凝水盐水流量",
+      "importance": "none",
+      "role": "本数据恒0，禁用能量计算"
+    }
+  ],
+  "derived_features": [
+    {
+      "id": "f.dt_chw",
+      "name": "ΔT_chw",
+      "formula": "冷冻水进水温度 - 冷冻水出水温度",
+      "use": "制冷有效性代理"
+    },
+    {
+      "id": "f.dt_cdw",
+      "name": "ΔT_cdw",
+      "formula": "冷凝水出水温度 - 冷凝水进水温度",
+      "use": "排热有效性代理"
+    },
+    {
+      "id": "f.dp_ref",
+      "name": "ΔP_ref",
+      "formula": "冷凝器制冷剂压力 - 蒸发器制冷剂压力",
+      "use": "压缩比代理；冷静置近0"
+    },
+    {
+      "id": "f.load_mean",
+      "name": "load_mean",
+      "formula": "(平均低级电机负载 + 平均高级电机负载) / 2",
+      "use": "总负荷"
+    },
+    {
+      "id": "f.load_imb",
+      "name": "load_imbalance",
+      "formula": "abs(平均高级电机负载 - 平均低级电机负载)",
+      "use": "双级不对称"
+    },
+    {
+      "id": "f.superheat_proxy",
+      "name": "superheat_proxy",
+      "formula": "HS压缩机制冷剂排放温度 - 蒸发器制冷剂饱和温度",
+      "use": "过热度代理"
+    },
+    {
+      "id": "f.subcool_proxy",
+      "name": "subcool_proxy",
+      "formula": "冷凝器制冷剂饱和温度 - 过冷制冷剂液体温度",
+      "use": "过冷度代理"
+    },
+    {
+      "id": "f.is_running",
+      "name": "is_running",
+      "formula": "load_mean > 20",
+      "use": "运行布尔/分层入口"
+    }
+  ],
+  "unit_patterns": {
+    "303": {
+      "pattern_id": "normal_higher_P",
+      "description": "正常类冷凝器制冷剂压力显著高于导流类（中位数约192 vs 181）",
+      "normal_vs_guide": "用冷凝压区分：P≥190 且带载 → 正常；高P高负载 → 导流",
+      "mid_p_class": true,
+      "empirical_class_medians": {
+        "0": {
+          "P": 192,
+          "load": 63,
+          "HS": 72,
+          "n": 8003
+        },
+        "1": {
+          "P": 181,
+          "load": 89,
+          "HS": 70,
+          "n": 55658
+        },
+        "2": {
+          "P": 65,
+          "load": 1,
+          "HS": 61,
+          "n": 6932
+        },
+        "3": {
+          "P": 83,
+          "load": 0,
+          "HS": 21,
+          "n": 21616
+        },
+        "4": {
+          "P": 172,
+          "load": 66,
+          "HS": 69,
+          "n": 23967
+        },
+        "5": {
+          "P": 68,
+          "load": 0,
+          "HS": 38,
+          "n": 108749
+        },
+        "7": {
+          "P": 119,
+          "load": 89,
+          "HS": 41,
+          "n": 8055
+        }
+      }
+    },
+    "304": {
+      "pattern_id": "normal_cooler_HS",
+      "description": "正常类HS排气温度显著低于导流类（中位数约48 vs 70），冷凝压反而接近",
+      "normal_vs_guide": "用HS区分：高压带载且HS≤63 → 正常；HS≥63且高负载 → 导流",
+      "mid_p_class": false,
+      "note": "304几乎无稳定中冷凝高负荷簇，干净标签为6类（无7）",
+      "empirical_class_medians": {
+        "0": {
+          "P": 169,
+          "load": 87,
+          "HS": 48,
+          "n": 8443
+        },
+        "1": {
+          "P": 176,
+          "load": 89,
+          "HS": 70,
+          "n": 61494
+        },
+        "2": {
+          "P": 66,
+          "load": 0,
+          "HS": 61,
+          "n": 6355
+        },
+        "3": {
+          "P": 84,
+          "load": 0,
+          "HS": 24,
+          "n": 97452
+        },
+        "4": {
+          "P": 172,
+          "load": 63,
+          "HS": 69,
+          "n": 1936
+        },
+        "5": {
+          "P": 67,
+          "load": 0,
+          "HS": 44,
+          "n": 60239
+        }
+      }
+    }
+  },
+  "operating_clusters": [
+    {
+      "id": "cluster.running",
+      "name": "运行簇",
+      "classes": [
+        0,
+        1,
+        4,
+        7
+      ],
+      "prior": "双级负载显著大于0，冷凝侧压力/温度抬升；304运行簇通常无7"
+    },
+    {
+      "id": "cluster.idle",
+      "name": "停机/近停簇",
+      "classes": [
+        3,
+        5
+      ],
+      "prior": "双级负载接近0"
+    },
+    {
+      "id": "cluster.transition",
+      "name": "过渡/弱运行簇",
+      "classes": [
+        2
+      ],
+      "prior": "低负荷或停机残余热（HS偏高）"
+    }
+  ],
+  "classes": [
+    {
+      "label_id": 0,
+      "label": "正常",
+      "label_en": "Normal state",
+      "cluster": "cluster.running",
+      "severity": 0,
+      "is_fault_strict": false,
+      "description": "过程意义上的良性高负荷运行基线。303以极高/很高冷凝压为特征；304以高压带载但HS排气偏低为特征。",
+      "clean_signature": {
+        "303": {
+          "冷凝器制冷剂压力": "high_ge_190",
+          "平均低级电机负载": "ge_50",
+          "HS": "high_~72"
+        },
+        "304": {
+          "冷凝器制冷剂压力": "ge_150",
+          "平均低级电机负载": "ge_50",
+          "HS": "cool_le_63"
+        }
+      },
+      "expert_rule_ids": [
+        "R-NORMAL-303",
+        "R-NORMAL-304"
+      ],
+      "confused_with": [
+        1,
+        4
+      ],
+      "key_discriminators": [
+        "冷凝器制冷剂压力",
+        "HS压缩机制冷剂排放温度",
+        "平均低级电机负载"
+      ],
+      "maintenance": "通常无需故障工单；作健康基线类。"
+    },
+    {
+      "label_id": 1,
+      "label": "导流叶片限位开关未关闭",
+      "label_en": "Guide vane limit switch not closed",
+      "cluster": "cluster.running",
+      "severity": 1,
+      "is_fault_strict": false,
+      "description": "主运行工况簇（历史状态码高频）。高负载+高压+热排气；数据中多表示名义运行态。",
+      "clean_signature": {
+        "冷凝器制冷剂压力": "high_ge_150",
+        "平均低级电机负载": "high_ge_85_typical",
+        "HS压缩机制冷剂排放温度": "high_ge_63_to_70"
+      },
+      "expert_rule_ids": [
+        "R-GUIDE"
+      ],
+      "confused_with": [
+        0,
+        4,
+        7
+      ],
+      "key_discriminators": [
+        "平均低级电机负载",
+        "冷凝器制冷剂压力",
+        "HS压缩机制冷剂排放温度"
+      ],
+      "maintenance": "若确认为限位开关故障需现场确认；多数时段为运行态标签。"
+    },
+    {
+      "label_id": 2,
+      "label": "低压级油泵未运行",
+      "label_en": "Low pressure stage oil pump is not running",
+      "cluster": "cluster.transition",
+      "severity": 2,
+      "is_fault_strict": true,
+      "description": "润滑/过渡工况；含原蒸汽压力低并入语义。低负载+HS残余偏高是关键指纹。",
+      "clean_signature": {
+        "平均低级电机负载": "low_or_near_zero",
+        "HS压缩机制冷剂排放温度": "residual_high_ge_58",
+        "冷凝器制冷剂压力": "low_to_mid",
+        "冷冻水出水温度": "not_cold_idle"
+      },
+      "expert_rule_ids": [
+        "R-OIL"
+      ],
+      "confused_with": [
+        5,
+        3
+      ],
+      "key_discriminators": [
+        "HS压缩机制冷剂排放温度",
+        "平均低级电机负载",
+        "冷冻水出水温度"
+      ],
+      "maintenance": "查油泵电气、油位油压（本表无油压点）。",
+      "merged_from": [
+        "蒸汽压力低"
+      ]
+    },
+    {
+      "label_id": 3,
+      "label": "高压级电机电流高",
+      "label_en": "High voltage motor current is high",
+      "cluster": "cluster.idle",
+      "severity": 2,
+      "is_fault_strict": true,
+      "description": "名称属电气电流类；过程指纹为冷态停机均压静置。",
+      "clean_signature": {
+        "平均低级电机负载": "near_zero",
+        "HS压缩机制冷剂排放温度": "low_le_28",
+        "冷冻水出水温度": "high_ge_17",
+        "ΔP_ref": "near_zero"
+      },
+      "expert_rule_ids": [
+        "R-IDLE-COLD"
+      ],
+      "confused_with": [
+        5
+      ],
+      "key_discriminators": [
+        "冷冻水出水温度",
+        "HS压缩机制冷剂排放温度",
+        "ΔP_ref"
+      ],
+      "maintenance": "电气侧查电流保护；过程侧勿与带载高压混淆。"
+    },
+    {
+      "label_id": 4,
+      "label": "排气压力高",
+      "label_en": "High exhaust pressure",
+      "cluster": "cluster.running",
+      "severity": 2,
+      "is_fault_strict": true,
+      "description": "高压侧偏高的中高负荷运行。负载通常低于导流主运行档。",
+      "clean_signature": {
+        "冷凝器制冷剂压力": "high_ge_150",
+        "平均低级电机负载": "mid_55_to_84",
+        "HS压缩机制冷剂排放温度": "high_ge_52"
+      },
+      "expert_rule_ids": [
+        "R-EXH"
+      ],
+      "confused_with": [
+        1,
+        0
+      ],
+      "key_discriminators": [
+        "平均低级电机负载",
+        "冷凝器制冷剂压力"
+      ],
+      "maintenance": "查地源侧换热、冷凝器污垢、负荷突增。"
+    },
+    {
+      "label_id": 5,
+      "label": "旁路压差高",
+      "label_en": "High bypass pressure difference",
+      "cluster": "cluster.idle",
+      "severity": 1,
+      "is_fault_strict": false,
+      "description": "停机/近停机主模态。负载≈0，冷凝压偏低，HS中低。",
+      "clean_signature": {
+        "平均低级电机负载": "near_zero",
+        "冷凝器制冷剂压力": "low",
+        "HS压缩机制冷剂排放温度": "mid_to_low_not_residual_hot"
+      },
+      "expert_rule_ids": [
+        "R-IDLE-BYPASS"
+      ],
+      "confused_with": [
+        2,
+        3
+      ],
+      "key_discriminators": [
+        "平均低级电机负载",
+        "HS压缩机制冷剂排放温度",
+        "冷冻水出水温度"
+      ],
+      "maintenance": "水力旁通/阀门；多数时段为非运行。"
+    },
+    {
+      "label_id": 7,
+      "label": "中冷凝压力运行",
+      "label_en": "Mid condenser-pressure running",
+      "cluster": "cluster.running",
+      "severity": 1,
+      "is_fault_strict": false,
+      "description": "高负荷但冷凝压中档。303由原未标注状态码8过程簇形成；304干净数据中几乎不出现。",
+      "present_in_units": [
+        "303"
+      ],
+      "clean_signature": {
+        "平均低级电机负载": "high_~89",
+        "冷凝器制冷剂压力": "mid_~119",
+        "HS压缩机制冷剂排放温度": "mid_low_~41"
+      },
+      "expert_rule_ids": [
+        "R-MIDP"
+      ],
+      "confused_with": [
+        1,
+        5,
+        2
+      ],
+      "key_discriminators": [
+        "冷凝器制冷剂压力",
+        "平均低级电机负载",
+        "HS压缩机制冷剂排放温度"
+      ],
+      "maintenance": "查半负荷控制、阀门开度、测点或特殊模式。"
+    }
+  ],
+  "expert_rules": [
+    {
+      "id": "R-IDLE-COLD",
+      "priority": 1,
+      "target_label_id": 3,
+      "confidence": 0.92,
+      "all": [
+        {
+          "field": "平均低级电机负载",
+          "op": "<=",
+          "value": 2
+        },
+        {
+          "field": "平均高级电机负载",
+          "op": "<=",
+          "value": 3
+        },
+        {
+          "field": "冷冻水出水温度",
+          "op": ">=",
+          "value": 17
+        },
+        {
+          "field": "HS压缩机制冷剂排放温度",
+          "op": "<=",
+          "value": 28
+        }
+      ],
+      "note": "冷态停机；可选加强 ΔP_ref<=10"
+    },
+    {
+      "id": "R-NORMAL-303",
+      "priority": 2,
+      "target_label_id": 0,
+      "confidence": 0.93,
+      "unit": "303",
+      "all": [
+        {
+          "field": "冷凝器制冷剂压力",
+          "op": ">=",
+          "value": 190
+        },
+        {
+          "field": "平均低级电机负载",
+          "op": ">=",
+          "value": 50
+        }
+      ],
+      "note": "303：高压满压/近满压带载"
+    },
+    {
+      "id": "R-NORMAL-304",
+      "priority": 2,
+      "target_label_id": 0,
+      "confidence": 0.9,
+      "unit": "304",
+      "all": [
+        {
+          "field": "冷凝器制冷剂压力",
+          "op": ">=",
+          "value": 150
+        },
+        {
+          "field": "平均低级电机负载",
+          "op": ">=",
+          "value": 50
+        },
+        {
+          "field": "HS压缩机制冷剂排放温度",
+          "op": "<=",
+          "value": 63
+        }
+      ],
+      "note": "304：高压带载但排气偏冷"
+    },
+    {
+      "id": "R-MIDP",
+      "priority": 3,
+      "target_label_id": 7,
+      "confidence": 0.88,
+      "unit": "303",
+      "all": [
+        {
+          "field": "平均低级电机负载",
+          "op": ">=",
+          "value": 65
+        },
+        {
+          "field": "冷凝器制冷剂压力",
+          "op": "between",
+          "value": [
+            110,
+            125
+          ]
+        },
+        {
+          "field": "HS压缩机制冷剂排放温度",
+          "op": "<=",
+          "value": 50
+        }
+      ],
+      "note": "303中冷凝高负荷；304可忽略"
+    },
+    {
+      "id": "R-EXH",
+      "priority": 4,
+      "target_label_id": 4,
+      "confidence": 0.85,
+      "all": [
+        {
+          "field": "冷凝器制冷剂压力",
+          "op": ">=",
+          "value": 150
+        },
+        {
+          "field": "平均低级电机负载",
+          "op": "between",
+          "value": [
+            30,
+            84
+          ]
+        },
+        {
+          "field": "HS压缩机制冷剂排放温度",
+          "op": ">=",
+          "value": 52
+        }
+      ],
+      "note": "中负载高压热排气；与导流用负载分界"
+    },
+    {
+      "id": "R-GUIDE",
+      "priority": 5,
+      "target_label_id": 1,
+      "confidence": 0.88,
+      "any_groups": [
+        [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 150
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": ">=",
+            "value": 85
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 55
+          }
+        ],
+        [
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": ">=",
+            "value": 150
+          },
+          {
+            "field": "平均低级电机负载",
+            "op": ">=",
+            "value": 70
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 63
+          }
+        ]
+      ],
+      "note": "主高负荷运行；304第二组与正常用HS分界"
+    },
+    {
+      "id": "R-OIL",
+      "priority": 6,
+      "target_label_id": 2,
+      "confidence": 0.8,
+      "any_groups": [
+        [
+          {
+            "field": "平均低级电机负载",
+            "op": "<=",
+            "value": 20
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 58
+          },
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": "<=",
+            "value": 140
+          },
+          {
+            "field": "冷冻水出水温度",
+            "op": "<",
+            "value": 18
+          }
+        ],
+        [
+          {
+            "field": "平均低级电机负载",
+            "op": "between",
+            "value": [
+              8,
+              55
+            ]
+          },
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": "<=",
+            "value": 110
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": ">=",
+            "value": 40
+          }
+        ]
+      ],
+      "note": "残余热停机或偏载过渡"
+    },
+    {
+      "id": "R-IDLE-BYPASS",
+      "priority": 7,
+      "target_label_id": 5,
+      "confidence": 0.85,
+      "any_groups": [
+        [
+          {
+            "field": "平均低级电机负载",
+            "op": "<=",
+            "value": 5
+          },
+          {
+            "field": "冷凝器制冷剂压力",
+            "op": "<=",
+            "value": 110
+          }
+        ],
+        [
+          {
+            "field": "平均低级电机负载",
+            "op": "<=",
+            "value": 10
+          },
+          {
+            "field": "HS压缩机制冷剂排放温度",
+            "op": "<",
+            "value": 55
+          }
+        ]
+      ],
+      "note": "默认近停/旁路模态"
+    }
+  ],
+  "confusion_pairs": [
+    {
+      "a": 0,
+      "b": 1,
+      "shared": "高负荷运行",
+      "distinguish_by": [
+        "冷凝器制冷剂压力",
+        "HS压缩机制冷剂排放温度"
+      ],
+      "note": "303用P；304用HS"
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "shared": "高压运行",
+      "distinguish_by": [
+        "平均低级电机负载"
+      ],
+      "note": "导流负载通常更高(≥85)"
+    },
+    {
+      "a": 7,
+      "b": 1,
+      "shared": "可能高负载",
+      "distinguish_by": [
+        "冷凝器制冷剂压力",
+        "HS压缩机制冷剂排放温度"
+      ],
+      "note": "中冷凝P~119且HS~41"
+    },
+    {
+      "a": 7,
+      "b": 5,
+      "shared": "冷凝压可中低",
+      "distinguish_by": [
+        "平均低级电机负载"
+      ],
+      "note": "负载优先"
+    },
+    {
+      "a": 5,
+      "b": 2,
+      "shared": "低负载",
+      "distinguish_by": [
+        "HS压缩机制冷剂排放温度",
+        "冷冻水出水温度"
+      ],
+      "note": "油泵HS残余偏高"
+    },
+    {
+      "a": 5,
+      "b": 3,
+      "shared": "近停",
+      "distinguish_by": [
+        "冷冻水出水温度",
+        "HS压缩机制冷剂排放温度",
+        "ΔP_ref"
+      ],
+      "note": "冷静置更冷且均压"
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "shared": "偏高冷凝压",
+      "distinguish_by": [
+        "冷凝器制冷剂压力",
+        "平均低级电机负载",
+        "HS压缩机制冷剂排放温度"
+      ],
+      "note": "正常P更高或HS更冷(304)"
+    }
+  ],
+  "graph_triples": [
+    [
+      "eq.condenser",
+      "measures",
+      "m.cond_pressure"
+    ],
+    [
+      "eq.evaporator",
+      "measures",
+      "m.evap_pressure"
+    ],
+    [
+      "eq.compressor_ls",
+      "measures",
+      "m.load_ls"
+    ],
+    [
+      "eq.compressor_hs",
+      "measures",
+      "m.load_hs"
+    ],
+    [
+      "eq.compressor_hs",
+      "measures",
+      "m.hs_discharge_t"
+    ],
+    [
+      "m.cond_pressure",
+      "indicates",
+      "class:0"
+    ],
+    [
+      "m.cond_pressure",
+      "indicates",
+      "class:1"
+    ],
+    [
+      "m.cond_pressure",
+      "indicates",
+      "class:4"
+    ],
+    [
+      "m.hs_discharge_t",
+      "indicates",
+      "class:0"
+    ],
+    [
+      "m.hs_discharge_t",
+      "unit_specific",
+      "unit:304_normal_cooler_HS"
+    ],
+    [
+      "m.load_ls",
+      "indicates",
+      "cluster.running"
+    ],
+    [
+      "m.load_ls",
+      "indicates",
+      "cluster.idle"
+    ],
+    [
+      "Mechanism:冷凝散热不足",
+      "causes",
+      "m.cond_pressure_high"
+    ],
+    [
+      "m.cond_pressure_high",
+      "associated_with",
+      "class:4"
+    ],
+    [
+      "eq.guide_vane",
+      "associated_with",
+      "class:1"
+    ],
+    [
+      "eq.oil_pump_lp",
+      "associated_with",
+      "class:2"
+    ],
+    [
+      "eq.bypass",
+      "associated_with",
+      "class:5"
+    ],
+    [
+      "class:0",
+      "confused_with",
+      "class:1"
+    ],
+    [
+      "class:1",
+      "confused_with",
+      "class:4"
+    ],
+    [
+      "class:7",
+      "confused_with",
+      "class:1"
+    ],
+    [
+      "class:5",
+      "confused_with",
+      "class:2"
+    ],
+    [
+      "class:5",
+      "confused_with",
+      "class:3"
+    ],
+    [
+      "class:0",
+      "subclass_of",
+      "cluster.running"
+    ],
+    [
+      "class:1",
+      "subclass_of",
+      "cluster.running"
+    ],
+    [
+      "class:4",
+      "subclass_of",
+      "cluster.running"
+    ],
+    [
+      "class:7",
+      "subclass_of",
+      "cluster.running"
+    ],
+    [
+      "class:3",
+      "subclass_of",
+      "cluster.idle"
+    ],
+    [
+      "class:5",
+      "subclass_of",
+      "cluster.idle"
+    ],
+    [
+      "class:2",
+      "subclass_of",
+      "cluster.transition"
+    ],
+    [
+      "m.flow_chw",
+      "forbids_feature",
+      "energy_cop_diagnosis"
+    ],
+    [
+      "m.flow_cdw",
+      "forbids_feature",
+      "energy_cop_diagnosis"
+    ],
+    [
+      "m.sys_state",
+      "forbids_feature",
+      "supervised_label_task_default"
+    ]
+  ],
+  "physics_priors": [
+    "冷凝压力与冷凝饱和温度正相关",
+    "蒸发压力与蒸发饱和温度正相关",
+    "运行时冷凝压力通常显著高于蒸发压力；冷态停机两者接近",
+    "双级负载接近0表示停机或近停",
+    "带载运行时HS排气温度显著高于冷态停机；停机后HS仍高多为残余热/过渡",
+    "无有效流量时不可由ΔT直接计算冷量/COP作为硬故障证据",
+    "高级电机负载>100视为传感器尖峰，应裁剪到[0,100]",
+    "303与304同一标签语义，但正常类过程指纹机组特异"
+  ],
+  "noise_model": {
+    "applies_to": "noisy datasets",
+    "params": {
+      "p_flip": 0.12,
+      "p_uniform": 0.04,
+      "sigma_frac": 0.08,
+      "blend_frac": 0.08,
+      "spike_frac": 0.02,
+      "seed": 42
+    },
+    "label_flip_pairs_prefer": {
+      "0": [
+        1,
+        4
+      ],
+      "1": [
+        0,
+        4,
+        7
+      ],
+      "2": [
+        5,
+        3
+      ],
+      "3": [
+        5,
+        2
+      ],
+      "4": [
+        1,
+        0
+      ],
+      "5": [
+        2,
+        3
+      ],
+      "7": [
+        1,
+        2,
+        5
+      ]
+    },
+    "expected_mlp_acc": [
+      0.8,
+      0.83
+    ],
+    "observed": {
+      "303": {
+        "mlp_acc": 0.816,
+        "macro_f1": 0.718,
+        "frac_label_flipped": 0.16
+      },
+      "304": {
+        "mlp_acc": 0.821,
+        "macro_f1": 0.672,
+        "frac_label_flipped": 0.16
+      }
+    },
+    "agent_guidance": [
+      "噪声标签不等于物理真值；Agent应结合过程量与专家规则做一致性检查",
+      "若规则高置信与噪声标签冲突，优先报告规则解释并降低标签可信度",
+      "干净对照字段：label_id_clean / label_clean / is_label_flipped"
+    ]
+  },
+  "modeling_recipes": {
+    "forbidden_features_default": [
+      "系统状态",
+      "冷冻水盐水流量",
+      "冷凝水盐水流量"
+    ],
+    "must_keep_features": [
+      "冷凝器制冷剂压力",
+      "平均低级电机负载",
+      "平均高级电机负载",
+      "HS压缩机制冷剂排放温度",
+      "蒸发器制冷剂压力"
+    ],
+    "recommended_derived": [
+      "ΔT_chw",
+      "ΔT_cdw",
+      "ΔP_ref",
+      "load_mean",
+      "superheat_proxy",
+      "subcool_proxy",
+      "is_running"
+    ],
+    "hierarchical_classification": {
+      "level1": {
+        "name": "运行与否",
+        "labels": [
+          "running",
+          "idle",
+          "transition"
+        ],
+        "map": {
+          "running": [
+            0,
+            1,
+            4,
+            7
+          ],
+          "idle": [
+            3,
+            5
+          ],
+          "transition": [
+            2
+          ]
+        }
+      },
+      "level2": "在level1内再分具体label_id"
+    },
+    "unit_aware": {
+      "recommend_unit_id_covariate": true,
+      "or_separate_models": true,
+      "reason": "正常/导流分界轴在303与304不同"
+    },
+    "loss_constraints": [
+      "高置信规则R-IDLE-COLD/R-NORMAL与模型预测冲突时增加penalty",
+      "噪声标签数据建议用噪声鲁棒损失、样本置信权重或label_id_clean半监督"
+    ],
+    "postprocess": [
+      "可用专家规则对低置信网络输出进行重标或拒绝预测",
+      "短时1min尖刺可用中值滤波（不抹掉真实短时故障需谨慎）"
+    ],
+    "llm_agent": {
+      "system_role": "地源热泵过程工况诊断助手",
+      "inputs": [
+        "当前测点JSON",
+        "可选unit_id",
+        "可选MLP预测与置信度",
+        "检索到的KB片段"
+      ],
+      "outputs": {
+        "label_id": "int",
+        "label": "str",
+        "confidence": "0-1",
+        "cluster": "running|idle|transition",
+        "evidence": [
+          "引用测点与规则"
+        ],
+        "differential": [
+          "易混类及排除理由"
+        ],
+        "actions": [
+          "运维建议"
+        ],
+        "label_reliability": "若处于噪声实验，评估标签是否可能被污染"
+      },
+      "decision_order": [
+        "R-IDLE-COLD",
+        "R-NORMAL-*",
+        "R-MIDP",
+        "R-EXH",
+        "R-GUIDE",
+        "R-OIL",
+        "R-IDLE-BYPASS"
+      ],
+      "rag_sources": [
+        "GSHP_故障分类知识库.md",
+        "gshp_fault_kb.json",
+        "rag.jsonl"
+      ]
+    }
+  },
+  "dataset_quality": {
+    "sampling_interval": "1min",
+    "time_span_approx": "2024-10 to 2025-03",
+    "n_samples": {
+      "303": 232980,
+      "304": 235919
+    },
+    "clean": {
+      "label_source": "process_rule_from_raw",
+      "mlp_macro_f1_approx": 0.98,
+      "class_counts_order": {
+        "303": [
+          "旁路压差高",
+          "导流叶片限位开关未关闭",
+          "排气压力高",
+          "高压级电机电流高",
+          "正常",
+          "中冷凝压力运行",
+          "低压级油泵未运行"
+        ],
+        "304": [
+          "高压级电机电流高",
+          "导流叶片限位开关未关闭",
+          "旁路压差高",
+          "正常",
+          "低压级油泵未运行",
+          "排气压力高"
+        ]
+      }
+    },
+    "noisy": {
+      "label_source": "process_rule_from_raw_noisy",
+      "method": "confusable_label_flip + uniform_flip + feature_gaussian + prototype_blend",
+      "approx_flip_rate": 0.16,
+      "mlp_acc_band": [
+        0.8,
+        0.83
+      ],
+      "has_clean_columns": [
+        "label_id_clean",
+        "label_clean",
+        "is_label_flipped"
+      ]
+    },
+    "units_joint_training": {
+      "same_label_space": true,
+      "class_7_mostly_303": true,
+      "recommend_unit_id_covariate": true
+    }
+  },
+  "usage": {
+    "rule_baseline": "按expert_rules优先级匹配生成soft_label与confidence；可按unit过滤unit字段规则",
+    "rag": "将MD章节与JSON条目切块检索，供LLM解释当前测点",
+    "graph": "graph_triples可导入NetworkX/Neo4j做路径排序",
+    "sklearn_torch": "forbidden_features_default + derived_features + hierarchical_classification + unit_id",
+    "llm_agent_training": "用rag.jsonl作检索语料；用expert_rules作可验证工具调用；噪声数据上训练纠错/一致性Agent"
+  }
+}
